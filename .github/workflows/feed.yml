@@ -16,6 +16,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -25,16 +27,11 @@ jobs:
       - name: Commit docs if needed
         run: |
           git add -A docs
-          # real changes = any changed line that is not a generatedAt line, ignoring status.json
-          real=$(git diff --cached -U0 -- docs ':(exclude)docs/v1/status.json' | grep -E '^[+-][^+-]' | grep -vc '"generatedAt"' || true)
-          last=$(git log -1 --format=%ct -- docs || echo 0)
-          age=$(( $(date +%s) - ${last:-0} ))
-          if [ "${real:-0}" -gt 0 ] || [ "$age" -gt 86400 ]; then
+          if [ "$(node src/commit-decision.mjs)" = "commit" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A docs
             git commit -m "Update feed"
             git push
           else
-            echo "No real changes (last docs commit ${age}s ago)"
+            echo "No real changes"
           fi

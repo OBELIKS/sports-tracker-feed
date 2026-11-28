@@ -19,6 +19,7 @@ import { SPORTS, validateCalendar, validateEvent } from './schema.mjs';
 const DAY = 86400000;
 const MAX_STALE_PER_RUN = 20;
 const MAX_REQUESTS = 450;
+const RETRY_MS = 6 * 3600000;
 const iso = (d) => d.toISOString().slice(0, 10);
 const readJson = (f) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return null; } };
 
@@ -36,7 +37,26 @@ function deriveStatus(ev, races, calendarLive, today) {
   return 'scheduled';
 }
 
-const stripRace = ({ results, startList, ...r }) => r;
+/**
+ * Which events get their details page fetched this run.
+ * In-window events always; out-of-window events only if never fetched or older than 24 h (stale, capped per run),
+ * and only if the last failed attempt is >= 6 h ago.
+ */
+export function selectEvents({ events, cachedDetail, attempts = {}, now, winFrom, winTo }) {
+  const retryOk = (e) => !attempts[e.id] || now - Date.parse(attempts[e.id]) >= RETRY_MS;
+  const inWindow = (e) => e.endDate >= winFrom && e.startDate <= winTo;
+  const toFetch = events.filter((e) => inWindow(e) || (!cachedDetail.has(e.id) && retryOk(e)));
+  const ids = new Set(toFetch.map((e) => e.id));
+  const stamp = (e) => Date.parse(cachedDetail.get(e.id).fetchedAt || 0);
+  const stale = events
+    .filter((e) => !ids.has(e.id) && cachedDetail.has(e.id) && now - stamp(e) > DAY && retryOk(e))
+    .sort((a, b) => stamp(a) - stamp(b))
+    .slice(0, MAX_STALE_PER_RUN);
+  toFetch.push(...stale);
+  return { toFetch, staleIds: new Set(stale.map((e) => e.id)) };
+}
+
+const stripRace =({ results, startList, ...r }) => r;
 
 export async function build({ outDir, fetcher = createFetcher(), now = new Date(), log = console.log }) {
   const v1 = path.join(outDir, 'v1');
@@ -62,16 +82,11 @@ export async function build({ outDir, fetcher = createFetcher(), now = new Date(
 
   // 2. decide which events need a details fetch
   const detailPath = (id) => path.join(v1, 'events', `${id}.json`);
+  const metaPath = path.join(v1, 'cache-meta.json');
+  const attempts = { ...(readJson(metaPath)?.attempts || {}) };
   const cachedDetail = new Map();
   for (const e of parsed) { const d = readJson(detailPath(e.id)); if (d) cachedDetail.set(e.id, d); }
-  const inWindow = (e) => e.endDate >= winFrom && e.startDate <= winTo;
-  const toFetch = parsed.filter((e) => inWindow(e) || !cachedDetail.has(e.id));
-  const ids = new Set(toFetch.map((e) => e.id));
-  const stale = parsed
-    .filter((e) => !ids.has(e.id) && now - Date.parse(cachedDetail.get(e.id).fetchedAt || 0) > DAY)
-    .sort((a, b) => Date.parse(cachedDetail.get(a.id).fetchedAt || 0) - Date.parse(cachedDetail.get(b.id).fetchedAt || 0))
-    .slice(0, MAX_STALE_PER_RUN);
-  toFetch.push(...stale);
+  const { toFetch, staleIds } = selectEvents({ events: parsed, cachedDetail, attempts, now, winFrom, winTo });
 
   // 3. fetch details + race pages
   const fresh = new Map();
@@ -100,8 +115,10 @@ export async function build({ outDir, fetcher = createFetcher(), now = new Date(
         delete r.fisRaceId;
       }
       fresh.set(ev.id, races);
+      delete attempts[ev.id];
     } catch (err) {
       errors.push(`event ${ev.id}: ${err.message}`);
+      attempts[ev.id] = now.toISOString().replace(/\.\d+Z$/, 'Z');
     }
   }
 
@@ -131,19 +148,25 @@ export async function build({ outDir, fetcher = createFetcher(), now = new Date(
   // 6. write
   fs.mkdirSync(path.join(v1, 'events'), { recursive: true });
   fs.writeFileSync(path.join(outDir, '.nojekyll'), '');
+  let staleRefreshed = 0;
   for (const [id, d] of details) {
     const old = cachedDetail.get(id);
     const same = old && JSON.stringify({ ...old, fetchedAt: undefined }) === JSON.stringify({ ...d, fetchedAt: undefined });
     if (same && now - Date.parse(old.fetchedAt || 0) <= DAY) continue;
     if (!fresh.has(id) && old) continue; // not refetched: keep the cached file
+    if (same && staleIds.has(id)) staleRefreshed++; // pure timestamp refresh: must be committed (see commit-decision.mjs)
     fs.writeFileSync(detailPath(id), JSON.stringify({ ...d, fetchedAt: now.toISOString().replace(/\.\d+Z$/, 'Z') }, null, 1) + '\n');
   }
   for (const f of fs.readdirSync(path.join(v1, 'events'))) {
     if (!details.has(f.replace(/\.json$/, ''))) fs.rmSync(path.join(v1, 'events', f));
   }
   fs.writeFileSync(path.join(v1, 'calendar.json'), JSON.stringify(calendar, null, 1) + '\n');
+  if (Object.keys(attempts).length) {
+    const sorted = Object.fromEntries(Object.entries(attempts).sort(([a], [b]) => a.localeCompare(b)));
+    fs.writeFileSync(metaPath, JSON.stringify({ attempts: sorted }, null, 1) + '\n');
+  } else if (fs.existsSync(metaPath)) fs.rmSync(metaPath);
   fs.writeFileSync(path.join(v1, 'status.json'),
-    JSON.stringify({ generatedAt: calendar.generatedAt, requests: fetcher.requests, errors }, null, 1) + '\n');
+    JSON.stringify({ generatedAt: calendar.generatedAt, requests: fetcher.requests, staleRefreshed, errors }, null, 1) + '\n');
   const counts = Object.fromEntries(Object.keys(SPORT_FIS).map((s) => [s, events.filter((e) => e.sport === s).length]));
   log(`events: ${JSON.stringify(counts)}; fetched details for ${fresh.size} events; errors: ${errors.length}`);
   log(`requests: ${fetcher.requests}`);
