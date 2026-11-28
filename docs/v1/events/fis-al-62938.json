@@ -15,8 +15,8 @@
    "title": "Super G",
    "discipline": "SG",
    "gender": "M",
-   "start": "2026-11-28T11:45:00-07:00",
-   "status": "live",
+   "start": "2026-11-28T12:30:00-07:00",
+   "status": "scheduled",
    "winner": null,
    "results": [],
    "startList": [
@@ -373,11 +373,11 @@
    "discipline": "GS",
    "gender": "M",
    "start": "2026-11-29T10:00:00-07:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": []
   }
  ],
- "fetchedAt": "2026-11-28T15:35:41Z"
+ "fetchedAt": "2026-11-28T22:20:59Z"
 }

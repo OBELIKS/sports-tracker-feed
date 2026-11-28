@@ -16,7 +16,7 @@
    "discipline": "GS",
    "gender": "W",
    "start": "2026-11-28T09:30:00-05:00",
-   "status": "live",
+   "status": "finished",
    "winner": "SHIFFRIN Mikaela (USA)",
    "results": [
     {
@@ -268,11 +268,11 @@
    "discipline": "SL",
    "gender": "W",
    "start": "2026-11-29T10:30:00-05:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": []
   }
  ],
- "fetchedAt": "2026-11-28T15:54:40Z"
+ "fetchedAt": "2026-11-28T22:20:59Z"
 }
