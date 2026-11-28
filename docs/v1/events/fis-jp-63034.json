@@ -1,0 +1,59 @@
+{
+ "id": "fis-jp-63034",
+ "sport": "skijumping",
+ "name": "Ljubno",
+ "venue": "Ljubno",
+ "country": "SLO",
+ "timeZone": "Europe/Ljubljana",
+ "startDate": "2027-01-09",
+ "endDate": "2027-01-10",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63034&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7845",
+   "title": "Individual Normal Hill",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-09",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7844",
+   "title": "Individual Normal Hill Qualification",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-09",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7847",
+   "title": "Individual Normal Hill",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-10",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7846",
+   "title": "Individual Normal Hill Qualification",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-10",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,2940 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-11-28T15:36:50Z",
+ "sports": [
+  {
+   "id": "alpine",
+   "name": "Alpine skiing",
+   "available": true
+  },
+  {
+   "id": "biathlon",
+   "name": "Biathlon",
+   "available": false
+  },
+  {
+   "id": "skijumping",
+   "name": "Ski jumping",
+   "available": true
+  },
+  {
+   "id": "f1",
+   "name": "Formula 1",
+   "available": false
+  },
+  {
+   "id": "f2",
+   "name": "Formula 2",
+   "available": false
+  },
+  {
+   "id": "f3",
+   "name": "Formula 3",
+   "available": false
+  },
+  {
+   "id": "motogp",
+   "name": "MotoGP",
+   "available": false
+  },
+  {
+   "id": "moto2",
+   "name": "Moto2",
+   "available": false
+  },
+  {
+   "id": "moto3",
+   "name": "Moto3",
+   "available": false
+  }
+ ],
+ "events": [
+  {
+   "id": "fis-al-62771",
+   "sport": "alpine",
+   "name": "Soelden",
+   "venue": "Soelden",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2026-10-24",
+   "endDate": "2026-10-25",
+   "status": "finished",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62771&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131577",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2026-10-24T10:30:00+02:00",
+     "status": "finished",
+     "winner": "MOLTZAN Paula (USA)"
+    },
+    {
+     "id": "fis-al-r131578",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2026-10-25T10:00:00+01:00",
+     "status": "finished",
+     "winner": "PINHEIRO BRAATHEN Lucas (BRA)"
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62772",
+   "sport": "alpine",
+   "name": "Levi",
+   "venue": "Levi",
+   "country": "FIN",
+   "timeZone": "Europe/Helsinki",
+   "startDate": "2026-11-14",
+   "endDate": "2026-11-15",
+   "status": "finished",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62772&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131579",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2026-11-14T11:00:00+02:00",
+     "status": "finished",
+     "winner": "AICHER Emma (GER)"
+    },
+    {
+     "id": "fis-al-r131580",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2026-11-15T11:00:00+02:00",
+     "status": "finished",
+     "winner": "PINHEIRO BRAATHEN Lucas (BRA)"
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63024",
+   "sport": "skijumping",
+   "name": "Lillehammer",
+   "venue": "Lillehammer",
+   "country": "NOR",
+   "timeZone": "Europe/Oslo",
+   "startDate": "2026-11-20",
+   "endDate": "2026-11-22",
+   "status": "finished",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63024&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7798",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-11-20T10:30:00+01:00",
+     "status": "finished",
+     "winner": "MIDTSKOGEN Ingvild Synnoeve (NOR)"
+    },
+    {
+     "id": "fis-jp-r7796",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-20T14:00:00+01:00",
+     "status": "finished",
+     "winner": "LANGMO Isak Andreas (NOR)"
+    },
+    {
+     "id": "fis-jp-r7794",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "X",
+     "start": "2026-11-20T16:00:00+01:00",
+     "status": "finished",
+     "winner": "NORWAY (NOR)"
+    },
+    {
+     "id": "fis-jp-r7799",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-11-21T14:35:00+01:00",
+     "status": "finished",
+     "winner": "KVANDAL Eirin Maria (NOR)"
+    },
+    {
+     "id": "fis-jp-r7795",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-21T16:50:00+01:00",
+     "status": "finished",
+     "winner": "EMBACHER Stephan (AUT)"
+    },
+    {
+     "id": "fis-jp-r8011",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-11-22T10:30:00+01:00",
+     "status": "finished",
+     "winner": "MIDTSKOGEN Ingvild Synnoeve (NOR)"
+    },
+    {
+     "id": "fis-jp-r7800",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-11-22T12:00:00+01:00",
+     "status": "finished",
+     "winner": "STROEM Anna Odine (NOR)"
+    },
+    {
+     "id": "fis-jp-r8010",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-22T14:30:00+01:00",
+     "status": "finished",
+     "winner": "EMBACHER Stephan (AUT)"
+    },
+    {
+     "id": "fis-jp-r7797",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-22T16:00:00+01:00",
+     "status": "finished",
+     "winner": "SUNDAL Kristoffer Eriksen (NOR)"
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62773",
+   "sport": "alpine",
+   "name": "Gurgl",
+   "venue": "Gurgl",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2026-11-21",
+   "endDate": "2026-11-22",
+   "status": "finished",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62773&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131581",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2026-11-21T10:30:00+01:00",
+     "status": "finished",
+     "winner": "COLTURI Lara (ALB)"
+    },
+    {
+     "id": "fis-al-r131582",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2026-11-22T10:30:00+01:00",
+     "status": "finished",
+     "winner": "HAUGAN Timon (NOR)"
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63025",
+   "sport": "skijumping",
+   "name": "Ruka",
+   "venue": "Ruka",
+   "country": "FIN",
+   "timeZone": "Europe/Helsinki",
+   "startDate": "2026-11-27",
+   "endDate": "2026-11-29",
+   "status": "live",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63025&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7801",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-27T18:15:00+02:00",
+     "status": "finished",
+     "winner": "LINDVIK Marius (NOR)"
+    },
+    {
+     "id": "fis-jp-r7802",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-28T17:30:00+02:00",
+     "status": "live",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7803",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-29T15:20:00+02:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r8044",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-29",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62774",
+   "sport": "alpine",
+   "name": "Killington",
+   "venue": "Killington",
+   "country": "USA",
+   "timeZone": "America/New_York",
+   "startDate": "2026-11-28",
+   "endDate": "2026-11-29",
+   "status": "live",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62774&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131583",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2026-11-28T09:30:00-05:00",
+     "status": "live",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131584",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2026-11-29T10:30:00-05:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62938",
+   "sport": "alpine",
+   "name": "Copper Mountain, CO",
+   "venue": "Copper Mountain, CO",
+   "country": "USA",
+   "timeZone": "America/Denver",
+   "startDate": "2026-11-28",
+   "endDate": "2026-11-29",
+   "status": "live",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62938&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131697",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2026-11-28T11:45:00-07:00",
+     "status": "live",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131698",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2026-11-29T10:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63029",
+   "sport": "skijumping",
+   "name": "Hinzenbach",
+   "venue": "Hinzenbach",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2026-11-28",
+   "endDate": "2026-11-29",
+   "status": "live",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63029&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7818",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2026-11-28T12:00:00+01:00",
+     "status": "live",
+     "winner": "PREVC Nika (SLO)"
+    },
+    {
+     "id": "fis-jp-r7819",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2026-11-28T13:30:00+01:00",
+     "status": "finished",
+     "winner": "FETTNER Lisa (AUT)"
+    },
+    {
+     "id": "fis-jp-r7820",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2026-11-29T10:15:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r8045",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2026-11-29",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62939",
+   "sport": "alpine",
+   "name": "Beaver Creek",
+   "venue": "Beaver Creek",
+   "country": "USA",
+   "timeZone": "America/Denver",
+   "startDate": "2026-12-01",
+   "endDate": "2026-12-06",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131700",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-01",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131701",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-02",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131702",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-03T11:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131703",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-04T11:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131704",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2026-12-05T10:30:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131705",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2026-12-06T10:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63026",
+   "sport": "skijumping",
+   "name": "Wisla",
+   "venue": "Wisla",
+   "country": "POL",
+   "timeZone": "Europe/Warsaw",
+   "startDate": "2026-12-04",
+   "endDate": "2026-12-06",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7822",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-04",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7804",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-04",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7821",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-04",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7805",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7823",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r8014",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7806",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-06",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r8015",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-06",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62810",
+   "sport": "alpine",
+   "name": "Tremblant",
+   "venue": "Tremblant",
+   "country": "CAN",
+   "timeZone": "America/Toronto",
+   "startDate": "2026-12-05",
+   "endDate": "2026-12-06",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62810&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131597",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2026-12-05T11:00:00-05:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131598",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2026-12-06T10:30:00-05:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62811",
+   "sport": "alpine",
+   "name": "Beaver Creek",
+   "venue": "Beaver Creek",
+   "country": "USA",
+   "timeZone": "America/Denver",
+   "startDate": "2026-12-09",
+   "endDate": "2026-12-13",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62811&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131599",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2026-12-09",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131600",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2026-12-10",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131601",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2026-12-11T11:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131602",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2026-12-12T11:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131603",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2026-12-13T11:00:00-07:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63027",
+   "sport": "skijumping",
+   "name": "Titisee-Neustadt",
+   "venue": "Titisee-Neustadt",
+   "country": "GER",
+   "timeZone": "Europe/Berlin",
+   "startDate": "2026-12-11",
+   "endDate": "2026-12-13",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7808",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-11",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7810",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7825",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7809",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7824",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7811",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7826",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-13",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62940",
+   "sport": "alpine",
+   "name": "Val d'Isere",
+   "venue": "Val d'Isere",
+   "country": "FRA",
+   "timeZone": "Europe/Paris",
+   "startDate": "2026-12-12",
+   "endDate": "2026-12-13",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131706",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2026-12-12T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131707",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2026-12-13T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62941",
+   "sport": "alpine",
+   "name": "Val Gardena-Groeden Südtirol",
+   "venue": "Val Gardena-Groeden Südtirol",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2026-12-15",
+   "endDate": "2026-12-19",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131708",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-15",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131709",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-16",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131710",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-17T11:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131711",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2026-12-18T12:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131712",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-19T12:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62812",
+   "sport": "alpine",
+   "name": "St. Moritz",
+   "venue": "St. Moritz",
+   "country": "SUI",
+   "timeZone": "Europe/Zurich",
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-20",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131604",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2026-12-18T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131605",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2026-12-19T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131606",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2026-12-20T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63028",
+   "sport": "skijumping",
+   "name": "Engelberg",
+   "venue": "Engelberg",
+   "country": "SUI",
+   "timeZone": "Europe/Zurich",
+   "startDate": "2026-12-18",
+   "endDate": "2026-12-20",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7813",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7812",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7815",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7814",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7816",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7817",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-20",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62942",
+   "sport": "alpine",
+   "name": "Alta Badia",
+   "venue": "Alta Badia",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2026-12-20",
+   "endDate": "2026-12-21",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131713",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2026-12-20T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131714",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2026-12-21T17:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62813",
+   "sport": "alpine",
+   "name": "Courchevel",
+   "venue": "Courchevel",
+   "country": "FRA",
+   "timeZone": "Europe/Paris",
+   "startDate": "2026-12-22",
+   "endDate": "2026-12-22",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62813&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131607",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2026-12-22T17:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62943",
+   "sport": "alpine",
+   "name": "Madonna di Campiglio",
+   "venue": "Madonna di Campiglio",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2026-12-23",
+   "endDate": "2026-12-23",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62943&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131715",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2026-12-23T17:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62997",
+   "sport": "alpine",
+   "name": "Bormio",
+   "venue": "Bormio",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2026-12-26",
+   "endDate": "2026-12-29",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131836",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-26",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131837",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-27",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131838",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-28T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131839",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2026-12-29T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62814",
+   "sport": "alpine",
+   "name": "Dachstein West / Gosau",
+   "venue": "Dachstein West / Gosau",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2026-12-28",
+   "endDate": "2026-12-29",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62814&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131608",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2026-12-28T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131609",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2026-12-29T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63030",
+   "sport": "skijumping",
+   "name": "Oberstdorf",
+   "venue": "Oberstdorf",
+   "country": "GER",
+   "timeZone": "Europe/Berlin",
+   "startDate": "2026-12-28",
+   "endDate": "2026-12-29",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63030&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7829",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-28",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7828",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-28",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7827",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-28",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7830",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-29",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63031",
+   "sport": "skijumping",
+   "name": "Garmisch-Partenkirchen",
+   "venue": "Garmisch-Partenkirchen",
+   "country": "GER",
+   "timeZone": "Europe/Berlin",
+   "startDate": "2026-12-31",
+   "endDate": "2027-01-01",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63031&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7833",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-31",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7832",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-31",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7831",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-31",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7835",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-01",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62944",
+   "sport": "alpine",
+   "name": "Kranjska Gora",
+   "venue": "Kranjska Gora",
+   "country": "SLO",
+   "timeZone": "Europe/Ljubljana",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131716",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2027-01-02T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131717",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-01-03T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63032",
+   "sport": "skijumping",
+   "name": "Innsbruck",
+   "venue": "Innsbruck",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-01-02",
+   "endDate": "2027-01-03",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63032&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7838",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-02",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7837",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-02",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7836",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-02",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7839",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-03",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62877",
+   "sport": "alpine",
+   "name": "Flachau",
+   "venue": "Flachau",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-01-04",
+   "endDate": "2027-01-05",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62877&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131654",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2027-01-04T17:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131655",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2027-01-05T18:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63033",
+   "sport": "skijumping",
+   "name": "Bischofshofen",
+   "venue": "Bischofshofen",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-01-05",
+   "endDate": "2027-01-06",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63033&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7842",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7841",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7840",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7843",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-06",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62879",
+   "sport": "alpine",
+   "name": "Val di Fassa",
+   "venue": "Val di Fassa",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2027-01-07",
+   "endDate": "2027-01-10",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62879&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131657",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-07",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131656",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-08",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131658",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-09T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131659",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2027-01-10T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62945",
+   "sport": "alpine",
+   "name": "Adelboden",
+   "venue": "Adelboden",
+   "country": "SUI",
+   "timeZone": "Europe/Zurich",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-10",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62945&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131718",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2027-01-09T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131719",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-01-10T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63034",
+   "sport": "skijumping",
+   "name": "Ljubno",
+   "venue": "Ljubno",
+   "country": "SLO",
+   "timeZone": "Europe/Ljubljana",
+   "startDate": "2027-01-09",
+   "endDate": "2027-01-10",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63034&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7845",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-09",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7844",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-09",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7847",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-10",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7846",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-10",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62946",
+   "sport": "alpine",
+   "name": "Wengen",
+   "venue": "Wengen",
+   "country": "SUI",
+   "timeZone": "Europe/Zurich",
+   "startDate": "2027-01-12",
+   "endDate": "2027-01-17",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62946&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131720",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131721",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131722",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-14T00:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131723",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2027-01-15T12:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131724",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-16T12:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131725",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-01-17T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62889",
+   "sport": "alpine",
+   "name": "Cortina d'Ampezzo",
+   "venue": "Cortina d'Ampezzo",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2027-01-13",
+   "endDate": "2027-01-17",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62889&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131660",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-13T00:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131663",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-14",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131664",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-15T11:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131665",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-01-16T11:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131666",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2027-01-17T11:15:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63035",
+   "sport": "skijumping",
+   "name": "Zhangjiakou",
+   "venue": "Zhangjiakou",
+   "country": "CHN",
+   "timeZone": "Asia/Shanghai",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-16",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63035&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7849",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-15",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7848",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-15",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7851",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-16",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7850",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-16",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63037",
+   "sport": "skijumping",
+   "name": "Zakopane",
+   "venue": "Zakopane",
+   "country": "POL",
+   "timeZone": "Europe/Warsaw",
+   "startDate": "2027-01-15",
+   "endDate": "2027-01-17",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63037&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7856",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-15",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7855",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-16",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7857",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-17",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62890",
+   "sport": "alpine",
+   "name": "Kronplatz",
+   "venue": "Kronplatz",
+   "country": "ITA",
+   "timeZone": "Europe/Rome",
+   "startDate": "2027-01-19",
+   "endDate": "2027-01-19",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62890&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131667",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2027-01-19T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62947",
+   "sport": "alpine",
+   "name": "Kitzbuehel",
+   "venue": "Kitzbuehel",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-01-19",
+   "endDate": "2027-01-24",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62947&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131726",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131727",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131728",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-21",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131729",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2027-01-22T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131730",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-01-23T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131731",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-01-24T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63036",
+   "sport": "skijumping",
+   "name": "Zao",
+   "venue": "Zao",
+   "country": "JPN",
+   "timeZone": "Asia/Tokyo",
+   "startDate": "2027-01-19",
+   "endDate": "2027-01-20",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63036&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7853",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7852",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7854",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-01-20",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63038",
+   "sport": "skijumping",
+   "name": "Sapporo",
+   "venue": "Sapporo",
+   "country": "JPN",
+   "timeZone": "Asia/Tokyo",
+   "startDate": "2027-01-22",
+   "endDate": "2027-01-24",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63038&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7860",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-22",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7861",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-22",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7859",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-22",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7858",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "X",
+     "start": "2027-01-23",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7862",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-23",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7863",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-24",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r8043",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-24",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62891",
+   "sport": "alpine",
+   "name": "Jasna",
+   "venue": "Jasna",
+   "country": "SVK",
+   "timeZone": "Europe/Bratislava",
+   "startDate": "2027-01-23",
+   "endDate": "2027-01-24",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62891&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131668",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2027-01-23T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131866",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2027-01-24T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62948",
+   "sport": "alpine",
+   "name": "Schladming",
+   "venue": "Schladming",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-01-26",
+   "endDate": "2027-01-27",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62948&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131732",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2027-01-26T17:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131733",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-01-27T17:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62892",
+   "sport": "alpine",
+   "name": "Kranjska Gora",
+   "venue": "Kranjska Gora",
+   "country": "SLO",
+   "timeZone": "Europe/Ljubljana",
+   "startDate": "2027-01-29",
+   "endDate": "2027-01-30",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62892&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131670",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2027-01-29T10:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131671",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2027-01-30T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63039",
+   "sport": "skijumping",
+   "name": "Willingen",
+   "venue": "Willingen",
+   "country": "GER",
+   "timeZone": "Europe/Berlin",
+   "startDate": "2027-01-29",
+   "endDate": "2027-01-31",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63039&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7864",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "X",
+     "start": "2027-01-29",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7866",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-29",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7868",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-30",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7867",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-30",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7865",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-30",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7870",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-01-31",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7869",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-01-31",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62949",
+   "sport": "alpine",
+   "name": "Chamonix",
+   "venue": "Chamonix",
+   "country": "FRA",
+   "timeZone": "Europe/Paris",
+   "startDate": "2027-01-30",
+   "endDate": "2027-01-30",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62949&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131734",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-01-30T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63040",
+   "sport": "skijumping",
+   "name": "Lake Placid",
+   "venue": "Lake Placid",
+   "country": "USA",
+   "timeZone": "America/New_York",
+   "startDate": "2027-02-05",
+   "endDate": "2027-02-07",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63040&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7873",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-02-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7871",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-02-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7874",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-02-06",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7872",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-02-06",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7876",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "X",
+     "start": "2027-02-07",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63041",
+   "sport": "skijumping",
+   "name": "Lahti",
+   "venue": "Lahti",
+   "country": "FIN",
+   "timeZone": "Europe/Helsinki",
+   "startDate": "2027-02-11",
+   "endDate": "2027-02-14",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63041&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7878",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-02-11",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7877",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-02-11",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7879",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-02-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7881",
+     "title": "Team Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-02-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7882",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-02-14",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7880",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-02-14",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62950",
+   "sport": "alpine",
+   "name": "Garmisch-Partenkirchen",
+   "venue": "Garmisch-Partenkirchen",
+   "country": "GER",
+   "timeZone": "Europe/Berlin",
+   "startDate": "2027-02-18",
+   "endDate": "2027-02-21",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62950&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131735",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-02-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131736",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-02-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131737",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-02-20T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131738",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2027-02-21T10:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63043",
+   "sport": "skijumping",
+   "name": "Vikersund",
+   "venue": "Vikersund",
+   "country": "NOR",
+   "timeZone": "Europe/Oslo",
+   "startDate": "2027-02-18",
+   "endDate": "2027-02-21",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63043&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7886",
+     "title": "Individual Flying Hill",
+     "discipline": "FH",
+     "gender": "W",
+     "start": "2027-02-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7887",
+     "title": "Individual Flying Hill Qualification",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-02-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7888",
+     "title": "Individual Flying Hill",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-02-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7889",
+     "title": "Individual Flying Hill",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-02-21",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62893",
+   "sport": "alpine",
+   "name": "Lenzerheide",
+   "venue": "Lenzerheide",
+   "country": "SUI",
+   "timeZone": "Europe/Zurich",
+   "startDate": "2027-02-20",
+   "endDate": "2027-02-21",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62893&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131672",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2027-02-20T12:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131673",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2027-02-21T12:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63042",
+   "sport": "skijumping",
+   "name": "Villach",
+   "venue": "Villach",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-02-20",
+   "endDate": "2027-02-21",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63042&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7884",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-02-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7883",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-02-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7885",
+     "title": "Individual Normal Hill",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2027-02-21",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62934",
+   "sport": "alpine",
+   "name": "Garmisch-Partenkirchen",
+   "venue": "Garmisch-Partenkirchen",
+   "country": "GER",
+   "timeZone": "Europe/Berlin",
+   "startDate": "2027-02-24",
+   "endDate": "2027-02-28",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62934&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131699",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-02-24",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131674",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-02-25",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131675",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-02-26",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131676",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-02-27T10:15:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131677",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-02-28T10:15:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62951",
+   "sport": "alpine",
+   "name": "Saalbach",
+   "venue": "Saalbach",
+   "country": "AUT",
+   "timeZone": "Europe/Vienna",
+   "startDate": "2027-02-25",
+   "endDate": "2027-02-28",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62951&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131739",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-02-25",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131740",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-02-26",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131741",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-02-27T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131742",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2027-02-28T11:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62952",
+   "sport": "alpine",
+   "name": "Kvitfjell",
+   "venue": "Kvitfjell",
+   "country": "NOR",
+   "timeZone": "Europe/Oslo",
+   "startDate": "2027-03-03",
+   "endDate": "2027-03-07",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62952&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131743",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-03",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131744",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-04",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131745",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-05",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131746",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-06T11:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131747",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2027-03-07T11:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62935",
+   "sport": "alpine",
+   "name": "Soldeu",
+   "venue": "Soldeu",
+   "country": "AND",
+   "timeZone": "Europe/Andorra",
+   "startDate": "2027-03-06",
+   "endDate": "2027-03-07",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62935&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131678",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2027-03-06T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131679",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2027-03-07T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62936",
+   "sport": "alpine",
+   "name": "Kvitfjell",
+   "venue": "Kvitfjell",
+   "country": "NOR",
+   "timeZone": "Europe/Oslo",
+   "startDate": "2027-03-09",
+   "endDate": "2027-03-13",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62936&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131681",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-03-10",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131682",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-03-11",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131683",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-03-12T11:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131684",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2027-03-13T11:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62953",
+   "sport": "alpine",
+   "name": "Are",
+   "venue": "Are",
+   "country": "SWE",
+   "timeZone": "Europe/Stockholm",
+   "startDate": "2027-03-13",
+   "endDate": "2027-03-14",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62953&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131748",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2027-03-13T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131749",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-03-14T09:30:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63044",
+   "sport": "skijumping",
+   "name": "Oslo",
+   "venue": "Oslo",
+   "country": "NOR",
+   "timeZone": "Europe/Oslo",
+   "startDate": "2027-03-13",
+   "endDate": "2027-03-14",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63044&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7893",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-03-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7892",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-03-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7891",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-03-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7890",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-03-13",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7895",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2027-03-14",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7894",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-03-14",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-al-62937",
+   "sport": "alpine",
+   "name": "Sun Valley",
+   "venue": "Sun Valley",
+   "country": "USA",
+   "timeZone": "America/Boise",
+   "startDate": "2027-03-18",
+   "endDate": "2027-03-25",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62937&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-al-r131686",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131685",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-03-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131688",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131687",
+     "title": "Downhill Training",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-03-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131690",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2027-03-20T11:00:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131689",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "W",
+     "start": "2027-03-20T12:30:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131691",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "W",
+     "start": "2027-03-21T11:00:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131692",
+     "title": "Super G",
+     "discipline": "SG",
+     "gender": "M",
+     "start": "2027-03-21T12:30:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131693",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "W",
+     "start": "2027-03-23T09:30:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131694",
+     "title": "Giant Slalom",
+     "discipline": "GS",
+     "gender": "M",
+     "start": "2027-03-24T09:30:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131695",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "W",
+     "start": "2027-03-25T09:00:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r131696",
+     "title": "Slalom",
+     "discipline": "SL",
+     "gender": "M",
+     "start": "2027-03-25T10:00:00-06:00",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-63045",
+   "sport": "skijumping",
+   "name": "Planica",
+   "venue": "Planica",
+   "country": "SLO",
+   "timeZone": "Europe/Ljubljana",
+   "startDate": "2027-03-18",
+   "endDate": "2027-03-21",
+   "status": "scheduled",
+   "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63045&seasoncode=2027",
+   "races": [
+    {
+     "id": "fis-jp-r7896",
+     "title": "Individual Flying Hill Qualification",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-03-18",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7897",
+     "title": "Individual Flying Hill",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-03-19",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7899",
+     "title": "Team Flying Hill",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-03-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7898",
+     "title": "Individual Flying Hill",
+     "discipline": "FH",
+     "gender": "W",
+     "start": "2027-03-20",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7900",
+     "title": "Individual Flying Hill",
+     "discipline": "FH",
+     "gender": "M",
+     "start": "2027-03-21",
+     "status": "scheduled",
+     "winner": null
+    }
+   ]
+  }
+ ]
+}

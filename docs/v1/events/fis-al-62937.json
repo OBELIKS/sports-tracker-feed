@@ -1,0 +1,147 @@
+{
+ "id": "fis-al-62937",
+ "sport": "alpine",
+ "name": "Sun Valley",
+ "venue": "Sun Valley",
+ "country": "USA",
+ "timeZone": "America/Boise",
+ "startDate": "2027-03-18",
+ "endDate": "2027-03-25",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62937&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131686",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-03-18",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131685",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-03-18",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131688",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-03-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131687",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-03-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131690",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-03-20T11:00:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131689",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-03-20T12:30:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131691",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "W",
+   "start": "2027-03-21T11:00:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131692",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2027-03-21T12:30:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131693",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2027-03-23T09:30:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131694",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2027-03-24T09:30:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131695",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "W",
+   "start": "2027-03-25T09:00:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131696",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2027-03-25T10:00:00-06:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

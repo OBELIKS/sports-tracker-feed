@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62814",
+ "sport": "alpine",
+ "name": "Dachstein West / Gosau",
+ "venue": "Dachstein West / Gosau",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2026-12-28",
+ "endDate": "2026-12-29",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62814&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131608",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2026-12-28T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131609",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "W",
+   "start": "2026-12-29T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

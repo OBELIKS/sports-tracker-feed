@@ -1,0 +1,48 @@
+{
+ "id": "fis-al-62812",
+ "sport": "alpine",
+ "name": "St. Moritz",
+ "venue": "St. Moritz",
+ "country": "SUI",
+ "timeZone": "Europe/Zurich",
+ "startDate": "2026-12-18",
+ "endDate": "2026-12-20",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131604",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "W",
+   "start": "2026-12-18T10:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131605",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "W",
+   "start": "2026-12-19T10:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131606",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2026-12-20T09:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

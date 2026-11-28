@@ -1,0 +1,70 @@
+{
+ "id": "fis-jp-63045",
+ "sport": "skijumping",
+ "name": "Planica",
+ "venue": "Planica",
+ "country": "SLO",
+ "timeZone": "Europe/Ljubljana",
+ "startDate": "2027-03-18",
+ "endDate": "2027-03-21",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63045&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7896",
+   "title": "Individual Flying Hill Qualification",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-03-18",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7897",
+   "title": "Individual Flying Hill",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-03-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7899",
+   "title": "Team Flying Hill",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-03-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7898",
+   "title": "Individual Flying Hill",
+   "discipline": "FH",
+   "gender": "W",
+   "start": "2027-03-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7900",
+   "title": "Individual Flying Hill",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-03-21",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

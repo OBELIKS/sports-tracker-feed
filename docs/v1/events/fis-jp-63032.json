@@ -1,0 +1,59 @@
+{
+ "id": "fis-jp-63032",
+ "sport": "skijumping",
+ "name": "Innsbruck",
+ "venue": "Innsbruck",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-01-02",
+ "endDate": "2027-01-03",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63032&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7838",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2027-01-02",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7837",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2027-01-02",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7836",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2027-01-02",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7839",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2027-01-03",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

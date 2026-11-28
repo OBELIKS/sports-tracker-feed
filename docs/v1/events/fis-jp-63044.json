@@ -1,0 +1,81 @@
+{
+ "id": "fis-jp-63044",
+ "sport": "skijumping",
+ "name": "Oslo",
+ "venue": "Oslo",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2027-03-13",
+ "endDate": "2027-03-14",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63044&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7893",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2027-03-13",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7892",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2027-03-13",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7891",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2027-03-13",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7890",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2027-03-13",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7895",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2027-03-14",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7894",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2027-03-14",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

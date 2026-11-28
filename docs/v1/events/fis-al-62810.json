@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62810",
+ "sport": "alpine",
+ "name": "Tremblant",
+ "venue": "Tremblant",
+ "country": "CAN",
+ "timeZone": "America/Toronto",
+ "startDate": "2026-12-05",
+ "endDate": "2026-12-06",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62810&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131597",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2026-12-05T11:00:00-05:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131598",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2026-12-06T10:30:00-05:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

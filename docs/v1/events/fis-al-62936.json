@@ -1,0 +1,59 @@
+{
+ "id": "fis-al-62936",
+ "sport": "alpine",
+ "name": "Kvitfjell",
+ "venue": "Kvitfjell",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2027-03-09",
+ "endDate": "2027-03-13",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62936&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131681",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-03-10",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131682",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-03-11",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131683",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-03-12T11:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131684",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "W",
+   "start": "2027-03-13T11:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

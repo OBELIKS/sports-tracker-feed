@@ -1,0 +1,1 @@
+{"name":"sports-tracker-feed","version":"1.0.0","private":true,"type":"module","description":"Collects sport calendars from public pages into static JSON","license":"MIT","scripts":{"build":"node src/build.mjs --out docs","test":"node --test test/"},"engines":{"node":">=20"},"dependencies":{"cheerio":"^1.2.0"}}

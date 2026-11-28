@@ -1,0 +1,59 @@
+{
+ "id": "fis-al-62997",
+ "sport": "alpine",
+ "name": "Bormio",
+ "venue": "Bormio",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2026-12-26",
+ "endDate": "2026-12-29",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131836",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-26",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131837",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-27",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131838",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-28T11:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131839",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2026-12-29T11:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

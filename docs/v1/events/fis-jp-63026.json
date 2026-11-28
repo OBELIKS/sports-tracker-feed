@@ -1,0 +1,103 @@
+{
+ "id": "fis-jp-63026",
+ "sport": "skijumping",
+ "name": "Wisla",
+ "venue": "Wisla",
+ "country": "POL",
+ "timeZone": "Europe/Warsaw",
+ "startDate": "2026-12-04",
+ "endDate": "2026-12-06",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7822",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-12-04",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7804",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-04",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7821",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-12-04",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7805",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-05",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7823",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-12-05",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r8014",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-12-05",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7806",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-06",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r8015",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-06",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62940",
+ "sport": "alpine",
+ "name": "Val d'Isere",
+ "venue": "Val d'Isere",
+ "country": "FRA",
+ "timeZone": "Europe/Paris",
+ "startDate": "2026-12-12",
+ "endDate": "2026-12-13",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131706",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2026-12-12T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131707",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2026-12-13T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

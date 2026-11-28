@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62935",
+ "sport": "alpine",
+ "name": "Soldeu",
+ "venue": "Soldeu",
+ "country": "AND",
+ "timeZone": "Europe/Andorra",
+ "startDate": "2027-03-06",
+ "endDate": "2027-03-07",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62935&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131678",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2027-03-06T09:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131679",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "W",
+   "start": "2027-03-07T09:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

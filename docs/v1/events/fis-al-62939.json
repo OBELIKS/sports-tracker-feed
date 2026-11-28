@@ -1,0 +1,81 @@
+{
+ "id": "fis-al-62939",
+ "sport": "alpine",
+ "name": "Beaver Creek",
+ "venue": "Beaver Creek",
+ "country": "USA",
+ "timeZone": "America/Denver",
+ "startDate": "2026-12-01",
+ "endDate": "2026-12-06",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131700",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-01",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131701",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-02",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131702",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-03T11:00:00-07:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131703",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-04T11:00:00-07:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131704",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2026-12-05T10:30:00-07:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131705",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2026-12-06T10:00:00-07:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62877",
+ "sport": "alpine",
+ "name": "Flachau",
+ "venue": "Flachau",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-01-04",
+ "endDate": "2027-01-05",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62877&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131654",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2027-01-04T17:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131655",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "W",
+   "start": "2027-01-05T18:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

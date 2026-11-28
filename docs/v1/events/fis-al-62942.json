@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62942",
+ "sport": "alpine",
+ "name": "Alta Badia",
+ "venue": "Alta Badia",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2026-12-20",
+ "endDate": "2026-12-21",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131713",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2026-12-20T10:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131714",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2026-12-21T17:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

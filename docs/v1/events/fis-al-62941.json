@@ -1,0 +1,70 @@
+{
+ "id": "fis-al-62941",
+ "sport": "alpine",
+ "name": "Val Gardena-Groeden Südtirol",
+ "venue": "Val Gardena-Groeden Südtirol",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2026-12-15",
+ "endDate": "2026-12-19",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131708",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-15",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131709",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-16",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131710",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-17T11:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131711",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2026-12-18T12:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131712",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-19T12:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

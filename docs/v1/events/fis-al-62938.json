@@ -1,0 +1,383 @@
+{
+ "id": "fis-al-62938",
+ "sport": "alpine",
+ "name": "Copper Mountain, CO",
+ "venue": "Copper Mountain, CO",
+ "country": "USA",
+ "timeZone": "America/Denver",
+ "startDate": "2026-11-28",
+ "endDate": "2026-11-29",
+ "status": "live",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62938&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131697",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2026-11-28T11:45:00-07:00",
+   "status": "live",
+   "winner": null,
+   "results": [],
+   "startList": [
+    {
+     "bib": "1",
+     "name": "ZABYSTRAN Jan",
+     "nation": "CZE"
+    },
+    {
+     "bib": "2",
+     "name": "SCHWARZ Marco",
+     "nation": "AUT"
+    },
+    {
+     "bib": "3",
+     "name": "CASSE Mattia",
+     "nation": "ITA"
+    },
+    {
+     "bib": "4",
+     "name": "HEMETSBERGER Daniel",
+     "nation": "AUT"
+    },
+    {
+     "bib": "5",
+     "name": "MOELLER Fredrik",
+     "nation": "NOR"
+    },
+    {
+     "bib": "6",
+     "name": "VON ALLMEN Franjo",
+     "nation": "SUI"
+    },
+    {
+     "bib": "7",
+     "name": "PARIS Dominik",
+     "nation": "ITA"
+    },
+    {
+     "bib": "8",
+     "name": "KRIECHMAYR Vincent",
+     "nation": "AUT"
+    },
+    {
+     "bib": "9",
+     "name": "ROGENTIN Stefan",
+     "nation": "SUI"
+    },
+    {
+     "bib": "10",
+     "name": "BABINSKY Stefan",
+     "nation": "AUT"
+    },
+    {
+     "bib": "11",
+     "name": "ODERMATT Marco",
+     "nation": "SUI"
+    },
+    {
+     "bib": "12",
+     "name": "SARRAZIN Cyprien",
+     "nation": "FRA"
+    },
+    {
+     "bib": "13",
+     "name": "FRANZONI Giovanni",
+     "nation": "ITA"
+    },
+    {
+     "bib": "14",
+     "name": "HAASER Raphael",
+     "nation": "AUT"
+    },
+    {
+     "bib": "15",
+     "name": "MONNEY Alexis",
+     "nation": "SUI"
+    },
+    {
+     "bib": "16",
+     "name": "ALLEGRE Nils",
+     "nation": "FRA"
+    },
+    {
+     "bib": "17",
+     "name": "BOSCA Guglielmo",
+     "nation": "ITA"
+    },
+    {
+     "bib": "18",
+     "name": "SEJERSTED Adrian Smiseth",
+     "nation": "NOR"
+    },
+    {
+     "bib": "19",
+     "name": "INNERHOFER Christof",
+     "nation": "ITA"
+    },
+    {
+     "bib": "20",
+     "name": "COCHRAN-SIEGLE Ryan",
+     "nation": "USA"
+    },
+    {
+     "bib": "21",
+     "name": "JOCHER Simon",
+     "nation": "GER"
+    },
+    {
+     "bib": "22",
+     "name": "BAILET Matthieu",
+     "nation": "FRA"
+    },
+    {
+     "bib": "23",
+     "name": "ALEXANDER Cameron",
+     "nation": "CAN"
+    },
+    {
+     "bib": "24",
+     "name": "HROBAT Miha",
+     "nation": "SLO"
+    },
+    {
+     "bib": "25",
+     "name": "RADAMUS River",
+     "nation": "USA"
+    },
+    {
+     "bib": "26",
+     "name": "FEURSTEIN Lukas",
+     "nation": "AUT"
+    },
+    {
+     "bib": "27",
+     "name": "CRAWFORD James",
+     "nation": "CAN"
+    },
+    {
+     "bib": "28",
+     "name": "NEGOMIR Kyle",
+     "nation": "USA"
+    },
+    {
+     "bib": "29",
+     "name": "EICHBERGER Stefan",
+     "nation": "AUT"
+    },
+    {
+     "bib": "30",
+     "name": "ELEZI CANNAFERINA Alban",
+     "nation": "FRA"
+    },
+    {
+     "bib": "31",
+     "name": "MCGRATH Atle Lie",
+     "nation": "NOR"
+    },
+    {
+     "bib": "32",
+     "name": "PINHEIRO BRAATHEN Lucas",
+     "nation": "BRA"
+    },
+    {
+     "bib": "33",
+     "name": "KOHLER Marco",
+     "nation": "SUI"
+    },
+    {
+     "bib": "34",
+     "name": "SEGER Brodie",
+     "nation": "CAN"
+    },
+    {
+     "bib": "35",
+     "name": "CAVIEZEL Gino",
+     "nation": "SUI"
+    },
+    {
+     "bib": "36",
+     "name": "READ Jeffrey",
+     "nation": "CAN"
+    },
+    {
+     "bib": "37",
+     "name": "HAECHLER Lenz",
+     "nation": "SUI"
+    },
+    {
+     "bib": "38",
+     "name": "BRANDIS Benno",
+     "nation": "GER"
+    },
+    {
+     "bib": "39",
+     "name": "TRANINGER Manuel",
+     "nation": "AUT"
+    },
+    {
+     "bib": "40",
+     "name": "NELSON Isaiah",
+     "nation": "USA"
+    },
+    {
+     "bib": "41",
+     "name": "LESSARD Raphael",
+     "nation": "CAN"
+    },
+    {
+     "bib": "42",
+     "name": "MIGGIANO Alessio",
+     "nation": "SUI"
+    },
+    {
+     "bib": "43",
+     "name": "ALPHAND Sam",
+     "nation": "FRA"
+    },
+    {
+     "bib": "44",
+     "name": "MONSEN Felix",
+     "nation": "SWE"
+    },
+    {
+     "bib": "45",
+     "name": "MORSE Sam",
+     "nation": "USA"
+    },
+    {
+     "bib": "46",
+     "name": "GAMEL SEIGNEUR Charles",
+     "nation": "FRA"
+    },
+    {
+     "bib": "47",
+     "name": "MURISIER Justin",
+     "nation": "SUI"
+    },
+    {
+     "bib": "48",
+     "name": "PERATHONER Max",
+     "nation": "ITA"
+    },
+    {
+     "bib": "49",
+     "name": "BENNETT Bryce",
+     "nation": "USA"
+    },
+    {
+     "bib": "50",
+     "name": "FRESQUET Adrien",
+     "nation": "FRA"
+    },
+    {
+     "bib": "51",
+     "name": "GIEZENDANNER Blaise",
+     "nation": "FRA"
+    },
+    {
+     "bib": "52",
+     "name": "HAUGEN Tollef",
+     "nation": "NOR"
+    },
+    {
+     "bib": "53",
+     "name": "ALLIOD Benjamin Jacques",
+     "nation": "ITA"
+    },
+    {
+     "bib": "54",
+     "name": "ARVIDSSON Erik",
+     "nation": "USA"
+    },
+    {
+     "bib": "55",
+     "name": "ALPHAND Nils",
+     "nation": "FRA"
+    },
+    {
+     "bib": "56",
+     "name": "CATER Martin",
+     "nation": "SLO"
+    },
+    {
+     "bib": "57",
+     "name": "MINTEGUI RIVERA Ander",
+     "nation": "ESP"
+    },
+    {
+     "bib": "58",
+     "name": "SELLAEG Simen",
+     "nation": "NOR"
+    },
+    {
+     "bib": "59",
+     "name": "MOLTENI Nicolo",
+     "nation": "ITA"
+    },
+    {
+     "bib": "60",
+     "name": "NARALOCNIK Nejc",
+     "nation": "SLO"
+    },
+    {
+     "bib": "61",
+     "name": "VOGT Luis",
+     "nation": "GER"
+    },
+    {
+     "bib": "62",
+     "name": "PLOIER Andreas",
+     "nation": "AUT"
+    },
+    {
+     "bib": "63",
+     "name": "LINDENMEYR Aksel",
+     "nation": "USA"
+    },
+    {
+     "bib": "64",
+     "name": "LUIK Juhan",
+     "nation": "EST"
+    },
+    {
+     "bib": "65",
+     "name": "KENNEY Patrick",
+     "nation": "USA"
+    },
+    {
+     "bib": "66",
+     "name": "FEURSTEIN Patrick",
+     "nation": "AUT"
+    },
+    {
+     "bib": "67",
+     "name": "GRAVIER Tiziano",
+     "nation": "ARG"
+    },
+    {
+     "bib": "68",
+     "name": "LAUGHLAND Maximilian",
+     "nation": "GBR"
+    },
+    {
+     "bib": "69",
+     "name": "PEDIMINA Aaron",
+     "nation": "CRO"
+    }
+   ]
+  },
+  {
+   "id": "fis-al-r131698",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2026-11-29T10:00:00-07:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "fis-al-62879",
+ "sport": "alpine",
+ "name": "Val di Fassa",
+ "venue": "Val di Fassa",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2027-01-07",
+ "endDate": "2027-01-10",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62879&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131657",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-01-07",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131656",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-01-08",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131658",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-01-09T11:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131659",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "W",
+   "start": "2027-01-10T11:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "fis-al-62890",
+ "sport": "alpine",
+ "name": "Kronplatz",
+ "venue": "Kronplatz",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2027-01-19",
+ "endDate": "2027-01-19",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62890&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131667",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2027-01-19T10:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

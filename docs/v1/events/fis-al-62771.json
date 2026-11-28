@@ -1,0 +1,487 @@
+{
+ "id": "fis-al-62771",
+ "sport": "alpine",
+ "name": "Soelden",
+ "venue": "Soelden",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2026-10-24",
+ "endDate": "2026-10-25",
+ "status": "finished",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62771&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131577",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2026-10-24T10:30:00+02:00",
+   "status": "finished",
+   "winner": "MOLTZAN Paula (USA)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "6",
+     "name": "MOLTZAN Paula",
+     "nation": "USA",
+     "value": "2:14.82",
+     "detail": "1:07.86 / 1:06.96"
+    },
+    {
+     "rank": 2,
+     "bib": "10",
+     "name": "COLTURI Lara",
+     "nation": "ALB",
+     "value": "2:14.83",
+     "detail": "1:08.05 / 1:06.78"
+    },
+    {
+     "rank": 3,
+     "bib": "16",
+     "name": "AICHER Emma",
+     "nation": "GER",
+     "value": "2:15.34",
+     "detail": "1:08.52 / 1:06.82"
+    },
+    {
+     "rank": 4,
+     "bib": "3",
+     "name": "HECTOR Sara",
+     "nation": "SWE",
+     "value": "2:15.45",
+     "detail": "1:07.41 / 1:08.04"
+    },
+    {
+     "rank": 5,
+     "bib": "21",
+     "name": "ZENERE Asja",
+     "nation": "ITA",
+     "value": "2:15.54",
+     "detail": "1:08.77 / 1:06.77"
+    },
+    {
+     "rank": 6,
+     "bib": "7",
+     "name": "RAST Camille",
+     "nation": "SUI",
+     "value": "2:15.63",
+     "detail": "1:07.64 / 1:07.99"
+    },
+    {
+     "rank": 7,
+     "bib": "5",
+     "name": "SHIFFRIN Mikaela",
+     "nation": "USA",
+     "value": "2:15.65",
+     "detail": "1:07.27 / 1:08.38"
+    },
+    {
+     "rank": 8,
+     "bib": "1",
+     "name": "ROBINSON Alice",
+     "nation": "NZL",
+     "value": "2:15.83",
+     "detail": "1:08.63 / 1:07.20"
+    },
+    {
+     "rank": 9,
+     "bib": "29",
+     "name": "GRITSCH Franziska",
+     "nation": "AUT",
+     "value": "2:15.94",
+     "detail": "1:08.75 / 1:07.19"
+    },
+    {
+     "rank": 9,
+     "bib": "15",
+     "name": "GASIENICA-DANIEL Maryna",
+     "nation": "POL",
+     "value": "2:15.94",
+     "detail": "1:09.78 / 1:06.16"
+    },
+    {
+     "rank": 11,
+     "bib": "9",
+     "name": "LJUTIC Zrinka",
+     "nation": "CRO",
+     "value": "2:16.17",
+     "detail": "1:08.61 / 1:07.56"
+    },
+    {
+     "rank": 12,
+     "bib": "24",
+     "name": "ALPHAND Estelle",
+     "nation": "SWE",
+     "value": "2:16.32",
+     "detail": "1:08.28 / 1:08.04"
+    },
+    {
+     "rank": 13,
+     "bib": "23",
+     "name": "HURT A J",
+     "nation": "USA",
+     "value": "2:16.43",
+     "detail": "1:08.65 / 1:07.78"
+    },
+    {
+     "rank": 14,
+     "bib": "27",
+     "name": "BOCOCK Elisabeth",
+     "nation": "USA",
+     "value": "2:16.44",
+     "detail": "1:08.96 / 1:07.48"
+    },
+    {
+     "rank": 15,
+     "bib": "30",
+     "name": "LOEVBLOM Hilma",
+     "nation": "SWE",
+     "value": "2:16.47",
+     "detail": "1:09.17 / 1:07.30"
+    },
+    {
+     "rank": 16,
+     "bib": "14",
+     "name": "O'BRIEN Nina",
+     "nation": "USA",
+     "value": "2:16.51",
+     "detail": "1:09.25 / 1:07.26"
+    },
+    {
+     "rank": 16,
+     "bib": "11",
+     "name": "HOLTMANN Mina Fuerst",
+     "nation": "NOR",
+     "value": "2:16.51",
+     "detail": "1:08.44 / 1:08.07"
+    },
+    {
+     "rank": 18,
+     "bib": "12",
+     "name": "DELLA MEA Lara",
+     "nation": "ITA",
+     "value": "2:16.55",
+     "detail": "1:09.32 / 1:07.23"
+    },
+    {
+     "rank": 19,
+     "bib": "46",
+     "name": "ARONSSON ELFMAN Hanna",
+     "nation": "SWE",
+     "value": "2:16.59",
+     "detail": "1:09.04 / 1:07.55"
+    },
+    {
+     "rank": 20,
+     "bib": "17",
+     "name": "HOLDENER Wendy",
+     "nation": "SUI",
+     "value": "2:16.74",
+     "detail": "1:09.60 / 1:07.14"
+    },
+    {
+     "rank": 20,
+     "bib": "4",
+     "name": "STJERNESUND Thea Louise",
+     "nation": "NOR",
+     "value": "2:16.74",
+     "detail": "1:08.53 / 1:08.21"
+    },
+    {
+     "rank": 22,
+     "bib": "13",
+     "name": "DUERR Lena",
+     "nation": "GER",
+     "value": "2:16.79",
+     "detail": "1:09.44 / 1:07.35"
+    },
+    {
+     "rank": 23,
+     "bib": "18",
+     "name": "VLHOVA Petra",
+     "nation": "SVK",
+     "value": "2:16.90",
+     "detail": "1:08.58 / 1:08.32"
+    },
+    {
+     "rank": 24,
+     "bib": "42",
+     "name": "WILD Simone",
+     "nation": "SUI",
+     "value": "2:16.92",
+     "detail": "1:09.67 / 1:07.25"
+    },
+    {
+     "rank": 25,
+     "bib": "48",
+     "name": "GROB Stefanie",
+     "nation": "SUI",
+     "value": "2:16.97",
+     "detail": "1:09.44 / 1:07.53"
+    },
+    {
+     "rank": 26,
+     "bib": "32",
+     "name": "WEIDLE-WINKELMANN Kira",
+     "nation": "GER",
+     "value": "2:16.98",
+     "detail": "1:09.20 / 1:07.78"
+    },
+    {
+     "rank": 27,
+     "bib": "8",
+     "name": "RICHARDSON Britt",
+     "nation": "CAN",
+     "value": "2:17.11",
+     "detail": "1:07.80 / 1:09.31"
+    },
+    {
+     "rank": 28,
+     "bib": "22",
+     "name": "KASPER Vanessa",
+     "nation": "SUI",
+     "value": "2:17.61",
+     "detail": "1:09.81 / 1:07.80"
+    },
+    {
+     "rank": 29,
+     "bib": "41",
+     "name": "PAZZAGLIA Alice",
+     "nation": "ITA",
+     "value": "2:18.40",
+     "detail": "1:09.27 / 1:09.13"
+    },
+    {
+     "rank": 30,
+     "bib": "20",
+     "name": "DVORNIK Neja",
+     "nation": "SLO",
+     "value": "2:18.65",
+     "detail": "1:09.14 / 1:09.51"
+    }
+   ],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131578",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2026-10-25T10:00:00+01:00",
+   "status": "finished",
+   "winner": "PINHEIRO BRAATHEN Lucas (BRA)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "4",
+     "name": "PINHEIRO BRAATHEN Lucas",
+     "nation": "BRA",
+     "value": "1:44.72",
+     "detail": ""
+    },
+    {
+     "rank": 2,
+     "bib": "5",
+     "name": "MEILLARD Loic",
+     "nation": "SUI",
+     "value": "1:45.20",
+     "detail": ""
+    },
+    {
+     "rank": 3,
+     "bib": "6",
+     "name": "ODERMATT Marco",
+     "nation": "SUI",
+     "value": "1:45.21",
+     "detail": ""
+    },
+    {
+     "rank": 4,
+     "bib": "14",
+     "name": "RADAMUS River",
+     "nation": "USA",
+     "value": "1:45.54",
+     "detail": ""
+    },
+    {
+     "rank": 5,
+     "bib": "16",
+     "name": "HAASER Raphael",
+     "nation": "AUT",
+     "value": "1:45.58",
+     "detail": ""
+    },
+    {
+     "rank": 6,
+     "bib": "10",
+     "name": "GRATZ Fabian",
+     "nation": "GER",
+     "value": "1:45.67",
+     "detail": ""
+    },
+    {
+     "rank": 7,
+     "bib": "11",
+     "name": "VINATZER Alex",
+     "nation": "ITA",
+     "value": "1:45.80",
+     "detail": ""
+    },
+    {
+     "rank": 8,
+     "bib": "28",
+     "name": "SOLBERG Eirik Hystad",
+     "nation": "NOR",
+     "value": "1:45.81",
+     "detail": ""
+    },
+    {
+     "rank": 9,
+     "bib": "9",
+     "name": "ANGUENOT Leo",
+     "nation": "FRA",
+     "value": "1:45.82",
+     "detail": ""
+    },
+    {
+     "rank": 10,
+     "bib": "23",
+     "name": "FEURSTEIN Patrick",
+     "nation": "AUT",
+     "value": "1:45.83",
+     "detail": ""
+    },
+    {
+     "rank": 11,
+     "bib": "2",
+     "name": "BRENNSTEINER Stefan",
+     "nation": "AUT",
+     "value": "1:45.93",
+     "detail": ""
+    },
+    {
+     "rank": 12,
+     "bib": "46",
+     "name": "CARRICK-SMITH Freddy",
+     "nation": "GBR",
+     "value": "1:45.98",
+     "detail": ""
+    },
+    {
+     "rank": 13,
+     "bib": "21",
+     "name": "FAVROT Thibaut",
+     "nation": "FRA",
+     "value": "1:46.12",
+     "detail": ""
+    },
+    {
+     "rank": 14,
+     "bib": "49",
+     "name": "BAKKEVIG Rasmus",
+     "nation": "NOR",
+     "value": "1:46.18",
+     "detail": ""
+    },
+    {
+     "rank": 15,
+     "bib": "18",
+     "name": "GRAMMEL Anton",
+     "nation": "GER",
+     "value": "1:46.26",
+     "detail": ""
+    },
+    {
+     "rank": 16,
+     "bib": "55",
+     "name": "HALLBERG Eduard",
+     "nation": "FIN",
+     "value": "1:46.29",
+     "detail": ""
+    },
+    {
+     "rank": 17,
+     "bib": "22",
+     "name": "STURM Joshua",
+     "nation": "AUT",
+     "value": "1:46.30",
+     "detail": ""
+    },
+    {
+     "rank": 18,
+     "bib": "8",
+     "name": "KRANJEC Zan",
+     "nation": "SLO",
+     "value": "1:46.31",
+     "detail": ""
+    },
+    {
+     "rank": 19,
+     "bib": "19",
+     "name": "ZUBCIC Filip",
+     "nation": "CRO",
+     "value": "1:46.38",
+     "detail": ""
+    },
+    {
+     "rank": 20,
+     "bib": "12",
+     "name": "MAES Sam",
+     "nation": "BEL",
+     "value": "1:46.44",
+     "detail": ""
+    },
+    {
+     "rank": 21,
+     "bib": "27",
+     "name": "SCHMID Alexander",
+     "nation": "GER",
+     "value": "1:46.50",
+     "detail": ""
+    },
+    {
+     "rank": 22,
+     "bib": "7",
+     "name": "KRISTOFFERSEN Henrik",
+     "nation": "NOR",
+     "value": "1:46.56",
+     "detail": ""
+    },
+    {
+     "rank": 23,
+     "bib": "17",
+     "name": "TUMLER Thomas",
+     "nation": "SUI",
+     "value": "1:46.61",
+     "detail": ""
+    },
+    {
+     "rank": 24,
+     "bib": "20",
+     "name": "ELEZI CANNAFERINA Alban",
+     "nation": "FRA",
+     "value": "1:46.85",
+     "detail": ""
+    },
+    {
+     "rank": 25,
+     "bib": "43",
+     "name": "HAECHLER Lenz",
+     "nation": "SUI",
+     "value": "1:46.86",
+     "detail": ""
+    },
+    {
+     "rank": 26,
+     "bib": "40",
+     "name": "GRAHL-MADSEN Hans",
+     "nation": "NOR",
+     "value": "1:53.02",
+     "detail": ""
+    }
+   ],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

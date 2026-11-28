@@ -1,0 +1,70 @@
+{
+ "id": "fis-al-62934",
+ "sport": "alpine",
+ "name": "Garmisch-Partenkirchen",
+ "venue": "Garmisch-Partenkirchen",
+ "country": "GER",
+ "timeZone": "Europe/Berlin",
+ "startDate": "2027-02-24",
+ "endDate": "2027-02-28",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62934&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131699",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-02-24",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131674",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-02-25",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131675",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-02-26",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131676",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-02-27T10:15:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131677",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "W",
+   "start": "2027-02-28T10:15:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

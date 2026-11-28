@@ -1,0 +1,26 @@
+{
+ "id": "fis-al-62813",
+ "sport": "alpine",
+ "name": "Courchevel",
+ "venue": "Courchevel",
+ "country": "FRA",
+ "timeZone": "Europe/Paris",
+ "startDate": "2026-12-22",
+ "endDate": "2026-12-22",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62813&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131607",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "W",
+   "start": "2026-12-22T17:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,59 @@
+{
+ "id": "fis-jp-63043",
+ "sport": "skijumping",
+ "name": "Vikersund",
+ "venue": "Vikersund",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2027-02-18",
+ "endDate": "2027-02-21",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63043&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7886",
+   "title": "Individual Flying Hill",
+   "discipline": "FH",
+   "gender": "W",
+   "start": "2027-02-18",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7887",
+   "title": "Individual Flying Hill Qualification",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-02-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7888",
+   "title": "Individual Flying Hill",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-02-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7889",
+   "title": "Individual Flying Hill",
+   "discipline": "FH",
+   "gender": "M",
+   "start": "2027-02-21",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

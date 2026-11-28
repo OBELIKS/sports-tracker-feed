@@ -1,0 +1,81 @@
+{
+ "id": "fis-al-62947",
+ "sport": "alpine",
+ "name": "Kitzbuehel",
+ "venue": "Kitzbuehel",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-01-19",
+ "endDate": "2027-01-24",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62947&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131726",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-01-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131727",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-01-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131728",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-01-21",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131729",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2027-01-22T11:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131730",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2027-01-23T11:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131731",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2027-01-24T10:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

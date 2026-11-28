@@ -1,0 +1,48 @@
+{
+ "id": "fis-jp-63042",
+ "sport": "skijumping",
+ "name": "Villach",
+ "venue": "Villach",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-02-20",
+ "endDate": "2027-02-21",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63042&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7884",
+   "title": "Individual Normal Hill",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-02-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7883",
+   "title": "Individual Normal Hill Qualification",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-02-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7885",
+   "title": "Individual Normal Hill",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-02-21",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

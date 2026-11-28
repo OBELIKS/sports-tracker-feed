@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62953",
+ "sport": "alpine",
+ "name": "Are",
+ "venue": "Are",
+ "country": "SWE",
+ "timeZone": "Europe/Stockholm",
+ "startDate": "2027-03-13",
+ "endDate": "2027-03-14",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62953&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131748",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2027-03-13T09:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131749",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2027-03-14T09:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

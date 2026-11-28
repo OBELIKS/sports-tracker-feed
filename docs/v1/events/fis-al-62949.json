@@ -1,0 +1,26 @@
+{
+ "id": "fis-al-62949",
+ "sport": "alpine",
+ "name": "Chamonix",
+ "venue": "Chamonix",
+ "country": "FRA",
+ "timeZone": "Europe/Paris",
+ "startDate": "2027-01-30",
+ "endDate": "2027-01-30",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62949&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131734",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2027-01-30T09:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62944",
+ "sport": "alpine",
+ "name": "Kranjska Gora",
+ "venue": "Kranjska Gora",
+ "country": "SLO",
+ "timeZone": "Europe/Ljubljana",
+ "startDate": "2027-01-02",
+ "endDate": "2027-01-03",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62944&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131716",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2027-01-02T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131717",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2027-01-03T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

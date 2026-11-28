@@ -1,0 +1,37 @@
+{
+ "id": "fis-al-62948",
+ "sport": "alpine",
+ "name": "Schladming",
+ "venue": "Schladming",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-01-26",
+ "endDate": "2027-01-27",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62948&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131732",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2027-01-26T17:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131733",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2027-01-27T17:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

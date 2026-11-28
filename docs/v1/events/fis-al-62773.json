@@ -1,0 +1,431 @@
+{
+ "id": "fis-al-62773",
+ "sport": "alpine",
+ "name": "Gurgl",
+ "venue": "Gurgl",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2026-11-21",
+ "endDate": "2026-11-22",
+ "status": "finished",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62773&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131581",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "W",
+   "start": "2026-11-21T10:30:00+01:00",
+   "status": "finished",
+   "winner": "COLTURI Lara (ALB)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "6",
+     "name": "COLTURI Lara",
+     "nation": "ALB",
+     "value": "1:45.47",
+     "detail": ""
+    },
+    {
+     "rank": 2,
+     "bib": "14",
+     "name": "HECTOR Sara",
+     "nation": "SWE",
+     "value": "1:45.74",
+     "detail": ""
+    },
+    {
+     "rank": 3,
+     "bib": "2",
+     "name": "SWENN LARSSON Anna",
+     "nation": "SWE",
+     "value": "1:45.77",
+     "detail": ""
+    },
+    {
+     "rank": 4,
+     "bib": "26",
+     "name": "HURT A J",
+     "nation": "USA",
+     "value": "1:45.86",
+     "detail": ""
+    },
+    {
+     "rank": 5,
+     "bib": "21",
+     "name": "ARONSSON ELFMAN Hanna",
+     "nation": "SWE",
+     "value": "1:46.40",
+     "detail": ""
+    },
+    {
+     "rank": 5,
+     "bib": "4",
+     "name": "RAST Camille",
+     "nation": "SUI",
+     "value": "1:46.40",
+     "detail": ""
+    },
+    {
+     "rank": 7,
+     "bib": "17",
+     "name": "LJUTIC Zrinka",
+     "nation": "CRO",
+     "value": "1:46.50",
+     "detail": ""
+    },
+    {
+     "rank": 8,
+     "bib": "5",
+     "name": "AICHER Emma",
+     "nation": "GER",
+     "value": "1:46.52",
+     "detail": ""
+    },
+    {
+     "rank": 9,
+     "bib": "13",
+     "name": "DELLA MEA Lara",
+     "nation": "ITA",
+     "value": "1:46.53",
+     "detail": ""
+    },
+    {
+     "rank": 10,
+     "bib": "11",
+     "name": "GERMANE Dzenifera",
+     "nation": "LAT",
+     "value": "1:46.58",
+     "detail": ""
+    },
+    {
+     "rank": 11,
+     "bib": "12",
+     "name": "CHEVRIER Marion",
+     "nation": "FRA",
+     "value": "1:46.67",
+     "detail": ""
+    },
+    {
+     "rank": 12,
+     "bib": "15",
+     "name": "DUERR Lena",
+     "nation": "GER",
+     "value": "1:46.92",
+     "detail": ""
+    },
+    {
+     "rank": 13,
+     "bib": "3",
+     "name": "MOLTZAN Paula",
+     "nation": "USA",
+     "value": "1:47.19",
+     "detail": ""
+    },
+    {
+     "rank": 14,
+     "bib": "16",
+     "name": "MCFARLANE Caitlin",
+     "nation": "FRA",
+     "value": "1:47.40",
+     "detail": ""
+    },
+    {
+     "rank": 15,
+     "bib": "46",
+     "name": "EGLOFF Selina",
+     "nation": "SUI",
+     "value": "1:47.45",
+     "detail": ""
+    },
+    {
+     "rank": 16,
+     "bib": "36",
+     "name": "HENSIEN Katie",
+     "nation": "USA",
+     "value": "1:47.49",
+     "detail": ""
+    },
+    {
+     "rank": 17,
+     "bib": "22",
+     "name": "CHRISTEN Eliane",
+     "nation": "SUI",
+     "value": "1:47.51",
+     "detail": ""
+    },
+    {
+     "rank": 18,
+     "bib": "18",
+     "name": "DVORNIK Neja",
+     "nation": "SLO",
+     "value": "1:47.62",
+     "detail": ""
+    },
+    {
+     "rank": 19,
+     "bib": "27",
+     "name": "HOEPLI Aline",
+     "nation": "SUI",
+     "value": "1:47.72",
+     "detail": ""
+    },
+    {
+     "rank": 20,
+     "bib": "31",
+     "name": "DUBOVSKA Martina",
+     "nation": "CZE",
+     "value": "1:48.17",
+     "detail": ""
+    },
+    {
+     "rank": 21,
+     "bib": "10",
+     "name": "OEHLUND Cornelia",
+     "nation": "SWE",
+     "value": "1:48.21",
+     "detail": ""
+    },
+    {
+     "rank": 22,
+     "bib": "52",
+     "name": "LINGG Charlotte",
+     "nation": "LIE",
+     "value": "1:48.27",
+     "detail": ""
+    },
+    {
+     "rank": 23,
+     "bib": "43",
+     "name": "MORITZ Liv",
+     "nation": "USA",
+     "value": "1:48.52",
+     "detail": ""
+    },
+    {
+     "rank": 24,
+     "bib": "19",
+     "name": "LAMURE Marie",
+     "nation": "FRA",
+     "value": "1:49.02",
+     "detail": ""
+    }
+   ],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131582",
+   "title": "Slalom",
+   "discipline": "SL",
+   "gender": "M",
+   "start": "2026-11-22T10:30:00+01:00",
+   "status": "finished",
+   "winner": "HAUGAN Timon (NOR)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "5",
+     "name": "HAUGAN Timon",
+     "nation": "NOR",
+     "value": "1:42.55",
+     "detail": ""
+    },
+    {
+     "rank": 2,
+     "bib": "9",
+     "name": "SOLBERG Eirik Hystad",
+     "nation": "NOR",
+     "value": "1:43.15",
+     "detail": ""
+    },
+    {
+     "rank": 3,
+     "bib": "12",
+     "name": "NEF Tanguy",
+     "nation": "SUI",
+     "value": "1:43.43",
+     "detail": ""
+    },
+    {
+     "rank": 4,
+     "bib": "10",
+     "name": "MARCHANT Armand",
+     "nation": "BEL",
+     "value": "1:43.55",
+     "detail": ""
+    },
+    {
+     "rank": 5,
+     "bib": "13",
+     "name": "MATT Michael",
+     "nation": "AUT",
+     "value": "1:43.66",
+     "detail": ""
+    },
+    {
+     "rank": 6,
+     "bib": "21",
+     "name": "KOLEGA Samuel",
+     "nation": "CRO",
+     "value": "1:43.81",
+     "detail": ""
+    },
+    {
+     "rank": 6,
+     "bib": "19",
+     "name": "AX SWARTZ Fabian",
+     "nation": "SWE",
+     "value": "1:43.81",
+     "detail": ""
+    },
+    {
+     "rank": 8,
+     "bib": "23",
+     "name": "TAYLOR Laurie",
+     "nation": "GBR",
+     "value": "1:44.02",
+     "detail": ""
+    },
+    {
+     "rank": 9,
+     "bib": "36",
+     "name": "SEYMOUR Jett",
+     "nation": "USA",
+     "value": "1:44.05",
+     "detail": ""
+    },
+    {
+     "rank": 10,
+     "bib": "17",
+     "name": "AMIEZ Steven",
+     "nation": "FRA",
+     "value": "1:44.09",
+     "detail": ""
+    },
+    {
+     "rank": 11,
+     "bib": "2",
+     "name": "NOEL Clement",
+     "nation": "FRA",
+     "value": "1:44.13",
+     "detail": ""
+    },
+    {
+     "rank": 12,
+     "bib": "27",
+     "name": "STURM Joshua",
+     "nation": "AUT",
+     "value": "1:44.29",
+     "detail": ""
+    },
+    {
+     "rank": 12,
+     "bib": "7",
+     "name": "RASSAT Paco",
+     "nation": "FRA",
+     "value": "1:44.29",
+     "detail": ""
+    },
+    {
+     "rank": 14,
+     "bib": "28",
+     "name": "GRAHL-MADSEN Hans",
+     "nation": "NOR",
+     "value": "1:44.41",
+     "detail": ""
+    },
+    {
+     "rank": 15,
+     "bib": "33",
+     "name": "AULNETTE Auguste",
+     "nation": "FRA",
+     "value": "1:44.43",
+     "detail": ""
+    },
+    {
+     "rank": 16,
+     "bib": "18",
+     "name": "YULE Daniel",
+     "nation": "SUI",
+     "value": "1:44.44",
+     "detail": ""
+    },
+    {
+     "rank": 17,
+     "bib": "32",
+     "name": "AZZOLIN Antoine",
+     "nation": "FRA",
+     "value": "1:44.47",
+     "detail": ""
+    },
+    {
+     "rank": 18,
+     "bib": "8",
+     "name": "STRASSER Linus",
+     "nation": "GER",
+     "value": "1:44.60",
+     "detail": ""
+    },
+    {
+     "rank": 19,
+     "bib": "15",
+     "name": "GSTREIN Fabio",
+     "nation": "AUT",
+     "value": "1:44.74",
+     "detail": ""
+    },
+    {
+     "rank": 20,
+     "bib": "6",
+     "name": "MEILLARD Loic",
+     "nation": "SUI",
+     "value": "1:44.84",
+     "detail": ""
+    },
+    {
+     "rank": 21,
+     "bib": "38",
+     "name": "MAES Sam",
+     "nation": "BEL",
+     "value": "1:45.09",
+     "detail": ""
+    },
+    {
+     "rank": 22,
+     "bib": "35",
+     "name": "RITCHIE Benjamin",
+     "nation": "USA",
+     "value": "1:45.14",
+     "detail": ""
+    },
+    {
+     "rank": 23,
+     "bib": "24",
+     "name": "RASCHNER Dominik",
+     "nation": "AUT",
+     "value": "1:45.16",
+     "detail": ""
+    },
+    {
+     "rank": 24,
+     "bib": "51",
+     "name": "KASTLUNGER Tobias",
+     "nation": "ITA",
+     "value": "1:45.32",
+     "detail": ""
+    },
+    {
+     "rank": 25,
+     "bib": "55",
+     "name": "PERTL Adrian",
+     "nation": "AUT",
+     "value": "1:45.43",
+     "detail": ""
+    }
+   ],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}

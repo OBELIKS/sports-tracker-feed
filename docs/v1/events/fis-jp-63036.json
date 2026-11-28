@@ -1,0 +1,48 @@
+{
+ "id": "fis-jp-63036",
+ "sport": "skijumping",
+ "name": "Zao",
+ "venue": "Zao",
+ "country": "JPN",
+ "timeZone": "Asia/Tokyo",
+ "startDate": "2027-01-19",
+ "endDate": "2027-01-20",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63036&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7853",
+   "title": "Individual Normal Hill",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7852",
+   "title": "Individual Normal Hill Qualification",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-19",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7854",
+   "title": "Individual Normal Hill",
+   "discipline": "NH",
+   "gender": "W",
+   "start": "2027-01-20",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T15:35:41Z"
+}
