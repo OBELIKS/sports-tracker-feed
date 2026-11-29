@@ -378,24 +378,64 @@
    "results": [],
    "startList": [
     {
-     "bib": "1",
-     "name": "SCHWARZ Marco",
-     "nation": "AUT"
+     "bib": "12",
+     "name": "HAUGAN Timon",
+     "nation": "NOR"
     },
     {
-     "bib": "2",
-     "name": "ODERMATT Marco",
-     "nation": "SUI"
+     "bib": "24",
+     "name": "SOLBERG Eirik Hystad",
+     "nation": "NOR"
     },
     {
-     "bib": "3",
-     "name": "BRENNSTEINER Stefan",
-     "nation": "AUT"
+     "bib": "31",
+     "name": "FRANZONI Giovanni",
+     "nation": "ITA"
     },
     {
-     "bib": "4",
-     "name": "PINHEIRO BRAATHEN Lucas",
-     "nation": "BRA"
+     "bib": "37",
+     "name": "PARAND Loevan",
+     "nation": "FRA"
+    },
+    {
+     "bib": "19",
+     "name": "ZUBCIC Filip",
+     "nation": "CRO"
+    },
+    {
+     "bib": "33",
+     "name": "DELLA VITE Filippo",
+     "nation": "ITA"
+    },
+    {
+     "bib": "27",
+     "name": "VERDU Joan",
+     "nation": "AND"
+    },
+    {
+     "bib": "30",
+     "name": "VITALE Flavio",
+     "nation": "FRA"
+    },
+    {
+     "bib": "60",
+     "name": "ORECCHIONI Diego",
+     "nation": "FRA"
+    },
+    {
+     "bib": "23",
+     "name": "ELEZI CANNAFERINA Alban",
+     "nation": "FRA"
+    },
+    {
+     "bib": "28",
+     "name": "STOCKINGER Jonas",
+     "nation": "GER"
+    },
+    {
+     "bib": "14",
+     "name": "KRANJEC Zan",
+     "nation": "SLO"
     },
     {
      "bib": "5",
@@ -403,9 +443,49 @@
      "nation": "NOR"
     },
     {
-     "bib": "6",
-     "name": "MCGRATH Atle Lie",
-     "nation": "NOR"
+     "bib": "35",
+     "name": "HANSSON William",
+     "nation": "SWE"
+    },
+    {
+     "bib": "11",
+     "name": "TUMLER Thomas",
+     "nation": "SUI"
+    },
+    {
+     "bib": "13",
+     "name": "ANGUENOT Leo",
+     "nation": "FRA"
+    },
+    {
+     "bib": "1",
+     "name": "SCHWARZ Marco",
+     "nation": "AUT"
+    },
+    {
+     "bib": "17",
+     "name": "AERNI Luca",
+     "nation": "SUI"
+    },
+    {
+     "bib": "10",
+     "name": "RADAMUS River",
+     "nation": "USA"
+    },
+    {
+     "bib": "26",
+     "name": "SCHMID Alexander",
+     "nation": "GER"
+    },
+    {
+     "bib": "16",
+     "name": "VINATZER Alex",
+     "nation": "ITA"
+    },
+    {
+     "bib": "15",
+     "name": "HAASER Raphael",
+     "nation": "AUT"
     },
     {
      "bib": "7",
@@ -418,69 +498,9 @@
      "nation": "GER"
     },
     {
-     "bib": "9",
-     "name": "MAES Sam",
-     "nation": "BEL"
-    },
-    {
-     "bib": "10",
-     "name": "RADAMUS River",
-     "nation": "USA"
-    },
-    {
-     "bib": "11",
-     "name": "TUMLER Thomas",
+     "bib": "2",
+     "name": "ODERMATT Marco",
      "nation": "SUI"
-    },
-    {
-     "bib": "12",
-     "name": "HAUGAN Timon",
-     "nation": "NOR"
-    },
-    {
-     "bib": "13",
-     "name": "ANGUENOT Leo",
-     "nation": "FRA"
-    },
-    {
-     "bib": "14",
-     "name": "KRANJEC Zan",
-     "nation": "SLO"
-    },
-    {
-     "bib": "15",
-     "name": "HAASER Raphael",
-     "nation": "AUT"
-    },
-    {
-     "bib": "16",
-     "name": "VINATZER Alex",
-     "nation": "ITA"
-    },
-    {
-     "bib": "17",
-     "name": "AERNI Luca",
-     "nation": "SUI"
-    },
-    {
-     "bib": "18",
-     "name": "GRAMMEL Anton",
-     "nation": "GER"
-    },
-    {
-     "bib": "19",
-     "name": "ZUBCIC Filip",
-     "nation": "CRO"
-    },
-    {
-     "bib": "20",
-     "name": "FAVROT Thibaut",
-     "nation": "FRA"
-    },
-    {
-     "bib": "21",
-     "name": "FEURSTEIN Patrick",
-     "nation": "AUT"
     },
     {
      "bib": "22",
@@ -488,227 +508,27 @@
      "nation": "AUT"
     },
     {
-     "bib": "23",
-     "name": "ELEZI CANNAFERINA Alban",
-     "nation": "FRA"
-    },
-    {
-     "bib": "24",
-     "name": "SOLBERG Eirik Hystad",
-     "nation": "NOR"
-    },
-    {
-     "bib": "25",
-     "name": "CAVIEZEL Gino",
-     "nation": "SUI"
-    },
-    {
-     "bib": "26",
-     "name": "SCHMID Alexander",
+     "bib": "18",
+     "name": "GRAMMEL Anton",
      "nation": "GER"
     },
     {
-     "bib": "27",
-     "name": "VERDU Joan",
-     "nation": "AND"
+     "bib": "9",
+     "name": "MAES Sam",
+     "nation": "BEL"
     },
     {
-     "bib": "28",
-     "name": "STOCKINGER Jonas",
-     "nation": "GER"
+     "bib": "4",
+     "name": "PINHEIRO BRAATHEN Lucas",
+     "nation": "BRA"
     },
     {
-     "bib": "29",
-     "name": "BORSOTTI Giovanni",
-     "nation": "ITA"
-    },
-    {
-     "bib": "30",
-     "name": "VITALE Flavio",
-     "nation": "FRA"
-    },
-    {
-     "bib": "31",
-     "name": "FRANZONI Giovanni",
-     "nation": "ITA"
-    },
-    {
-     "bib": "32",
-     "name": "SANDVIK Oscar Andreas",
-     "nation": "NOR"
-    },
-    {
-     "bib": "33",
-     "name": "DELLA VITE Filippo",
-     "nation": "ITA"
-    },
-    {
-     "bib": "34",
-     "name": "SARCHETT Ryder",
-     "nation": "USA"
-    },
-    {
-     "bib": "35",
-     "name": "HANSSON William",
-     "nation": "SWE"
-    },
-    {
-     "bib": "36",
-     "name": "AX SWARTZ Fabian",
-     "nation": "SWE"
-    },
-    {
-     "bib": "37",
-     "name": "PARAND Loevan",
-     "nation": "FRA"
-    },
-    {
-     "bib": "38",
-     "name": "BORGNAES Christian",
-     "nation": "DEN"
-    },
-    {
-     "bib": "39",
-     "name": "JANUTIN Fadri",
-     "nation": "SUI"
-    },
-    {
-     "bib": "40",
-     "name": "GRAHL-MADSEN Hans",
-     "nation": "NOR"
-    },
-    {
-     "bib": "41",
-     "name": "GILE Bridger",
-     "nation": "USA"
-    },
-    {
-     "bib": "42",
-     "name": "NELSON Isaiah",
-     "nation": "USA"
-    },
-    {
-     "bib": "43",
-     "name": "AUBERT SERRACANTA Aleix",
-     "nation": "ESP"
-    },
-    {
-     "bib": "44",
-     "name": "HAECHLER Lenz",
-     "nation": "SUI"
-    },
-    {
-     "bib": "45",
-     "name": "ORTEGA FORNESA Albert",
-     "nation": "ESP"
-    },
-    {
-     "bib": "46",
-     "name": "FEURSTEIN Lukas",
+     "bib": "3",
+     "name": "BRENNSTEINER Stefan",
      "nation": "AUT"
-    },
-    {
-     "bib": "47",
-     "name": "DE ALIPRANDINI Luca",
-     "nation": "ITA"
-    },
-    {
-     "bib": "48",
-     "name": "CARRICK-SMITH Freddy",
-     "nation": "GBR"
-    },
-    {
-     "bib": "49",
-     "name": "KASTLUNGER Tobias",
-     "nation": "ITA"
-    },
-    {
-     "bib": "50",
-     "name": "ZAMPA Andreas",
-     "nation": "SVK"
-    },
-    {
-     "bib": "51",
-     "name": "DRUKAROV Andrej",
-     "nation": "LTU"
-    },
-    {
-     "bib": "52",
-     "name": "FAVRE Guerlain",
-     "nation": "FRA"
-    },
-    {
-     "bib": "53",
-     "name": "TALACCI Simon",
-     "nation": "ITA"
-    },
-    {
-     "bib": "54",
-     "name": "HALLBERG Eduard",
-     "nation": "FIN"
-    },
-    {
-     "bib": "55",
-     "name": "AMMAN Hannes",
-     "nation": "GER"
-    },
-    {
-     "bib": "56",
-     "name": "READ Erik",
-     "nation": "CAN"
-    },
-    {
-     "bib": "57",
-     "name": "LAINE Tormis",
-     "nation": "EST"
-    },
-    {
-     "bib": "58",
-     "name": "KENNEY Patrick",
-     "nation": "USA"
-    },
-    {
-     "bib": "59",
-     "name": "HABDAS Piotr",
-     "nation": "POL"
-    },
-    {
-     "bib": "60",
-     "name": "ORECCHIONI Diego",
-     "nation": "FRA"
-    },
-    {
-     "bib": "61",
-     "name": "BIGATEL Justin",
-     "nation": "USA"
-    },
-    {
-     "bib": "62",
-     "name": "PUCKETT Cooper",
-     "nation": "USA"
-    },
-    {
-     "bib": "63",
-     "name": "UNKOVSKOY Nicholas",
-     "nation": "USA"
-    },
-    {
-     "bib": "64",
-     "name": "ZAMPA Adam",
-     "nation": "SVK"
-    },
-    {
-     "bib": "65",
-     "name": "GRAVIER Tiziano",
-     "nation": "ARG"
-    },
-    {
-     "bib": "66",
-     "name": "QUINTERO Nicolas",
-     "nation": "ARG"
     }
    ]
   }
  ],
- "fetchedAt": "2026-11-29T03:08:27Z"
+ "fetchedAt": "2026-11-29T19:50:39Z"
 }

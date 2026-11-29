@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29T11:52:29Z",
+ "generatedAt": "2026-11-29T19:50:39Z",
  "sports": [
   {
    "id": "alpine",
@@ -249,7 +249,7 @@
    "timeZone": "Europe/Helsinki",
    "startDate": "2026-11-27",
    "endDate": "2026-11-29",
-   "status": "live",
+   "status": "finished",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63025&seasoncode=2027",
    "races": [
     {
@@ -276,8 +276,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-11-29T14:15:00+02:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "LINDVIK Marius (NOR)"
     },
     {
      "id": "fis-jp-r7803",
@@ -285,8 +285,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-11-29T15:20:00+02:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "EMBACHER Stephan (AUT)"
     }
    ]
   },
@@ -316,7 +316,7 @@
      "title": "Slalom",
      "discipline": "SL",
      "gender": "W",
-     "start": "2026-11-29T10:30:00-05:00",
+     "start": "2026-11-29T11:00:00-05:00",
      "status": "live",
      "winner": null
     }
