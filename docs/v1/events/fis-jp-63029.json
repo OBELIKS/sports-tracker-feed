@@ -16,7 +16,7 @@
    "discipline": "NH",
    "gender": "W",
    "start": "2026-11-28T12:00:00+01:00",
-   "status": "live",
+   "status": "scheduled",
    "winner": "PREVC Nika (SLO)",
    "results": [
     {
@@ -816,7 +816,7 @@
    "discipline": "NH",
    "gender": "W",
    "start": "2026-11-29T10:15:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": []
@@ -1119,5 +1119,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-11-28T15:35:41Z"
+ "fetchedAt": "2026-11-29T03:08:27Z"
 }

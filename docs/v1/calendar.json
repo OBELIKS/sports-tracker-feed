@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-28T22:20:59Z",
+ "generatedAt": "2026-11-29T03:08:27Z",
  "sports": [
   {
    "id": "alpine",
@@ -249,7 +249,7 @@
    "timeZone": "Europe/Helsinki",
    "startDate": "2026-11-27",
    "endDate": "2026-11-29",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63025&seasoncode=2027",
    "races": [
     {
@@ -276,7 +276,7 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-11-29T15:20:00+02:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -372,7 +372,7 @@
      "discipline": "NH",
      "gender": "W",
      "start": "2026-11-28T12:00:00+01:00",
-     "status": "live",
+     "status": "scheduled",
      "winner": "PREVC Nika (SLO)"
     },
     {
@@ -390,7 +390,7 @@
      "discipline": "NH",
      "gender": "W",
      "start": "2026-11-29T10:15:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
