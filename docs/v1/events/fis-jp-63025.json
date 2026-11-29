@@ -947,23 +947,12 @@
    "startList": []
   },
   {
-   "id": "fis-jp-r7803",
-   "title": "Individual Large Hill",
-   "discipline": "LH",
-   "gender": "M",
-   "start": "2026-11-29T15:20:00+02:00",
-   "status": "live",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
    "id": "fis-jp-r8044",
    "title": "Individual Large Hill Qualification",
    "discipline": "LH",
    "gender": "M",
-   "start": "2026-11-29",
-   "status": "scheduled",
+   "start": "2026-11-29T14:15:00+02:00",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": [
@@ -1273,7 +1262,18 @@
      "nation": "AUT"
     }
    ]
+  },
+  {
+   "id": "fis-jp-r7803",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-29T15:20:00+02:00",
+   "status": "live",
+   "winner": null,
+   "results": [],
+   "startList": []
   }
  ],
- "fetchedAt": "2026-11-29T03:08:27Z"
+ "fetchedAt": "2026-11-29T11:52:29Z"
 }

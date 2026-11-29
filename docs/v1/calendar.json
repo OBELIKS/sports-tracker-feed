@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29T03:08:27Z",
+ "generatedAt": "2026-11-29T11:52:29Z",
  "sports": [
   {
    "id": "alpine",
@@ -271,21 +271,21 @@
      "winner": "EMBACHER Stephan (AUT)"
     },
     {
+     "id": "fis-jp-r8044",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-11-29T14:15:00+02:00",
+     "status": "live",
+     "winner": null
+    },
+    {
      "id": "fis-jp-r7803",
      "title": "Individual Large Hill",
      "discipline": "LH",
      "gender": "M",
      "start": "2026-11-29T15:20:00+02:00",
      "status": "live",
-     "winner": null
-    },
-    {
-     "id": "fis-jp-r8044",
-     "title": "Individual Large Hill Qualification",
-     "discipline": "LH",
-     "gender": "M",
-     "start": "2026-11-29",
-     "status": "scheduled",
      "winner": null
     }
    ]
@@ -363,7 +363,7 @@
    "timeZone": "Europe/Vienna",
    "startDate": "2026-11-28",
    "endDate": "2026-11-29",
-   "status": "live",
+   "status": "scheduled",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63029&seasoncode=2027",
    "races": [
     {
@@ -385,22 +385,22 @@
      "winner": "FETTNER Lisa (AUT)"
     },
     {
+     "id": "fis-jp-r8045",
+     "title": "Individual Normal Hill Qualification",
+     "discipline": "NH",
+     "gender": "W",
+     "start": "2026-11-29T08:45:00+01:00",
+     "status": "finished",
+     "winner": "FETTNER Lisa (AUT)"
+    },
+    {
      "id": "fis-jp-r7820",
      "title": "Individual Normal Hill",
      "discipline": "NH",
      "gender": "W",
      "start": "2026-11-29T10:15:00+01:00",
-     "status": "live",
-     "winner": null
-    },
-    {
-     "id": "fis-jp-r8045",
-     "title": "Individual Normal Hill Qualification",
-     "discipline": "NH",
-     "gender": "W",
-     "start": "2026-11-29",
-     "status": "scheduled",
-     "winner": null
+     "status": "finished",
+     "winner": "PREVC Nika (SLO)"
     }
    ]
   },
