@@ -1,0 +1,429 @@
+{
+ "id": "f1-2026-monza",
+ "sport": "f1",
+ "name": "Italian Grand Prix",
+ "venue": "Monza",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2026-09-04",
+ "endDate": "2026-09-06",
+ "status": "finished",
+ "sourceUrl": "https://en.wikipedia.org/wiki/2026_Italian_Grand_Prix",
+ "races": [
+  {
+   "id": "f1-2026-monza-fp1",
+   "title": "Practice 1",
+   "discipline": "FP1",
+   "gender": "X",
+   "start": "2026-09-04T12:30:00+02:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": [],
+   "end": "2026-09-04T13:30:00+02:00"
+  },
+  {
+   "id": "f1-2026-monza-fp2",
+   "title": "Practice 2",
+   "discipline": "FP2",
+   "gender": "X",
+   "start": "2026-09-04T16:00:00+02:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": [],
+   "end": "2026-09-04T17:00:00+02:00"
+  },
+  {
+   "id": "f1-2026-monza-fp3",
+   "title": "Practice 3",
+   "discipline": "FP3",
+   "gender": "X",
+   "start": "2026-09-05T12:30:00+02:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": [],
+   "end": "2026-09-05T13:30:00+02:00"
+  },
+  {
+   "id": "f1-2026-monza-q",
+   "title": "Qualifying",
+   "discipline": "Q",
+   "gender": "X",
+   "start": "2026-09-05T16:00:00+02:00",
+   "status": "finished",
+   "winner": "Pierre Gasly (FRA)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "10",
+     "name": "Pierre Gasly",
+     "nation": "FRA",
+     "value": "1:21.786",
+     "detail": "Alpine F1 Team"
+    },
+    {
+     "rank": 2,
+     "bib": "63",
+     "name": "George Russell",
+     "nation": "GBR",
+     "value": "1:21.846",
+     "detail": "Mercedes"
+    },
+    {
+     "rank": 3,
+     "bib": "81",
+     "name": "Oscar Piastri",
+     "nation": "AUS",
+     "value": "1:21.966",
+     "detail": "McLaren"
+    },
+    {
+     "rank": 4,
+     "bib": "16",
+     "name": "Charles Leclerc",
+     "nation": "MON",
+     "value": "1:22.004",
+     "detail": "Ferrari"
+    },
+    {
+     "rank": 5,
+     "bib": "44",
+     "name": "Lewis Hamilton",
+     "nation": "GBR",
+     "value": "1:22.011",
+     "detail": "Ferrari"
+    },
+    {
+     "rank": 6,
+     "bib": "3",
+     "name": "Max Verstappen",
+     "nation": "NED",
+     "value": "1:22.070",
+     "detail": "Red Bull"
+    },
+    {
+     "rank": 7,
+     "bib": "12",
+     "name": "Andrea Kimi Antonelli",
+     "nation": "ITA",
+     "value": "1:22.093",
+     "detail": "Mercedes"
+    },
+    {
+     "rank": 8,
+     "bib": "43",
+     "name": "Franco Colapinto",
+     "nation": "ARG",
+     "value": "1:22.220",
+     "detail": "Alpine F1 Team"
+    },
+    {
+     "rank": 9,
+     "bib": "1",
+     "name": "Lando Norris",
+     "nation": "GBR",
+     "value": "1:22.256",
+     "detail": "McLaren"
+    },
+    {
+     "rank": 10,
+     "bib": "41",
+     "name": "Arvid Lindblad",
+     "nation": "GBR",
+     "value": "1:22.286",
+     "detail": "RB F1 Team"
+    },
+    {
+     "rank": 11,
+     "bib": "5",
+     "name": "Gabriel Bortoleto",
+     "nation": "BRA",
+     "value": "1:22.517",
+     "detail": "Audi"
+    },
+    {
+     "rank": 12,
+     "bib": "87",
+     "name": "Oliver Bearman",
+     "nation": "GBR",
+     "value": "1:22.756",
+     "detail": "Haas F1 Team"
+    },
+    {
+     "rank": 13,
+     "bib": "27",
+     "name": "Nico Hülkenberg",
+     "nation": "GER",
+     "value": "1:22.779",
+     "detail": "Audi"
+    },
+    {
+     "rank": 14,
+     "bib": "30",
+     "name": "Liam Lawson",
+     "nation": "NZL",
+     "value": "1:22.821",
+     "detail": "Red Bull"
+    },
+    {
+     "rank": 15,
+     "bib": "55",
+     "name": "Carlos Sainz",
+     "nation": "ESP",
+     "value": "1:23.453",
+     "detail": "Williams"
+    },
+    {
+     "rank": 16,
+     "bib": "31",
+     "name": "Esteban Ocon",
+     "nation": "FRA",
+     "value": "1:23.454",
+     "detail": "Haas F1 Team"
+    },
+    {
+     "rank": 17,
+     "bib": "22",
+     "name": "Yuki Tsunoda",
+     "nation": "JPN",
+     "value": "1:23.755",
+     "detail": "RB F1 Team"
+    },
+    {
+     "rank": 18,
+     "bib": "23",
+     "name": "Alexander Albon",
+     "nation": "THA",
+     "value": "1:24.356",
+     "detail": "Williams"
+    },
+    {
+     "rank": 19,
+     "bib": "77",
+     "name": "Valtteri Bottas",
+     "nation": "FIN",
+     "value": "1:24.364",
+     "detail": "Cadillac F1 Team"
+    },
+    {
+     "rank": 20,
+     "bib": "11",
+     "name": "Sergio Pérez",
+     "nation": "MEX",
+     "value": "1:24.595",
+     "detail": "Cadillac F1 Team"
+    },
+    {
+     "rank": 21,
+     "bib": "14",
+     "name": "Fernando Alonso",
+     "nation": "ESP",
+     "value": "1:25.150",
+     "detail": "Aston Martin"
+    },
+    {
+     "rank": 22,
+     "bib": "18",
+     "name": "Lance Stroll",
+     "nation": "CAN",
+     "value": "1:25.222",
+     "detail": "Aston Martin"
+    }
+   ],
+   "startList": [],
+   "end": "2026-09-05T17:00:00+02:00"
+  },
+  {
+   "id": "f1-2026-monza-r",
+   "title": "Race",
+   "discipline": "R",
+   "gender": "X",
+   "start": "2026-09-06T15:00:00+02:00",
+   "status": "finished",
+   "winner": "Andrea Kimi Antonelli (ITA)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "12",
+     "name": "Andrea Kimi Antonelli",
+     "nation": "ITA",
+     "value": "1:51:15.281",
+     "detail": "Mercedes"
+    },
+    {
+     "rank": 2,
+     "bib": "63",
+     "name": "George Russell",
+     "nation": "GBR",
+     "value": "+3.857",
+     "detail": "Mercedes"
+    },
+    {
+     "rank": 3,
+     "bib": "3",
+     "name": "Max Verstappen",
+     "nation": "NED",
+     "value": "+14.718",
+     "detail": "Red Bull"
+    },
+    {
+     "rank": 4,
+     "bib": "1",
+     "name": "Lando Norris",
+     "nation": "GBR",
+     "value": "+19.056",
+     "detail": "McLaren"
+    },
+    {
+     "rank": 5,
+     "bib": "81",
+     "name": "Oscar Piastri",
+     "nation": "AUS",
+     "value": "+19.253",
+     "detail": "McLaren"
+    },
+    {
+     "rank": 6,
+     "bib": "44",
+     "name": "Lewis Hamilton",
+     "nation": "GBR",
+     "value": "+24.655",
+     "detail": "Ferrari"
+    },
+    {
+     "rank": 7,
+     "bib": "10",
+     "name": "Pierre Gasly",
+     "nation": "FRA",
+     "value": "+27.351",
+     "detail": "Alpine F1 Team"
+    },
+    {
+     "rank": 8,
+     "bib": "41",
+     "name": "Arvid Lindblad",
+     "nation": "GBR",
+     "value": "+45.136",
+     "detail": "RB F1 Team"
+    },
+    {
+     "rank": 9,
+     "bib": "43",
+     "name": "Franco Colapinto",
+     "nation": "ARG",
+     "value": "+47.353",
+     "detail": "Alpine F1 Team"
+    },
+    {
+     "rank": 10,
+     "bib": "22",
+     "name": "Yuki Tsunoda",
+     "nation": "JPN",
+     "value": "+58.187",
+     "detail": "RB F1 Team"
+    },
+    {
+     "rank": 11,
+     "bib": "5",
+     "name": "Gabriel Bortoleto",
+     "nation": "BRA",
+     "value": "+1:05.187",
+     "detail": "Audi"
+    },
+    {
+     "rank": 12,
+     "bib": "27",
+     "name": "Nico Hülkenberg",
+     "nation": "GER",
+     "value": "+1:06.187",
+     "detail": "Audi"
+    },
+    {
+     "rank": 13,
+     "bib": "55",
+     "name": "Carlos Sainz",
+     "nation": "ESP",
+     "value": "+1:14.117",
+     "detail": "Williams"
+    },
+    {
+     "rank": 14,
+     "bib": "30",
+     "name": "Liam Lawson",
+     "nation": "NZL",
+     "value": "+1:15.609",
+     "detail": "Red Bull"
+    },
+    {
+     "rank": 15,
+     "bib": "87",
+     "name": "Oliver Bearman",
+     "nation": "GBR",
+     "value": "+1:18.958",
+     "detail": "Haas F1 Team"
+    },
+    {
+     "rank": 16,
+     "bib": "31",
+     "name": "Esteban Ocon",
+     "nation": "FRA",
+     "value": "+1 Lap",
+     "detail": "Haas F1 Team"
+    },
+    {
+     "rank": 17,
+     "bib": "23",
+     "name": "Alexander Albon",
+     "nation": "THA",
+     "value": "+1 Lap",
+     "detail": "Williams"
+    },
+    {
+     "rank": 18,
+     "bib": "11",
+     "name": "Sergio Pérez",
+     "nation": "MEX",
+     "value": "+1 Lap",
+     "detail": "Cadillac F1 Team"
+    },
+    {
+     "rank": 19,
+     "bib": "77",
+     "name": "Valtteri Bottas",
+     "nation": "FIN",
+     "value": "+2 Laps",
+     "detail": "Cadillac F1 Team"
+    },
+    {
+     "rank": 20,
+     "bib": "18",
+     "name": "Lance Stroll",
+     "nation": "CAN",
+     "value": "Retired",
+     "detail": "Aston Martin"
+    },
+    {
+     "rank": 21,
+     "bib": "14",
+     "name": "Fernando Alonso",
+     "nation": "ESP",
+     "value": "Retired",
+     "detail": "Aston Martin"
+    },
+    {
+     "rank": 22,
+     "bib": "16",
+     "name": "Charles Leclerc",
+     "nation": "MON",
+     "value": "Retired",
+     "detail": "Ferrari"
+    }
+   ],
+   "startList": [],
+   "end": "2026-09-06T17:00:00+02:00"
+  }
+ ],
+ "fetchedAt": "2026-12-01T19:56:30Z"
+}
