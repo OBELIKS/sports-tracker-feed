@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63040",
+ "sport": "skijumping",
+ "name": "Lake Placid",
+ "venue": "Lake Placid",
+ "country": "USA",
+ "timeZone": "America/New_York",
+ "startDate": "2027-02-05",
+ "endDate": "2027-02-07",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63040&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

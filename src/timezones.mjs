@@ -55,3 +55,23 @@ export function localToIso(date, time, zone) {
   const mm = String(a % 60).padStart(2, '0');
   return `${date}T${String(h).padStart(2, '0')}:${String(mi).padStart(2, '0')}:00${sign}${hh}:${mm}`;
 }
+
+/** UTC instant (ms) -> ISO string in the zone with its DST-correct offset. */
+export function instantToZoned(utcMs, zone) {
+  const off = offsetMinutes(utcMs, zone);
+  const local = new Date(Math.floor(utcMs / 60000) * 60000 + off * 60000).toISOString();
+  const sign = off < 0 ? '-' : '+';
+  const a = Math.abs(off);
+  const hh = String(Math.floor(a / 60)).padStart(2, '0');
+  const mm = String(a % 60).padStart(2, '0');
+  return `${local.slice(0, 19)}${sign}${hh}:${mm}`;
+}
+
+/** "2026-12-06", "13:00:00Z", "Asia/Dubai" -> "2026-12-06T17:00:00+04:00". */
+export function utcToZoned(dateUtc, timeUtc, zone) {
+  const t = String(timeUtc).replace(/Z$/, '');
+  const [h, mi, s = '0'] = t.split(':');
+  const ms = Date.parse(`${dateUtc}T${h.padStart(2, '0')}:${mi}:${String(s).padStart(2, '0')}Z`);
+  if (Number.isNaN(ms)) throw new Error(`invalid UTC date/time "${dateUtc} ${timeUtc}"`);
+  return instantToZoned(ms, zone);
+}

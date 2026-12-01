@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62997",
+ "sport": "alpine",
+ "name": "Bormio",
+ "venue": "Bormio",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2026-12-26",
+ "endDate": "2026-12-29",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

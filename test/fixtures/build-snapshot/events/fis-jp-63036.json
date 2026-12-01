@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63036",
+ "sport": "skijumping",
+ "name": "Zao",
+ "venue": "Zao",
+ "country": "JPN",
+ "timeZone": "Asia/Tokyo",
+ "startDate": "2027-01-19",
+ "endDate": "2027-01-20",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63036&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63043",
+ "sport": "skijumping",
+ "name": "Vikersund",
+ "venue": "Vikersund",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2027-02-18",
+ "endDate": "2027-02-21",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63043&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

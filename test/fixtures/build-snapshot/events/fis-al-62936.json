@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62936",
+ "sport": "alpine",
+ "name": "Kvitfjell",
+ "venue": "Kvitfjell",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2027-03-09",
+ "endDate": "2027-03-13",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62936&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

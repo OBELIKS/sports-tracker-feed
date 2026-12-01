@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62943",
+ "sport": "alpine",
+ "name": "Madonna di Campiglio",
+ "venue": "Madonna di Campiglio",
+ "country": "ITA",
+ "timeZone": "Europe/Rome",
+ "startDate": "2026-12-23",
+ "endDate": "2026-12-23",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62943&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

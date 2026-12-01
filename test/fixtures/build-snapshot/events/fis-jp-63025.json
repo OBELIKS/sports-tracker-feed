@@ -1,0 +1,185 @@
+{
+ "id": "fis-jp-63025",
+ "sport": "skijumping",
+ "name": "Ruka",
+ "venue": "Ruka",
+ "country": "FIN",
+ "timeZone": "Europe/Helsinki",
+ "startDate": "2026-11-27",
+ "endDate": "2026-11-29",
+ "status": "live",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63025&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7801",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-27T18:15:00+02:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7802",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-28T17:30:00+02:00",
+   "status": "live",
+   "winner": null,
+   "results": [],
+   "startList": [
+    {
+     "bib": "50",
+     "name": "KESSELI Juri",
+     "nation": "SUI"
+    },
+    {
+     "bib": "49",
+     "name": "VAGUL Kaimar",
+     "nation": "EST"
+    },
+    {
+     "bib": "48",
+     "name": "PALOSAARI Vilho",
+     "nation": "FIN"
+    },
+    {
+     "bib": "47",
+     "name": "KAPUSTIK Hektor",
+     "nation": "SVK"
+    },
+    {
+     "bib": "46",
+     "name": "PREVC Domen",
+     "nation": "SLO"
+    },
+    {
+     "bib": "45",
+     "name": "VALTO Kasperi",
+     "nation": "FIN"
+    },
+    {
+     "bib": "44",
+     "name": "SATO Yukiya",
+     "nation": "JPN"
+    },
+    {
+     "bib": "43",
+     "name": "BRESADOLA Giovanni",
+     "nation": "ITA"
+    },
+    {
+     "bib": "42",
+     "name": "COLBY Jason",
+     "nation": "USA"
+    },
+    {
+     "bib": "41",
+     "name": "KOT Maciej",
+     "nation": "POL"
+    },
+    {
+     "bib": "40",
+     "name": "UNGLAUBE Max",
+     "nation": "GER"
+    },
+    {
+     "bib": "39",
+     "name": "NOUSIAINEN Eetu",
+     "nation": "FIN"
+    },
+    {
+     "bib": "38",
+     "name": "KUISMA Tomas",
+     "nation": "FIN"
+    },
+    {
+     "bib": "37",
+     "name": "FRANTZ Tate",
+     "nation": "USA"
+    },
+    {
+     "bib": "36",
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT"
+    },
+    {
+     "bib": "35",
+     "name": "MIZERNYKH Ilya",
+     "nation": "KAZ"
+    },
+    {
+     "bib": "34",
+     "name": "FORFANG Johann Andre",
+     "nation": "NOR"
+    },
+    {
+     "bib": "33",
+     "name": "PASCHKE Pius",
+     "nation": "GER"
+    },
+    {
+     "bib": "32",
+     "name": "KOUDELKA Roman",
+     "nation": "CZE"
+    },
+    {
+     "bib": "31",
+     "name": "FOUBERT Valentin",
+     "nation": "FRA"
+    },
+    {
+     "bib": "30",
+     "name": "PEIER Killian",
+     "nation": "SUI"
+    },
+    {
+     "bib": "29",
+     "name": "NAKAMURA Naoki",
+     "nation": "JPN"
+    },
+    {
+     "bib": "28",
+     "name": "IMHOF Remo",
+     "nation": "SUI"
+    },
+    {
+     "bib": "27",
+     "name": "GRANERUD Halvor Egner",
+     "nation": "NOR"
+    },
+    {
+     "bib": "26",
+     "name": "WELLINGER Andreas",
+     "nation": "GER"
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-r7803",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-29T15:20:00+02:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r8044",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-29",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

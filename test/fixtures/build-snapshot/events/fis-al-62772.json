@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62772",
+ "sport": "alpine",
+ "name": "Levi",
+ "venue": "Levi",
+ "country": "FIN",
+ "timeZone": "Europe/Helsinki",
+ "startDate": "2026-11-14",
+ "endDate": "2026-11-15",
+ "status": "finished",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62772&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

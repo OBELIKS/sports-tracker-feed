@@ -1,0 +1,278 @@
+{
+ "id": "fis-al-62771",
+ "sport": "alpine",
+ "name": "Soelden",
+ "venue": "Soelden",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2026-10-24",
+ "endDate": "2026-10-25",
+ "status": "finished",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62771&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-al-r131577",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2026-10-24T10:30:00+02:00",
+   "status": "finished",
+   "winner": "MOLTZAN Paula (USA)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "6",
+     "name": "MOLTZAN Paula",
+     "nation": "USA",
+     "value": "2:14.82",
+     "detail": "1:07.86 / 1:06.96"
+    },
+    {
+     "rank": 2,
+     "bib": "10",
+     "name": "COLTURI Lara",
+     "nation": "ALB",
+     "value": "2:14.83",
+     "detail": "1:08.05 / 1:06.78"
+    },
+    {
+     "rank": 3,
+     "bib": "16",
+     "name": "AICHER Emma",
+     "nation": "GER",
+     "value": "2:15.34",
+     "detail": "1:08.52 / 1:06.82"
+    },
+    {
+     "rank": 4,
+     "bib": "3",
+     "name": "HECTOR Sara",
+     "nation": "SWE",
+     "value": "2:15.45",
+     "detail": "1:07.41 / 1:08.04"
+    },
+    {
+     "rank": 5,
+     "bib": "21",
+     "name": "ZENERE Asja",
+     "nation": "ITA",
+     "value": "2:15.54",
+     "detail": "1:08.77 / 1:06.77"
+    },
+    {
+     "rank": 6,
+     "bib": "7",
+     "name": "RAST Camille",
+     "nation": "SUI",
+     "value": "2:15.63",
+     "detail": "1:07.64 / 1:07.99"
+    },
+    {
+     "rank": 7,
+     "bib": "5",
+     "name": "SHIFFRIN Mikaela",
+     "nation": "USA",
+     "value": "2:15.65",
+     "detail": "1:07.27 / 1:08.38"
+    },
+    {
+     "rank": 8,
+     "bib": "1",
+     "name": "ROBINSON Alice",
+     "nation": "NZL",
+     "value": "2:15.83",
+     "detail": "1:08.63 / 1:07.20"
+    },
+    {
+     "rank": 9,
+     "bib": "29",
+     "name": "GRITSCH Franziska",
+     "nation": "AUT",
+     "value": "2:15.94",
+     "detail": "1:08.75 / 1:07.19"
+    },
+    {
+     "rank": 9,
+     "bib": "15",
+     "name": "GASIENICA-DANIEL Maryna",
+     "nation": "POL",
+     "value": "2:15.94",
+     "detail": "1:09.78 / 1:06.16"
+    },
+    {
+     "rank": 11,
+     "bib": "9",
+     "name": "LJUTIC Zrinka",
+     "nation": "CRO",
+     "value": "2:16.17",
+     "detail": "1:08.61 / 1:07.56"
+    },
+    {
+     "rank": 12,
+     "bib": "24",
+     "name": "ALPHAND Estelle",
+     "nation": "SWE",
+     "value": "2:16.32",
+     "detail": "1:08.28 / 1:08.04"
+    },
+    {
+     "rank": 13,
+     "bib": "23",
+     "name": "HURT A J",
+     "nation": "USA",
+     "value": "2:16.43",
+     "detail": "1:08.65 / 1:07.78"
+    },
+    {
+     "rank": 14,
+     "bib": "27",
+     "name": "BOCOCK Elisabeth",
+     "nation": "USA",
+     "value": "2:16.44",
+     "detail": "1:08.96 / 1:07.48"
+    },
+    {
+     "rank": 15,
+     "bib": "30",
+     "name": "LOEVBLOM Hilma",
+     "nation": "SWE",
+     "value": "2:16.47",
+     "detail": "1:09.17 / 1:07.30"
+    },
+    {
+     "rank": 16,
+     "bib": "14",
+     "name": "O'BRIEN Nina",
+     "nation": "USA",
+     "value": "2:16.51",
+     "detail": "1:09.25 / 1:07.26"
+    },
+    {
+     "rank": 16,
+     "bib": "11",
+     "name": "HOLTMANN Mina Fuerst",
+     "nation": "NOR",
+     "value": "2:16.51",
+     "detail": "1:08.44 / 1:08.07"
+    },
+    {
+     "rank": 18,
+     "bib": "12",
+     "name": "DELLA MEA Lara",
+     "nation": "ITA",
+     "value": "2:16.55",
+     "detail": "1:09.32 / 1:07.23"
+    },
+    {
+     "rank": 19,
+     "bib": "46",
+     "name": "ARONSSON ELFMAN Hanna",
+     "nation": "SWE",
+     "value": "2:16.59",
+     "detail": "1:09.04 / 1:07.55"
+    },
+    {
+     "rank": 20,
+     "bib": "17",
+     "name": "HOLDENER Wendy",
+     "nation": "SUI",
+     "value": "2:16.74",
+     "detail": "1:09.60 / 1:07.14"
+    },
+    {
+     "rank": 20,
+     "bib": "4",
+     "name": "STJERNESUND Thea Louise",
+     "nation": "NOR",
+     "value": "2:16.74",
+     "detail": "1:08.53 / 1:08.21"
+    },
+    {
+     "rank": 22,
+     "bib": "13",
+     "name": "DUERR Lena",
+     "nation": "GER",
+     "value": "2:16.79",
+     "detail": "1:09.44 / 1:07.35"
+    },
+    {
+     "rank": 23,
+     "bib": "18",
+     "name": "VLHOVA Petra",
+     "nation": "SVK",
+     "value": "2:16.90",
+     "detail": "1:08.58 / 1:08.32"
+    },
+    {
+     "rank": 24,
+     "bib": "42",
+     "name": "WILD Simone",
+     "nation": "SUI",
+     "value": "2:16.92",
+     "detail": "1:09.67 / 1:07.25"
+    },
+    {
+     "rank": 25,
+     "bib": "48",
+     "name": "GROB Stefanie",
+     "nation": "SUI",
+     "value": "2:16.97",
+     "detail": "1:09.44 / 1:07.53"
+    },
+    {
+     "rank": 26,
+     "bib": "32",
+     "name": "WEIDLE-WINKELMANN Kira",
+     "nation": "GER",
+     "value": "2:16.98",
+     "detail": "1:09.20 / 1:07.78"
+    },
+    {
+     "rank": 27,
+     "bib": "8",
+     "name": "RICHARDSON Britt",
+     "nation": "CAN",
+     "value": "2:17.11",
+     "detail": "1:07.80 / 1:09.31"
+    },
+    {
+     "rank": 28,
+     "bib": "22",
+     "name": "KASPER Vanessa",
+     "nation": "SUI",
+     "value": "2:17.61",
+     "detail": "1:09.81 / 1:07.80"
+    },
+    {
+     "rank": 29,
+     "bib": "41",
+     "name": "PAZZAGLIA Alice",
+     "nation": "ITA",
+     "value": "2:18.40",
+     "detail": "1:09.27 / 1:09.13"
+    },
+    {
+     "rank": 30,
+     "bib": "20",
+     "name": "DVORNIK Neja",
+     "nation": "SLO",
+     "value": "2:18.65",
+     "detail": "1:09.14 / 1:09.51"
+    }
+   ],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131578",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "M",
+   "start": "2026-10-25T10:00:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

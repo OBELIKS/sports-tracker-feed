@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63044",
+ "sport": "skijumping",
+ "name": "Oslo",
+ "venue": "Oslo",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2027-03-13",
+ "endDate": "2027-03-14",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63044&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

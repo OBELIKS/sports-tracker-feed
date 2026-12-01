@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63029",
+ "sport": "skijumping",
+ "name": "Hinzenbach",
+ "venue": "Hinzenbach",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2026-11-28",
+ "endDate": "2026-11-29",
+ "status": "live",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63029&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

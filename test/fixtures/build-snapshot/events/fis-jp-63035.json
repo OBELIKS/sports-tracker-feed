@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63035",
+ "sport": "skijumping",
+ "name": "Zhangjiakou",
+ "venue": "Zhangjiakou",
+ "country": "CHN",
+ "timeZone": "Asia/Shanghai",
+ "startDate": "2027-01-15",
+ "endDate": "2027-01-16",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63035&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

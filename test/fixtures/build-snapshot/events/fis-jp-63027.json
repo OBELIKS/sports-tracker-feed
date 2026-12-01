@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63027",
+ "sport": "skijumping",
+ "name": "Titisee-Neustadt",
+ "venue": "Titisee-Neustadt",
+ "country": "GER",
+ "timeZone": "Europe/Berlin",
+ "startDate": "2026-12-11",
+ "endDate": "2026-12-13",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

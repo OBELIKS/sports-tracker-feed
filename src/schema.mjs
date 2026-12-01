@@ -7,7 +7,7 @@ export const SPORTS = [
   { id: 'alpine', name: 'Alpine skiing', available: true },
   { id: 'biathlon', name: 'Biathlon', available: false },
   { id: 'skijumping', name: 'Ski jumping', available: true },
-  { id: 'f1', name: 'Formula 1', available: false },
+  { id: 'f1', name: 'Formula 1', available: true },
   { id: 'f2', name: 'Formula 2', available: false },
   { id: 'f3', name: 'Formula 3', available: false },
   { id: 'motogp', name: 'MotoGP', available: false },
@@ -29,6 +29,10 @@ function validRace(r, p, errs) {
   if (!isStr(r.discipline)) errs.push(`${p}.discipline missing`);
   if (!['M', 'W', 'X'].includes(r.gender)) errs.push(`${p}.gender invalid: ${r.gender}`);
   if (!(isStr(r.start) && (DATE_RE.test(r.start) || ISO_RE.test(r.start)))) errs.push(`${p}.start invalid: ${r.start}`);
+  if (r.end !== undefined) {
+    if (!(isStr(r.end) && ISO_RE.test(r.end))) errs.push(`${p}.end invalid: ${r.end}`);
+    else if (ISO_RE.test(r.start) && !(Date.parse(r.end) > Date.parse(r.start))) errs.push(`${p}.end must be after start`);
+  }
   if (!STATUSES.includes(r.status)) errs.push(`${p}.status invalid: ${r.status}`);
   if (!(r.winner === null || isStr(r.winner))) errs.push(`${p}.winner must be string or null`);
   if (r.results !== undefined) {

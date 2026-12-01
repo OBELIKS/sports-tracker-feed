@@ -1,10 +1,13 @@
 # sports-tracker-feed
 
 Collects sport calendars, race schedules and results from public pages into static JSON, served by GitHub Pages.
-It feeds a personal Android app (SportsTracker). Phase 1: FIS World Cup alpine skiing and ski jumping, season 2026/27.
+It feeds a personal Android app (SportsTracker). Phase 1: FIS World Cup alpine skiing and ski jumping, season 2026/27. Phase 2: Formula 1 (sessions and results).
 
-Data: FIS, fis-ski.com. Personal, non-commercial use only. The collector uses public pages with a normal request,
-one request at a time, at least 500 ms apart, and an identifying User-Agent.
+Data sources (personal, non-commercial use only):
+- Winter sports: FIS, fis-ski.com (public pages, one request at a time, at least 500 ms apart, identifying User-Agent).
+- Formula 1: [Jolpica-F1 API](https://github.com/jolpica/jolpica-f1) (Ergast-compatible), at most one request every 2 s.
+  Jolpica data is licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the F1 data in
+  `docs/` is shared under the same license.
 
 ## Output
 
@@ -27,4 +30,4 @@ when something changed. Runs are incremental: only events near today are refetch
 
 ## License
 
-MIT, see `LICENSE`. The data itself belongs to its source.
+Code: MIT, see `LICENSE`. The data itself belongs to its source (F1 data: CC BY-NC-SA 4.0, see above).

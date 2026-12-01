@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62811",
+ "sport": "alpine",
+ "name": "Beaver Creek",
+ "venue": "Beaver Creek",
+ "country": "USA",
+ "timeZone": "America/Denver",
+ "startDate": "2026-12-09",
+ "endDate": "2026-12-13",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62811&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

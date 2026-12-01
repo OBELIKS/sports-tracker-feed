@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63042",
+ "sport": "skijumping",
+ "name": "Villach",
+ "venue": "Villach",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-02-20",
+ "endDate": "2027-02-21",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63042&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

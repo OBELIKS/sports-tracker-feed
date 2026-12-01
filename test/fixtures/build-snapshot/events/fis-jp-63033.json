@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63033",
+ "sport": "skijumping",
+ "name": "Bischofshofen",
+ "venue": "Bischofshofen",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-01-05",
+ "endDate": "2027-01-06",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63033&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

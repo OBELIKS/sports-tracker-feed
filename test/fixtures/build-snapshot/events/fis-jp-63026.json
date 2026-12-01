@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63026",
+ "sport": "skijumping",
+ "name": "Wisla",
+ "venue": "Wisla",
+ "country": "POL",
+ "timeZone": "Europe/Warsaw",
+ "startDate": "2026-12-04",
+ "endDate": "2026-12-06",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62951",
+ "sport": "alpine",
+ "name": "Saalbach",
+ "venue": "Saalbach",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-02-25",
+ "endDate": "2027-02-28",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62951&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

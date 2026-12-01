@@ -1,0 +1,315 @@
+{
+ "id": "fis-jp-63024",
+ "sport": "skijumping",
+ "name": "Lillehammer",
+ "venue": "Lillehammer",
+ "country": "NOR",
+ "timeZone": "Europe/Oslo",
+ "startDate": "2026-11-20",
+ "endDate": "2026-11-22",
+ "status": "finished",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63024&seasoncode=2027",
+ "races": [
+  {
+   "id": "fis-jp-r7798",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-11-20T10:30:00+01:00",
+   "status": "finished",
+   "winner": "KVANDAL Eirin Maria (NOR)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "3",
+     "name": "KVANDAL Eirin Maria",
+     "nation": "NOR",
+     "value": "281.5",
+     "detail": "135.5 m / 130.0 m"
+    },
+    {
+     "rank": 2,
+     "bib": "1",
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "nation": "NOR",
+     "value": "263.8",
+     "detail": "122.5 m / 130.0 m"
+    },
+    {
+     "rank": 3,
+     "bib": "2",
+     "name": "HANSEN Gyda Westvold",
+     "nation": "NOR",
+     "value": "263.1",
+     "detail": "134.5 m / 119.5 m"
+    },
+    {
+     "rank": 4,
+     "bib": "14",
+     "name": "STROEM Anna Odine",
+     "nation": "NOR",
+     "value": "243.4",
+     "detail": "124.5 m / 127.0 m"
+    },
+    {
+     "rank": 5,
+     "bib": "5",
+     "name": "TRAASERUD Heidi Dyhre",
+     "nation": "NOR",
+     "value": "232.0",
+     "detail": "133.5 m / 120.5 m"
+    },
+    {
+     "rank": 6,
+     "bib": "29",
+     "name": "WIEGELE Hannah",
+     "nation": "AUT",
+     "value": "225.7",
+     "detail": "123.0 m / 124.0 m"
+    },
+    {
+     "rank": 7,
+     "bib": "11",
+     "name": "VODAN Nika",
+     "nation": "SLO",
+     "value": "221.7",
+     "detail": "123.5 m / 127.0 m"
+    },
+    {
+     "rank": 8,
+     "bib": "6",
+     "name": "FREITAG Selina",
+     "nation": "GER",
+     "value": "218.5",
+     "detail": "117.0 m / 124.0 m"
+    },
+    {
+     "rank": 9,
+     "bib": "4",
+     "name": "MARUYAMA Nozomi",
+     "nation": "JPN",
+     "value": "216.8",
+     "detail": "117.5 m / 120.5 m"
+    },
+    {
+     "rank": 10,
+     "bib": "10",
+     "name": "REISCH Agnes",
+     "nation": "GER",
+     "value": "216.5",
+     "detail": "123.0 m / 118.5 m"
+    },
+    {
+     "rank": 11,
+     "bib": "27",
+     "name": "MIYAJIMA Ringo",
+     "nation": "JPN",
+     "value": "215.8",
+     "detail": "124.0 m / 124.5 m"
+    },
+    {
+     "rank": 12,
+     "bib": "21",
+     "name": "ZENG Ping",
+     "nation": "CHN",
+     "value": "214.8",
+     "detail": "129.5 m / 117.5 m"
+    },
+    {
+     "rank": 13,
+     "bib": "17",
+     "name": "STRATE Abigail",
+     "nation": "CAN",
+     "value": "213.9",
+     "detail": "127.0 m / 118.0 m"
+    },
+    {
+     "rank": 14,
+     "bib": "9",
+     "name": "SETO Yuka",
+     "nation": "JPN",
+     "value": "199.5",
+     "detail": "117.5 m / 123.0 m"
+    },
+    {
+     "rank": 15,
+     "bib": "20",
+     "name": "KOVACIC Maja",
+     "nation": "SLO",
+     "value": "198.8",
+     "detail": "125.0 m / 106.5 m"
+    },
+    {
+     "rank": 16,
+     "bib": "26",
+     "name": "RAUTIONAHO Jenny",
+     "nation": "FIN",
+     "value": "197.5",
+     "detail": "132.0 m / 111.0 m"
+    },
+    {
+     "rank": 17,
+     "bib": "8",
+     "name": "PREVC Nika",
+     "nation": "SLO",
+     "value": "197.1",
+     "detail": "114.0 m / 116.0 m"
+    },
+    {
+     "rank": 18,
+     "bib": "35",
+     "name": "TWARDOSZ Anna",
+     "nation": "POL",
+     "value": "195.3",
+     "detail": "117.5 m / 115.5 m"
+    },
+    {
+     "rank": 19,
+     "bib": "7",
+     "name": "ITO Yuki",
+     "nation": "JPN",
+     "value": "195.1",
+     "detail": "110.5 m / 119.0 m"
+    },
+    {
+     "rank": 20,
+     "bib": "22",
+     "name": "GRAESLI Kjersti",
+     "nation": "NOR",
+     "value": "188.4",
+     "detail": "121.0 m / 117.5 m"
+    },
+    {
+     "rank": 21,
+     "bib": "15",
+     "name": "MALSINER Jessica",
+     "nation": "ITA",
+     "value": "188.1",
+     "detail": "113.0 m / 116.0 m"
+    },
+    {
+     "rank": 22,
+     "bib": "23",
+     "name": "SEYFARTH Juliane",
+     "nation": "GER",
+     "value": "187.5",
+     "detail": "114.0 m / 112.5 m"
+    },
+    {
+     "rank": 23,
+     "bib": "13",
+     "name": "FETTNER Lisa",
+     "nation": "AUT",
+     "value": "186.0",
+     "detail": "120.5 m / 112.0 m"
+    },
+    {
+     "rank": 24,
+     "bib": "34",
+     "name": "ARNET Sina",
+     "nation": "SUI",
+     "value": "174.5",
+     "detail": "115.0 m / 113.0 m"
+    },
+    {
+     "rank": 25,
+     "bib": "28",
+     "name": "GOERLICH Luisa",
+     "nation": "GER",
+     "value": "171.4",
+     "detail": "115.5 m / 108.0 m"
+    }
+   ],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7796",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-20T14:00:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7794",
+   "title": "Team Large Hill",
+   "discipline": "LH",
+   "gender": "X",
+   "start": "2026-11-20T16:00:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7799",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-11-21T14:35:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7795",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-21T16:50:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r8011",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-11-22T10:30:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7800",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-11-22T12:00:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r8010",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-22T14:30:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7797",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-11-22T16:00:00+01:00",
+   "status": "finished",
+   "winner": null,
+   "results": [],
+   "startList": []
+  }
+ ],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

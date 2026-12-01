@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62940",
+ "sport": "alpine",
+ "name": "Val d'Isere",
+ "venue": "Val d'Isere",
+ "country": "FRA",
+ "timeZone": "Europe/Paris",
+ "startDate": "2026-12-12",
+ "endDate": "2026-12-13",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

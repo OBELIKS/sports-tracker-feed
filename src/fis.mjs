@@ -4,10 +4,12 @@
  * - parseCalendar(html, sport)  -> events of a calendar page (one row per event, de-duplicated by id)
  * - parseEventDetails(html)     -> races of an event details page (date, venue-local time, gender, status)
  * - parseRace(html)             -> results table or start list of a race page
- * - createFetcher()             -> sequential fetcher with request counter and >= 500 ms spacing
+ * - createFetcher()             -> sequential fetcher with request counter and >= 600 ms spacing
+ * - fisSource                   -> source object for build.mjs (see sources.mjs)
  */
 import * as cheerio from 'cheerio';
-import { localToIso } from './timezones.mjs';
+import { localToIso, zoneFor } from './timezones.mjs';
+import { selectEvents, raceStartMs, iso, DAY } from './sources.mjs';
 
 export const UA = 'sports-tracker-feed/1.0 (personal, non-commercial; https://github.com/OBELIKS/sports-tracker-feed)';
 export const SPORT_FIS = {
@@ -179,21 +181,99 @@ export function parseRace(html) {
   return { results, startList };
 }
 
-/** Sequential fetcher: counts requests, waits >= minGapMs between them. */
-export function createFetcher({ minGapMs = 600 } = {}) {
+
+/** Sequential fetcher: counts requests, waits >= minGapMs between them. Errors carry `.isFetch = true`. */
+export function createFetcher({ minGapMs = 600, accept = 'text/html' } = {}) {
   let last = 0;
   const f = {
     requests: 0,
-    async get(url) {
+    /** One retry after HTTP 429 when the server asks to wait <= 60 s (Retry-After); otherwise the error is thrown. */
+    async get(url, retried = false) {
       const wait = last + minGapMs - Date.now();
       if (wait > 0) await new Promise((r) => setTimeout(r, wait));
       last = Date.now();
       f.requests++;
-      const res = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html' } });
+      let res;
+      try {
+        res = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept } });
+      } catch (err) {
+        last = Date.now();
+        throw Object.assign(new Error(`${err.message} for ${url}`), { isFetch: true });
+      }
       last = Date.now();
-      if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+      const retryAfter = Number(res.headers.get('retry-after'));
+      if (res.status === 429 && !retried && retryAfter > 0 && retryAfter <= 60) {
+        await new Promise((r) => setTimeout(r, retryAfter * 1000));
+        return f.get(url, true);
+      }
+      if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status} for ${url}`), { isFetch: true });
       return res.text();
     },
   };
   return f;
 }
+
+const FIS_MAX_REQUESTS = 450;
+const stamp = (now) => now.toISOString().replace(/\.\d+Z$/, 'Z');
+
+async function fisCalendar({ fetcher }) {
+  const parsed = [];
+  for (const sport of Object.keys(SPORT_FIS)) {
+    const html = await fetcher.get(calendarUrl(sport));
+    const evs = parseCalendar(html, sport);
+    if (evs.length === 0) throw new Error(`${sport}: parsed 0 events (layout change?) - nothing written`);
+    for (const e of evs) e.timeZone = zoneFor(e.country, e.venue);
+    parsed.push(...evs);
+  }
+  return parsed;
+}
+
+/** Event details page + race pages for the events chosen by selectEvents. Returns Map(eventId -> races). */
+async function fisDetails({ fetcher, events, cachedDetail, attempts, now, errors }) {
+  const winFrom = iso(new Date(now.getTime() - 2 * DAY));
+  const winTo = iso(new Date(now.getTime() + 7 * DAY));
+  const { toFetch, staleIds } = selectEvents({ events, cachedDetail, attempts, now, winFrom, winTo });
+  const fresh = new Map();
+  for (const ev of toFetch) {
+    if (fetcher.requests >= FIS_MAX_REQUESTS) { errors.push(`fis: request cap ${FIS_MAX_REQUESTS} reached`); break; }
+    const prev = cachedDetail.get(ev.id);
+    const prevRaces = new Map((prev?.races || []).map((r) => [r.id, r]));
+    try {
+      const html = await fetcher.get(eventUrl(ev.sport, ev.fisId));
+      const races = parseEventDetails(html, { sport: ev.sport, defaultZone: ev.timeZone, fallbackDate: ev.startDate });
+      for (const r of races) {
+        const old = prevRaces.get(r.id);
+        r.results = old?.results || [];
+        r.startList = old?.startList || [];
+        r.winner = old?.winner ?? null;
+        const soon = raceStartMs(r.start) <= now.getTime() + 36 * 3600000;
+        const need = r.status === 'live' || (r.status === 'finished' && !r.results.length) || (r.status === 'scheduled' && soon);
+        if (need && fetcher.requests < FIS_MAX_REQUESTS) {
+          try {
+            const page = parseRace(await fetcher.get(raceUrl(ev.sport, r.fisRaceId)));
+            if (page.results.length) { r.results = page.results; r.startList = []; }
+            else if (page.startList.length) { r.startList = page.startList; }
+          } catch (err) { errors.push(`race ${r.id}: ${err.message}`); }
+        }
+        r.winner = r.results.length ? `${r.results[0].name} (${r.results[0].nation})` : r.winner;
+        delete r.fisRaceId;
+      }
+      fresh.set(ev.id, races);
+      delete attempts[ev.id];
+    } catch (err) {
+      errors.push(`event ${ev.id}: ${err.message}`);
+      attempts[ev.id] = stamp(now);
+    }
+  }
+  fresh.staleIds = staleIds;
+  return fresh;
+}
+
+export const fisSource = {
+  id: 'fis',
+  sports: Object.keys(SPORT_FIS),
+  maxRequests: FIS_MAX_REQUESTS,
+  createFetcher: () => createFetcher({ minGapMs: 600 }),
+  fetchCalendar: fisCalendar,
+  fetchDetails: fisDetails,
+};

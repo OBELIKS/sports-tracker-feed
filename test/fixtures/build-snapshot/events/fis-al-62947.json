@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62947",
+ "sport": "alpine",
+ "name": "Kitzbuehel",
+ "venue": "Kitzbuehel",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2027-01-19",
+ "endDate": "2027-01-24",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62947&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

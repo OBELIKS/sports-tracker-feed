@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62934",
+ "sport": "alpine",
+ "name": "Garmisch-Partenkirchen",
+ "venue": "Garmisch-Partenkirchen",
+ "country": "GER",
+ "timeZone": "Europe/Berlin",
+ "startDate": "2027-02-24",
+ "endDate": "2027-02-28",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62934&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

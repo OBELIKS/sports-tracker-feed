@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62812",
+ "sport": "alpine",
+ "name": "St. Moritz",
+ "venue": "St. Moritz",
+ "country": "SUI",
+ "timeZone": "Europe/Zurich",
+ "startDate": "2026-12-18",
+ "endDate": "2026-12-20",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

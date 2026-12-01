@@ -1,0 +1,14 @@
+{
+ "id": "fis-al-62773",
+ "sport": "alpine",
+ "name": "Gurgl",
+ "venue": "Gurgl",
+ "country": "AUT",
+ "timeZone": "Europe/Vienna",
+ "startDate": "2026-11-21",
+ "endDate": "2026-11-22",
+ "status": "finished",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62773&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}

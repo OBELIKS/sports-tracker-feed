@@ -1,0 +1,14 @@
+{
+ "id": "fis-jp-63038",
+ "sport": "skijumping",
+ "name": "Sapporo",
+ "venue": "Sapporo",
+ "country": "JPN",
+ "timeZone": "Asia/Tokyo",
+ "startDate": "2027-01-22",
+ "endDate": "2027-01-24",
+ "status": "scheduled",
+ "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63038&seasoncode=2027",
+ "races": [],
+ "fetchedAt": "2026-11-28T12:00:00Z"
+}
