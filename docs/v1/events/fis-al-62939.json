@@ -16,159 +16,715 @@
    "discipline": "DH",
    "gender": "M",
    "start": "2026-12-01T12:00:00-07:00",
+   "status": "finished",
+   "winner": "MONNEY Alexis (SUI)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "7",
+     "name": "MONNEY Alexis",
+     "nation": "SUI",
+     "value": "1:41.86",
+     "detail": ""
+    },
+    {
+     "rank": 2,
+     "bib": "13",
+     "name": "KRIECHMAYR Vincent",
+     "nation": "AUT",
+     "value": "1:42.14",
+     "detail": ""
+    },
+    {
+     "rank": 3,
+     "bib": "11",
+     "name": "COCHRAN-SIEGLE Ryan",
+     "nation": "USA",
+     "value": "1:42.16",
+     "detail": ""
+    },
+    {
+     "rank": 4,
+     "bib": "10",
+     "name": "VON ALLMEN Franjo",
+     "nation": "SUI",
+     "value": "1:42.52",
+     "detail": ""
+    },
+    {
+     "rank": 5,
+     "bib": "15",
+     "name": "ODERMATT Marco",
+     "nation": "SUI",
+     "value": "1:42.74",
+     "detail": ""
+    },
+    {
+     "rank": 6,
+     "bib": "9",
+     "name": "FRANZONI Giovanni",
+     "nation": "ITA",
+     "value": "1:42.77",
+     "detail": ""
+    },
+    {
+     "rank": 7,
+     "bib": "16",
+     "name": "HAASER Raphael",
+     "nation": "AUT",
+     "value": "1:42.86",
+     "detail": ""
+    },
+    {
+     "rank": 8,
+     "bib": "1",
+     "name": "ROGENTIN Stefan",
+     "nation": "SUI",
+     "value": "1:43.00",
+     "detail": ""
+    },
+    {
+     "rank": 9,
+     "bib": "2",
+     "name": "HEMETSBERGER Daniel",
+     "nation": "AUT",
+     "value": "1:43.21",
+     "detail": ""
+    },
+    {
+     "rank": 10,
+     "bib": "8",
+     "name": "ALLEGRE Nils",
+     "nation": "FRA",
+     "value": "1:43.25",
+     "detail": ""
+    },
+    {
+     "rank": 10,
+     "bib": "5",
+     "name": "ALEXANDER Cameron",
+     "nation": "CAN",
+     "value": "1:43.25",
+     "detail": ""
+    },
+    {
+     "rank": 12,
+     "bib": "52",
+     "name": "HAECHLER Lenz",
+     "nation": "SUI",
+     "value": "1:43.29",
+     "detail": ""
+    },
+    {
+     "rank": 13,
+     "bib": "12",
+     "name": "SARRAZIN Cyprien",
+     "nation": "FRA",
+     "value": "1:43.32",
+     "detail": ""
+    },
+    {
+     "rank": 14,
+     "bib": "17",
+     "name": "ALLIOD Benjamin Jacques",
+     "nation": "ITA",
+     "value": "1:43.52",
+     "detail": ""
+    },
+    {
+     "rank": 15,
+     "bib": "34",
+     "name": "MONSEN Felix",
+     "nation": "SWE",
+     "value": "1:43.53",
+     "detail": ""
+    },
+    {
+     "rank": 16,
+     "bib": "45",
+     "name": "KOHLER Marco",
+     "nation": "SUI",
+     "value": "1:43.57",
+     "detail": ""
+    },
+    {
+     "rank": 17,
+     "bib": "38",
+     "name": "ARVIDSSON Erik",
+     "nation": "USA",
+     "value": "1:43.58",
+     "detail": ""
+    },
+    {
+     "rank": 18,
+     "bib": "48",
+     "name": "GIEZENDANNER Blaise",
+     "nation": "FRA",
+     "value": "1:43.68",
+     "detail": ""
+    },
+    {
+     "rank": 19,
+     "bib": "60",
+     "name": "SEGER Brodie",
+     "nation": "CAN",
+     "value": "1:43.73",
+     "detail": ""
+    },
+    {
+     "rank": 19,
+     "bib": "25",
+     "name": "ROESTI Lars",
+     "nation": "SUI",
+     "value": "1:43.73",
+     "detail": ""
+    },
+    {
+     "rank": 21,
+     "bib": "19",
+     "name": "MURISIER Justin",
+     "nation": "SUI",
+     "value": "1:43.77",
+     "detail": ""
+    },
+    {
+     "rank": 22,
+     "bib": "20",
+     "name": "CASSE Mattia",
+     "nation": "ITA",
+     "value": "1:43.83",
+     "detail": ""
+    },
+    {
+     "rank": 23,
+     "bib": "14",
+     "name": "SCHIEDER Florian",
+     "nation": "ITA",
+     "value": "1:44.01",
+     "detail": ""
+    },
+    {
+     "rank": 24,
+     "bib": "31",
+     "name": "SCHWARZ Marco",
+     "nation": "AUT",
+     "value": "1:44.03",
+     "detail": ""
+    },
+    {
+     "rank": 25,
+     "bib": "61",
+     "name": "READ Jeffrey",
+     "nation": "CAN",
+     "value": "1:44.15",
+     "detail": ""
+    },
+    {
+     "rank": 26,
+     "bib": "24",
+     "name": "NEGOMIR Kyle",
+     "nation": "USA",
+     "value": "1:44.21",
+     "detail": ""
+    },
+    {
+     "rank": 27,
+     "bib": "6",
+     "name": "PARIS Dominik",
+     "nation": "ITA",
+     "value": "1:44.23",
+     "detail": ""
+    },
+    {
+     "rank": 28,
+     "bib": "49",
+     "name": "BOISSET Arnaud",
+     "nation": "SUI",
+     "value": "1:44.26",
+     "detail": ""
+    },
+    {
+     "rank": 29,
+     "bib": "57",
+     "name": "BAILET Matthieu",
+     "nation": "FRA",
+     "value": "1:44.27",
+     "detail": ""
+    },
+    {
+     "rank": 30,
+     "bib": "29",
+     "name": "CRAWFORD James",
+     "nation": "CAN",
+     "value": "1:44.29",
+     "detail": ""
+    },
+    {
+     "rank": 31,
+     "bib": "50",
+     "name": "BENNETT Bryce",
+     "nation": "USA",
+     "value": "1:44.33",
+     "detail": ""
+    },
+    {
+     "rank": 32,
+     "bib": "69",
+     "name": "MOELLER Fredrik",
+     "nation": "NOR",
+     "value": "1:44.41",
+     "detail": ""
+    },
+    {
+     "rank": 33,
+     "bib": "63",
+     "name": "WIESER Vincent",
+     "nation": "AUT",
+     "value": "1:44.45",
+     "detail": ""
+    },
+    {
+     "rank": 34,
+     "bib": "44",
+     "name": "ZULAUF Gael",
+     "nation": "SUI",
+     "value": "1:44.54",
+     "detail": ""
+    },
+    {
+     "rank": 35,
+     "bib": "4",
+     "name": "HROBAT Miha",
+     "nation": "SLO",
+     "value": "1:44.56",
+     "detail": ""
+    },
+    {
+     "rank": 36,
+     "bib": "26",
+     "name": "CATER Martin",
+     "nation": "SLO",
+     "value": "1:44.73",
+     "detail": ""
+    },
+    {
+     "rank": 37,
+     "bib": "18",
+     "name": "SEJERSTED Adrian Smiseth",
+     "nation": "NOR",
+     "value": "1:44.76",
+     "detail": ""
+    },
+    {
+     "rank": 38,
+     "bib": "36",
+     "name": "MANSER Sandro",
+     "nation": "SUI",
+     "value": "1:44.77",
+     "detail": ""
+    },
+    {
+     "rank": 39,
+     "bib": "40",
+     "name": "ZABYSTRAN Jan",
+     "nation": "CZE",
+     "value": "1:44.83",
+     "detail": ""
+    },
+    {
+     "rank": 40,
+     "bib": "3",
+     "name": "MUZATON Maxence",
+     "nation": "FRA",
+     "value": "1:44.93",
+     "detail": ""
+    },
+    {
+     "rank": 41,
+     "bib": "53",
+     "name": "TRANINGER Manuel",
+     "nation": "AUT",
+     "value": "1:45.03",
+     "detail": ""
+    },
+    {
+     "rank": 42,
+     "bib": "39",
+     "name": "HILTBRAND Livio",
+     "nation": "SUI",
+     "value": "1:45.14",
+     "detail": ""
+    },
+    {
+     "rank": 43,
+     "bib": "54",
+     "name": "MORSE Sam",
+     "nation": "USA",
+     "value": "1:45.23",
+     "detail": ""
+    },
+    {
+     "rank": 44,
+     "bib": "41",
+     "name": "MOLTENI Nicolo",
+     "nation": "ITA",
+     "value": "1:45.29",
+     "detail": ""
+    },
+    {
+     "rank": 45,
+     "bib": "62",
+     "name": "BOSCA Guglielmo",
+     "nation": "ITA",
+     "value": "1:45.35",
+     "detail": ""
+    },
+    {
+     "rank": 46,
+     "bib": "59",
+     "name": "ABBRUZZESE Marco",
+     "nation": "ITA",
+     "value": "1:45.38",
+     "detail": ""
+    },
+    {
+     "rank": 47,
+     "bib": "71",
+     "name": "FEURSTEIN Lukas",
+     "nation": "AUT",
+     "value": "1:45.50",
+     "detail": ""
+    },
+    {
+     "rank": 48,
+     "bib": "65",
+     "name": "LESSARD Raphael",
+     "nation": "CAN",
+     "value": "1:45.51",
+     "detail": ""
+    },
+    {
+     "rank": 49,
+     "bib": "42",
+     "name": "MAPLE Wiley",
+     "nation": "USA",
+     "value": "1:45.59",
+     "detail": ""
+    },
+    {
+     "rank": 50,
+     "bib": "30",
+     "name": "BABINSKY Stefan",
+     "nation": "AUT",
+     "value": "1:45.60",
+     "detail": ""
+    },
+    {
+     "rank": 51,
+     "bib": "21",
+     "name": "ALPHAND Nils",
+     "nation": "FRA",
+     "value": "1:45.64",
+     "detail": ""
+    },
+    {
+     "rank": 52,
+     "bib": "64",
+     "name": "ELEZI CANNAFERINA Alban",
+     "nation": "FRA",
+     "value": "1:45.65",
+     "detail": ""
+    },
+    {
+     "rank": 53,
+     "bib": "27",
+     "name": "VOGT Luis",
+     "nation": "GER",
+     "value": "1:45.77",
+     "detail": ""
+    },
+    {
+     "rank": 54,
+     "bib": "55",
+     "name": "PLOIER Andreas",
+     "nation": "AUT",
+     "value": "1:45.82",
+     "detail": ""
+    },
+    {
+     "rank": 55,
+     "bib": "33",
+     "name": "NARALOCNIK Nejc",
+     "nation": "SLO",
+     "value": "1:45.96",
+     "detail": ""
+    },
+    {
+     "rank": 55,
+     "bib": "28",
+     "name": "INNERHOFER Christof",
+     "nation": "ITA",
+     "value": "1:45.96",
+     "detail": ""
+    },
+    {
+     "rank": 57,
+     "bib": "43",
+     "name": "PERATHONER Max",
+     "nation": "ITA",
+     "value": "1:46.10",
+     "detail": ""
+    },
+    {
+     "rank": 58,
+     "bib": "47",
+     "name": "GAMEL SEIGNEUR Charles",
+     "nation": "FRA",
+     "value": "1:46.20",
+     "detail": ""
+    },
+    {
+     "rank": 59,
+     "bib": "51",
+     "name": "JOCHER Simon",
+     "nation": "GER",
+     "value": "1:46.40",
+     "detail": ""
+    },
+    {
+     "rank": 60,
+     "bib": "56",
+     "name": "ALPHAND Sam",
+     "nation": "FRA",
+     "value": "1:46.49",
+     "detail": ""
+    },
+    {
+     "rank": 61,
+     "bib": "46",
+     "name": "RIESER Stefan",
+     "nation": "AUT",
+     "value": "1:46.69",
+     "detail": ""
+    },
+    {
+     "rank": 62,
+     "bib": "37",
+     "name": "CAILLOT Ken",
+     "nation": "FRA",
+     "value": "1:46.82",
+     "detail": ""
+    },
+    {
+     "rank": 63,
+     "bib": "35",
+     "name": "ROESLE Felix",
+     "nation": "GER",
+     "value": "1:47.43",
+     "detail": ""
+    },
+    {
+     "rank": 64,
+     "bib": "58",
+     "name": "BERNARDI Gregorio",
+     "nation": "ITA",
+     "value": "1:47.79",
+     "detail": ""
+    },
+    {
+     "rank": 65,
+     "bib": "68",
+     "name": "NELSON Isaiah",
+     "nation": "USA",
+     "value": "1:48.02",
+     "detail": ""
+    },
+    {
+     "rank": 66,
+     "bib": "70",
+     "name": "LUIK Juhan",
+     "nation": "EST",
+     "value": "1:48.39",
+     "detail": ""
+    },
+    {
+     "rank": 67,
+     "bib": "23",
+     "name": "EICHBERGER Stefan",
+     "nation": "AUT",
+     "value": "5:58.05",
+     "detail": ""
+    },
+    {
+     "rank": 68,
+     "bib": "67",
+     "name": "BACHLER Fabian",
+     "nation": "AUT",
+     "value": "11:25.69",
+     "detail": ""
+    }
+   ],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r131701",
+   "title": "Downhill Training",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-02T11:00:00-07:00",
    "status": "live",
    "winner": null,
    "results": [],
    "startList": [
     {
      "bib": "1",
-     "name": "ROGENTIN Stefan",
-     "nation": "SUI"
-    },
-    {
-     "bib": "2",
-     "name": "HEMETSBERGER Daniel",
-     "nation": "AUT"
-    },
-    {
-     "bib": "3",
-     "name": "MUZATON Maxence",
-     "nation": "FRA"
-    },
-    {
-     "bib": "4",
-     "name": "HROBAT Miha",
-     "nation": "SLO"
-    },
-    {
-     "bib": "5",
-     "name": "ALEXANDER Cameron",
-     "nation": "CAN"
-    },
-    {
-     "bib": "6",
-     "name": "PARIS Dominik",
-     "nation": "ITA"
-    },
-    {
-     "bib": "7",
-     "name": "MONNEY Alexis",
-     "nation": "SUI"
-    },
-    {
-     "bib": "8",
-     "name": "ALLEGRE Nils",
-     "nation": "FRA"
-    },
-    {
-     "bib": "9",
-     "name": "FRANZONI Giovanni",
-     "nation": "ITA"
-    },
-    {
-     "bib": "10",
-     "name": "VON ALLMEN Franjo",
-     "nation": "SUI"
-    },
-    {
-     "bib": "11",
-     "name": "COCHRAN-SIEGLE Ryan",
-     "nation": "USA"
-    },
-    {
-     "bib": "12",
-     "name": "SARRAZIN Cyprien",
-     "nation": "FRA"
-    },
-    {
-     "bib": "13",
-     "name": "KRIECHMAYR Vincent",
-     "nation": "AUT"
-    },
-    {
-     "bib": "14",
-     "name": "SCHIEDER Florian",
-     "nation": "ITA"
-    },
-    {
-     "bib": "15",
-     "name": "ODERMATT Marco",
-     "nation": "SUI"
-    },
-    {
-     "bib": "16",
-     "name": "HAASER Raphael",
-     "nation": "AUT"
-    },
-    {
-     "bib": "17",
-     "name": "ALLIOD Benjamin Jacques",
-     "nation": "ITA"
-    },
-    {
-     "bib": "18",
-     "name": "SEJERSTED Adrian Smiseth",
-     "nation": "NOR"
-    },
-    {
-     "bib": "19",
-     "name": "MURISIER Justin",
-     "nation": "SUI"
-    },
-    {
-     "bib": "20",
      "name": "CASSE Mattia",
      "nation": "ITA"
     },
     {
-     "bib": "21",
-     "name": "ALPHAND Nils",
-     "nation": "FRA"
+     "bib": "2",
+     "name": "ALEXANDER Cameron",
+     "nation": "CAN"
     },
     {
-     "bib": "22",
-     "name": "MIGGIANO Alessio",
-     "nation": "SUI"
-    },
-    {
-     "bib": "23",
-     "name": "EICHBERGER Stefan",
+     "bib": "3",
+     "name": "HEMETSBERGER Daniel",
      "nation": "AUT"
     },
     {
-     "bib": "24",
-     "name": "NEGOMIR Kyle",
-     "nation": "USA"
-    },
-    {
-     "bib": "25",
-     "name": "ROESTI Lars",
+     "bib": "4",
+     "name": "ROGENTIN Stefan",
      "nation": "SUI"
     },
     {
-     "bib": "26",
-     "name": "CATER Martin",
+     "bib": "5",
+     "name": "MURISIER Justin",
+     "nation": "SUI"
+    },
+    {
+     "bib": "6",
+     "name": "COCHRAN-SIEGLE Ryan",
+     "nation": "USA"
+    },
+    {
+     "bib": "7",
+     "name": "SCHIEDER Florian",
+     "nation": "ITA"
+    },
+    {
+     "bib": "8",
+     "name": "FRANZONI Giovanni",
+     "nation": "ITA"
+    },
+    {
+     "bib": "9",
+     "name": "SARRAZIN Cyprien",
+     "nation": "FRA"
+    },
+    {
+     "bib": "10",
+     "name": "ODERMATT Marco",
+     "nation": "SUI"
+    },
+    {
+     "bib": "11",
+     "name": "MONNEY Alexis",
+     "nation": "SUI"
+    },
+    {
+     "bib": "12",
+     "name": "PARIS Dominik",
+     "nation": "ITA"
+    },
+    {
+     "bib": "13",
+     "name": "VON ALLMEN Franjo",
+     "nation": "SUI"
+    },
+    {
+     "bib": "14",
+     "name": "KRIECHMAYR Vincent",
+     "nation": "AUT"
+    },
+    {
+     "bib": "15",
+     "name": "ALLEGRE Nils",
+     "nation": "FRA"
+    },
+    {
+     "bib": "16",
+     "name": "MUZATON Maxence",
+     "nation": "FRA"
+    },
+    {
+     "bib": "17",
+     "name": "SEJERSTED Adrian Smiseth",
+     "nation": "NOR"
+    },
+    {
+     "bib": "18",
+     "name": "HAASER Raphael",
+     "nation": "AUT"
+    },
+    {
+     "bib": "19",
+     "name": "ALLIOD Benjamin Jacques",
+     "nation": "ITA"
+    },
+    {
+     "bib": "20",
+     "name": "HROBAT Miha",
      "nation": "SLO"
     },
     {
-     "bib": "27",
+     "bib": "21",
      "name": "VOGT Luis",
      "nation": "GER"
     },
     {
-     "bib": "28",
+     "bib": "22",
      "name": "INNERHOFER Christof",
      "nation": "ITA"
     },
     {
+     "bib": "23",
+     "name": "ALPHAND Nils",
+     "nation": "FRA"
+    },
+    {
+     "bib": "24",
+     "name": "CATER Martin",
+     "nation": "SLO"
+    },
+    {
+     "bib": "25",
+     "name": "NEGOMIR Kyle",
+     "nation": "USA"
+    },
+    {
+     "bib": "26",
+     "name": "MIGGIANO Alessio",
+     "nation": "SUI"
+    },
+    {
+     "bib": "27",
+     "name": "BABINSKY Stefan",
+     "nation": "AUT"
+    },
+    {
+     "bib": "28",
+     "name": "ROESTI Lars",
+     "nation": "SUI"
+    },
+    {
      "bib": "29",
-     "name": "CRAWFORD James",
-     "nation": "CAN"
+     "name": "EICHBERGER Stefan",
+     "nation": "AUT"
     },
     {
      "bib": "30",
-     "name": "BABINSKY Stefan",
-     "nation": "AUT"
+     "name": "CRAWFORD James",
+     "nation": "CAN"
     },
     {
      "bib": "31",
@@ -192,18 +748,18 @@
     },
     {
      "bib": "35",
-     "name": "ROESLE Felix",
-     "nation": "GER"
-    },
-    {
-     "bib": "36",
      "name": "MANSER Sandro",
      "nation": "SUI"
     },
     {
-     "bib": "37",
+     "bib": "36",
      "name": "CAILLOT Ken",
      "nation": "FRA"
+    },
+    {
+     "bib": "37",
+     "name": "ROESLE Felix",
+     "nation": "GER"
     },
     {
      "bib": "38",
@@ -383,17 +939,6 @@
    ]
   },
   {
-   "id": "fis-al-r131701",
-   "title": "Downhill Training",
-   "discipline": "DH",
-   "gender": "M",
-   "start": "2026-12-02",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
    "id": "fis-al-r131702",
    "title": "Downhill",
    "discipline": "DH",
@@ -438,5 +983,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-01T13:44:27Z"
+ "fetchedAt": "2026-12-02T12:00:53Z"
 }

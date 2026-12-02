@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-01T19:56:30Z",
+ "generatedAt": "2026-12-02T12:00:53Z",
  "sports": [
   {
    "id": "alpine",
@@ -1830,16 +1830,16 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-01T12:00:00-07:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "MONNEY Alexis (SUI)"
     },
     {
      "id": "fis-al-r131701",
      "title": "Downhill Training",
      "discipline": "DH",
      "gender": "M",
-     "start": "2026-12-02",
-     "status": "scheduled",
+     "start": "2026-12-02T11:00:00-07:00",
+     "status": "live",
      "winner": null
     },
     {
