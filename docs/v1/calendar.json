@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T15:02:52Z",
+ "generatedAt": "2026-12-04T08:44:14Z",
  "sports": [
   {
    "id": "alpine",
@@ -1848,7 +1848,7 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-03T13:00:00-07:00",
-     "status": "live",
+     "status": "scheduled",
      "winner": null
     },
     {
@@ -1857,7 +1857,7 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-04T11:00:00-07:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -1953,16 +1953,25 @@
    "timeZone": "Europe/Warsaw",
    "startDate": "2026-12-04",
    "endDate": "2026-12-06",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
    "races": [
+    {
+     "id": "fis-jp-r7821",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-04T14:15:00+01:00",
+     "status": "live",
+     "winner": null
+    },
     {
      "id": "fis-jp-r7822",
      "title": "Individual Large Hill",
      "discipline": "LH",
      "gender": "W",
-     "start": "2026-12-04",
-     "status": "scheduled",
+     "start": "2026-12-04T15:45:00+01:00",
+     "status": "live",
      "winner": null
     },
     {
@@ -1970,25 +1979,16 @@
      "title": "Individual Large Hill Qualification",
      "discipline": "LH",
      "gender": "M",
-     "start": "2026-12-04",
-     "status": "scheduled",
+     "start": "2026-12-04T18:00:00+01:00",
+     "status": "live",
      "winner": null
     },
     {
-     "id": "fis-jp-r7821",
+     "id": "fis-jp-r8014",
      "title": "Individual Large Hill Qualification",
      "discipline": "LH",
      "gender": "W",
-     "start": "2026-12-04",
-     "status": "scheduled",
-     "winner": null
-    },
-    {
-     "id": "fis-jp-r7805",
-     "title": "Individual Large Hill",
-     "discipline": "LH",
-     "gender": "M",
-     "start": "2026-12-05",
+     "start": "2026-12-05T11:15:00+01:00",
      "status": "scheduled",
      "winner": null
     },
@@ -1997,25 +1997,16 @@
      "title": "Individual Large Hill",
      "discipline": "LH",
      "gender": "W",
-     "start": "2026-12-05",
+     "start": "2026-12-05T12:45:00+01:00",
      "status": "scheduled",
      "winner": null
     },
     {
-     "id": "fis-jp-r8014",
-     "title": "Individual Large Hill Qualification",
-     "discipline": "LH",
-     "gender": "W",
-     "start": "2026-12-05",
-     "status": "scheduled",
-     "winner": null
-    },
-    {
-     "id": "fis-jp-r7806",
+     "id": "fis-jp-r7805",
      "title": "Individual Large Hill",
      "discipline": "LH",
      "gender": "M",
-     "start": "2026-12-06",
+     "start": "2026-12-05T16:00:00+01:00",
      "status": "scheduled",
      "winner": null
     },
@@ -2024,7 +2015,16 @@
      "title": "Individual Large Hill Qualification",
      "discipline": "LH",
      "gender": "M",
-     "start": "2026-12-06",
+     "start": "2026-12-06T14:00:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r7806",
+     "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "M",
+     "start": "2026-12-06T15:40:00+01:00",
      "status": "scheduled",
      "winner": null
     }
@@ -3669,6 +3669,15 @@
     {
      "id": "fis-jp-r7879",
      "title": "Individual Large Hill",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2027-02-12",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-jp-r8046",
+     "title": "Individual Large Hill Qualification",
      "discipline": "LH",
      "gender": "W",
      "start": "2027-02-12",
