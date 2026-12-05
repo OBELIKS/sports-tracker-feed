@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T17:28:21Z",
+ "generatedAt": "2026-12-05T00:02:06Z",
  "sports": [
   {
    "id": "alpine",
@@ -1857,8 +1857,8 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-04T11:00:00-07:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "ODERMATT Marco (SUI)"
     },
     {
      "id": "fis-al-r131704",
@@ -1866,7 +1866,7 @@
      "discipline": "SG",
      "gender": "M",
      "start": "2026-12-05T10:30:00-07:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -1980,8 +1980,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-04T18:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "EMBACHER Stephan (AUT)"
     },
     {
      "id": "fis-jp-r8014",
@@ -1989,7 +1989,7 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-05T11:15:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -1998,7 +1998,7 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-05T12:45:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -2007,7 +2007,7 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-05T16:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
