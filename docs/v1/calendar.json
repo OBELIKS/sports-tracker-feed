@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T16:35:49Z",
+ "generatedAt": "2026-12-05T22:50:39Z",
  "sports": [
   {
    "id": "alpine",
@@ -1866,8 +1866,8 @@
      "discipline": "SG",
      "gender": "M",
      "start": "2026-12-05T10:30:00-07:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "HAASER Raphael (AUT)"
     },
     {
      "id": "fis-al-r131705",
@@ -1875,7 +1875,7 @@
      "discipline": "GS",
      "gender": "M",
      "start": "2026-12-06T10:00:00-07:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
@@ -1929,7 +1929,7 @@
      "gender": "X",
      "start": "2026-12-05T18:00:00+04:00",
      "status": "finished",
-     "winner": null,
+     "winner": "Isack Hadjar (FRA)",
      "end": "2026-12-05T19:00:00+04:00"
     },
     {
@@ -1953,7 +1953,7 @@
    "timeZone": "Europe/Warsaw",
    "startDate": "2026-12-04",
    "endDate": "2026-12-06",
-   "status": "live",
+   "status": "scheduled",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
    "races": [
     {
@@ -2007,8 +2007,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-05T16:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "LANISEK Anze (SLO)"
     },
     {
      "id": "fis-jp-r8015",
