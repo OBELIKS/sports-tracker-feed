@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T07:39:41Z",
+ "generatedAt": "2026-12-05T16:35:49Z",
  "sports": [
   {
    "id": "alpine",
@@ -1918,7 +1918,7 @@
      "discipline": "FP3",
      "gender": "X",
      "start": "2026-12-05T14:30:00+04:00",
-     "status": "scheduled",
+     "status": "finished",
      "winner": null,
      "end": "2026-12-05T15:30:00+04:00"
     },
@@ -1928,7 +1928,7 @@
      "discipline": "Q",
      "gender": "X",
      "start": "2026-12-05T18:00:00+04:00",
-     "status": "scheduled",
+     "status": "finished",
      "winner": null,
      "end": "2026-12-05T19:00:00+04:00"
     },
@@ -1989,8 +1989,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-05T11:15:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "STROEM Anna Odine (NOR)"
     },
     {
      "id": "fis-jp-r7823",
@@ -1998,8 +1998,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-05T12:45:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "MIDTSKOGEN Ingvild Synnoeve (NOR)"
     },
     {
      "id": "fis-jp-r7805",

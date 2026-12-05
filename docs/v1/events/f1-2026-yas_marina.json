@@ -40,7 +40,7 @@
    "discipline": "FP3",
    "gender": "X",
    "start": "2026-12-05T14:30:00+04:00",
-   "status": "scheduled",
+   "status": "finished",
    "winner": null,
    "results": [],
    "startList": [],
@@ -52,7 +52,7 @@
    "discipline": "Q",
    "gender": "X",
    "start": "2026-12-05T18:00:00+04:00",
-   "status": "scheduled",
+   "status": "finished",
    "winner": null,
    "results": [],
    "startList": [],
@@ -71,5 +71,5 @@
    "end": "2026-12-06T19:00:00+04:00"
   }
  ],
- "fetchedAt": "2026-12-04T17:28:21Z"
+ "fetchedAt": "2026-12-05T16:35:49Z"
 }
