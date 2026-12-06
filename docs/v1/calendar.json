@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-06T03:39:56Z",
+ "generatedAt": "2026-12-06T20:55:48Z",
  "sports": [
   {
    "id": "alpine",
@@ -1889,7 +1889,7 @@
    "timeZone": "Asia/Dubai",
    "startDate": "2026-12-04",
    "endDate": "2026-12-06",
-   "status": "scheduled",
+   "status": "finished",
    "sourceUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
    "races": [
     {
@@ -1938,8 +1938,8 @@
      "discipline": "R",
      "gender": "X",
      "start": "2026-12-06T17:00:00+04:00",
-     "status": "scheduled",
-     "winner": null,
+     "status": "finished",
+     "winner": "Max Verstappen (NED)",
      "end": "2026-12-06T19:00:00+04:00"
     }
    ]
@@ -1953,7 +1953,7 @@
    "timeZone": "Europe/Warsaw",
    "startDate": "2026-12-04",
    "endDate": "2026-12-06",
-   "status": "live",
+   "status": "finished",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
    "races": [
     {
@@ -2016,8 +2016,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-06T14:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "LANISEK Anze (SLO)"
     },
     {
      "id": "fis-jp-r7806",
@@ -2025,8 +2025,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-06T15:40:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "EMBACHER Stephan (AUT)"
     }
    ]
   },
@@ -2257,6 +2257,15 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-16",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r135921",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-17T11:45:00+01:00",
      "status": "scheduled",
      "winner": null
     },

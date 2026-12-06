@@ -7,7 +7,7 @@
  "timeZone": "Europe/Warsaw",
  "startDate": "2026-12-04",
  "endDate": "2026-12-06",
- "status": "live",
+ "status": "finished",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63026&seasoncode=2027",
  "races": [
   {
@@ -2392,331 +2392,515 @@
    "discipline": "LH",
    "gender": "M",
    "start": "2026-12-06T14:00:00+01:00",
-   "status": "live",
-   "winner": null,
-   "results": [],
-   "startList": [
-    {
-     "bib": "64",
-     "name": "ZYLA Piotr",
-     "nation": "POL"
-    },
-    {
-     "bib": "63",
-     "name": "SARNIAK Szymon",
-     "nation": "POL"
-    },
-    {
-     "bib": "62",
-     "name": "WASZEK Kamil",
-     "nation": "POL"
-    },
-    {
-     "bib": "61",
-     "name": "VANWIEREN Tarik",
-     "nation": "CAN"
-    },
-    {
-     "bib": "60",
-     "name": "NAZARENKO Svyatoslav",
-     "nation": "KAZ"
-    },
-    {
-     "bib": "59",
-     "name": "CACINA Daniel Andrei",
-     "nation": "ROU"
-    },
-    {
-     "bib": "58",
-     "name": "TURSUNZHANOV Nurshat",
-     "nation": "KAZ"
-    },
-    {
-     "bib": "57",
-     "name": "KALINICHENKO Vitaliy",
-     "nation": "UKR"
-    },
-    {
-     "bib": "56",
-     "name": "KUBACKI Dawid",
-     "nation": "POL"
-    },
-    {
-     "bib": "55",
-     "name": "BRESADOLA Giovanni",
-     "nation": "ITA"
-    },
-    {
-     "bib": "54",
-     "name": "NAKAMURA Yuto",
-     "nation": "JPN"
-    },
-    {
-     "bib": "53",
-     "name": "KESSELI Juri",
-     "nation": "SUI"
-    },
-    {
-     "bib": "52",
-     "name": "GEIGER Karl",
-     "nation": "GER"
-    },
-    {
-     "bib": "51",
-     "name": "CHERVET Jules",
-     "nation": "FRA"
-    },
-    {
-     "bib": "50",
-     "name": "JONIAK Klemens",
-     "nation": "POL"
-    },
-    {
-     "bib": "49",
-     "name": "FORFANG Johann Andre",
-     "nation": "NOR"
-    },
-    {
-     "bib": "48",
-     "name": "RAIMUND Philipp",
-     "nation": "GER"
-    },
-    {
-     "bib": "47",
-     "name": "WOLNY Jakub",
-     "nation": "POL"
-    },
-    {
-     "bib": "46",
-     "name": "WASEK Pawel",
-     "nation": "POL"
-    },
-    {
-     "bib": "45",
-     "name": "PEIER Killian",
-     "nation": "SUI"
-    },
-    {
-     "bib": "44",
-     "name": "MIZERNYKH Ilya",
-     "nation": "KAZ"
-    },
-    {
-     "bib": "43",
-     "name": "SATO Yukiya",
-     "nation": "JPN"
-    },
-    {
-     "bib": "42",
-     "name": "NOUSIAINEN Eetu",
-     "nation": "FIN"
-    },
-    {
-     "bib": "41",
-     "name": "VALTO Kasperi",
-     "nation": "FIN"
-    },
-    {
-     "bib": "40",
-     "name": "FOUBERT Valentin",
-     "nation": "FRA"
-    },
-    {
-     "bib": "39",
-     "name": "HOFFMANN Felix",
-     "nation": "GER"
-    },
-    {
-     "bib": "38",
-     "name": "KOT Maciej",
-     "nation": "POL"
-    },
-    {
-     "bib": "37",
-     "name": "KYTOSAHO Niko",
-     "nation": "FIN"
-    },
-    {
-     "bib": "36",
-     "name": "OBLAK Rok",
-     "nation": "SLO"
-    },
-    {
-     "bib": "35",
-     "name": "PASCHKE Pius",
-     "nation": "GER"
-    },
-    {
-     "bib": "34",
-     "name": "ZOGRAFSKI Vladimir",
-     "nation": "BUL"
-    },
-    {
-     "bib": "33",
-     "name": "ROTH Luca",
-     "nation": "GER"
-    },
-    {
-     "bib": "32",
-     "name": "VASSILYEV Danil",
-     "nation": "KAZ"
-    },
-    {
-     "bib": "31",
-     "name": "VAGUL Kaimar",
-     "nation": "EST"
-    },
-    {
-     "bib": "30",
-     "name": "ZNISZCZOL Aleksander",
-     "nation": "POL"
-    },
-    {
-     "bib": "29",
-     "name": "ZAJC Timi",
-     "nation": "SLO"
-    },
-    {
-     "bib": "28",
-     "name": "LOHER Henry",
-     "nation": "USA"
-    },
-    {
-     "bib": "27",
-     "name": "FRANTZ Tate",
-     "nation": "USA"
-    },
-    {
-     "bib": "26",
-     "name": "COLBY Jason",
-     "nation": "USA"
-    },
-    {
-     "bib": "25",
-     "name": "NAKAMURA Naoki",
-     "nation": "JPN"
-    },
-    {
-     "bib": "24",
-     "name": "KOUDELKA Roman",
-     "nation": "CZE"
-    },
-    {
-     "bib": "23",
-     "name": "AALTO Antti",
-     "nation": "FIN"
-    },
-    {
-     "bib": "22",
-     "name": "SUNDAL Kristoffer Eriksen",
-     "nation": "NOR"
-    },
-    {
-     "bib": "21",
-     "name": "WELLINGER Andreas",
-     "nation": "GER"
-    },
-    {
-     "bib": "20",
-     "name": "DESCHWANDEN Gregor",
-     "nation": "SUI"
-    },
-    {
-     "bib": "19",
-     "name": "BICKNER Kevin",
-     "nation": "USA"
-    },
-    {
-     "bib": "18",
-     "name": "KRAFT Stefan",
-     "nation": "AUT"
-    },
-    {
-     "bib": "17",
-     "name": "AIGRO Artti",
-     "nation": "EST"
-    },
-    {
-     "bib": "16",
-     "name": "GRANERUD Halvor Egner",
-     "nation": "NOR"
-    },
-    {
-     "bib": "15",
-     "name": "IMHOF Remo",
-     "nation": "SUI"
-    },
-    {
-     "bib": "14",
-     "name": "TSCHOFENIG Daniel",
-     "nation": "AUT"
-    },
-    {
-     "bib": "13",
-     "name": "HAUSWIRTH Sandro",
-     "nation": "SUI"
-    },
-    {
-     "bib": "12",
-     "name": "LANGMO Isak Andreas",
-     "nation": "NOR"
-    },
-    {
-     "bib": "11",
-     "name": "AIGNER Clemens",
-     "nation": "AUT"
-    },
-    {
-     "bib": "10",
-     "name": "TOMASIAK Kacper",
-     "nation": "POL"
-    },
-    {
-     "bib": "9",
-     "name": "PREVC Domen",
-     "nation": "SLO"
-    },
-    {
-     "bib": "8",
-     "name": "KOBAYASHI Ryoyu",
-     "nation": "JPN"
-    },
-    {
-     "bib": "7",
-     "name": "ZIMMERMANN Raffael",
-     "nation": "AUT"
-    },
-    {
-     "bib": "6",
-     "name": "NIKAIDO Ren",
-     "nation": "JPN"
-    },
-    {
-     "bib": "5",
-     "name": "EMBACHER Stephan",
-     "nation": "AUT"
-    },
-    {
-     "bib": "4",
-     "name": "LINDVIK Marius",
-     "nation": "NOR"
-    },
-    {
-     "bib": "3",
-     "name": "HOERL Jan",
-     "nation": "AUT"
-    },
-    {
-     "bib": "2",
-     "name": "ORTNER Maximilian",
-     "nation": "AUT"
-    },
-    {
+   "status": "finished",
+   "winner": "LANISEK Anze (SLO)",
+   "results": [
+    {
+     "rank": 1,
      "bib": "1",
      "name": "LANISEK Anze",
-     "nation": "SLO"
+     "nation": "SLO",
+     "value": "155.1",
+     "detail": "132.0 m"
+    },
+    {
+     "rank": 2,
+     "bib": "5",
+     "name": "EMBACHER Stephan",
+     "nation": "AUT",
+     "value": "153.8",
+     "detail": "132.0 m"
+    },
+    {
+     "rank": 3,
+     "bib": "8",
+     "name": "KOBAYASHI Ryoyu",
+     "nation": "JPN",
+     "value": "149.7",
+     "detail": "128.0 m"
+    },
+    {
+     "rank": 3,
+     "bib": "4",
+     "name": "LINDVIK Marius",
+     "nation": "NOR",
+     "value": "149.7",
+     "detail": "129.0 m"
+    },
+    {
+     "rank": 5,
+     "bib": "12",
+     "name": "LANGMO Isak Andreas",
+     "nation": "NOR",
+     "value": "148.5",
+     "detail": "134.0 m"
+    },
+    {
+     "rank": 6,
+     "bib": "17",
+     "name": "AIGRO Artti",
+     "nation": "EST",
+     "value": "145.9",
+     "detail": "133.5 m"
+    },
+    {
+     "rank": 6,
+     "bib": "10",
+     "name": "TOMASIAK Kacper",
+     "nation": "POL",
+     "value": "145.9",
+     "detail": "133.0 m"
+    },
+    {
+     "rank": 8,
+     "bib": "3",
+     "name": "HOERL Jan",
+     "nation": "AUT",
+     "value": "144.5",
+     "detail": "128.0 m"
+    },
+    {
+     "rank": 9,
+     "bib": "2",
+     "name": "ORTNER Maximilian",
+     "nation": "AUT",
+     "value": "142.9",
+     "detail": "126.5 m"
+    },
+    {
+     "rank": 10,
+     "bib": "29",
+     "name": "ZAJC Timi",
+     "nation": "SLO",
+     "value": "142.7",
+     "detail": "130.0 m"
+    },
+    {
+     "rank": 11,
+     "bib": "16",
+     "name": "GRANERUD Halvor Egner",
+     "nation": "NOR",
+     "value": "142.2",
+     "detail": "128.5 m"
+    },
+    {
+     "rank": 12,
+     "bib": "7",
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT",
+     "value": "141.3",
+     "detail": "125.5 m"
+    },
+    {
+     "rank": 13,
+     "bib": "14",
+     "name": "TSCHOFENIG Daniel",
+     "nation": "AUT",
+     "value": "141.1",
+     "detail": "127.0 m"
+    },
+    {
+     "rank": 14,
+     "bib": "35",
+     "name": "PASCHKE Pius",
+     "nation": "GER",
+     "value": "140.9",
+     "detail": "132.5 m"
+    },
+    {
+     "rank": 15,
+     "bib": "13",
+     "name": "HAUSWIRTH Sandro",
+     "nation": "SUI",
+     "value": "140.7",
+     "detail": "128.0 m"
+    },
+    {
+     "rank": 16,
+     "bib": "22",
+     "name": "SUNDAL Kristoffer Eriksen",
+     "nation": "NOR",
+     "value": "138.1",
+     "detail": "128.5 m"
+    },
+    {
+     "rank": 17,
+     "bib": "27",
+     "name": "FRANTZ Tate",
+     "nation": "USA",
+     "value": "136.7",
+     "detail": "128.0 m"
+    },
+    {
+     "rank": 18,
+     "bib": "23",
+     "name": "AALTO Antti",
+     "nation": "FIN",
+     "value": "135.8",
+     "detail": "129.0 m"
+    },
+    {
+     "rank": 19,
+     "bib": "33",
+     "name": "ROTH Luca",
+     "nation": "GER",
+     "value": "135.5",
+     "detail": "128.0 m"
+    },
+    {
+     "rank": 19,
+     "bib": "15",
+     "name": "IMHOF Remo",
+     "nation": "SUI",
+     "value": "135.5",
+     "detail": "125.0 m"
+    },
+    {
+     "rank": 21,
+     "bib": "25",
+     "name": "NAKAMURA Naoki",
+     "nation": "JPN",
+     "value": "134.5",
+     "detail": "126.5 m"
+    },
+    {
+     "rank": 22,
+     "bib": "37",
+     "name": "KYTOSAHO Niko",
+     "nation": "FIN",
+     "value": "133.9",
+     "detail": "129.0 m"
+    },
+    {
+     "rank": 23,
+     "bib": "18",
+     "name": "KRAFT Stefan",
+     "nation": "AUT",
+     "value": "133.5",
+     "detail": "127.0 m"
+    },
+    {
+     "rank": 24,
+     "bib": "6",
+     "name": "NIKAIDO Ren",
+     "nation": "JPN",
+     "value": "133.0",
+     "detail": "124.5 m"
+    },
+    {
+     "rank": 25,
+     "bib": "11",
+     "name": "AIGNER Clemens",
+     "nation": "AUT",
+     "value": "132.2",
+     "detail": "125.5 m"
+    },
+    {
+     "rank": 26,
+     "bib": "24",
+     "name": "KOUDELKA Roman",
+     "nation": "CZE",
+     "value": "132.1",
+     "detail": "126.0 m"
+    },
+    {
+     "rank": 27,
+     "bib": "32",
+     "name": "VASSILYEV Danil",
+     "nation": "KAZ",
+     "value": "130.8",
+     "detail": "126.0 m"
+    },
+    {
+     "rank": 28,
+     "bib": "20",
+     "name": "DESCHWANDEN Gregor",
+     "nation": "SUI",
+     "value": "130.7",
+     "detail": "127.0 m"
+    },
+    {
+     "rank": 29,
+     "bib": "46",
+     "name": "WASEK Pawel",
+     "nation": "POL",
+     "value": "130.6",
+     "detail": "127.0 m"
+    },
+    {
+     "rank": 30,
+     "bib": "31",
+     "name": "VAGUL Kaimar",
+     "nation": "EST",
+     "value": "130.5",
+     "detail": "127.0 m"
+    },
+    {
+     "rank": 30,
+     "bib": "21",
+     "name": "WELLINGER Andreas",
+     "nation": "GER",
+     "value": "130.5",
+     "detail": "126.0 m"
+    },
+    {
+     "rank": 32,
+     "bib": "48",
+     "name": "RAIMUND Philipp",
+     "nation": "GER",
+     "value": "130.3",
+     "detail": "123.5 m"
+    },
+    {
+     "rank": 32,
+     "bib": "45",
+     "name": "PEIER Killian",
+     "nation": "SUI",
+     "value": "130.3",
+     "detail": "124.0 m"
+    },
+    {
+     "rank": 34,
+     "bib": "49",
+     "name": "FORFANG Johann Andre",
+     "nation": "NOR",
+     "value": "130.2",
+     "detail": "125.0 m"
+    },
+    {
+     "rank": 35,
+     "bib": "44",
+     "name": "MIZERNYKH Ilya",
+     "nation": "KAZ",
+     "value": "129.7",
+     "detail": "123.0 m"
+    },
+    {
+     "rank": 36,
+     "bib": "41",
+     "name": "VALTO Kasperi",
+     "nation": "FIN",
+     "value": "128.6",
+     "detail": "125.5 m"
+    },
+    {
+     "rank": 37,
+     "bib": "39",
+     "name": "HOFFMANN Felix",
+     "nation": "GER",
+     "value": "128.3",
+     "detail": "126.0 m"
+    },
+    {
+     "rank": 38,
+     "bib": "28",
+     "name": "LOHER Henry",
+     "nation": "USA",
+     "value": "128.1",
+     "detail": "123.0 m"
+    },
+    {
+     "rank": 39,
+     "bib": "36",
+     "name": "OBLAK Rok",
+     "nation": "SLO",
+     "value": "127.6",
+     "detail": "126.0 m"
+    },
+    {
+     "rank": 40,
+     "bib": "19",
+     "name": "BICKNER Kevin",
+     "nation": "USA",
+     "value": "127.0",
+     "detail": "125.0 m"
+    },
+    {
+     "rank": 41,
+     "bib": "26",
+     "name": "COLBY Jason",
+     "nation": "USA",
+     "value": "126.8",
+     "detail": "123.5 m"
+    },
+    {
+     "rank": 42,
+     "bib": "40",
+     "name": "FOUBERT Valentin",
+     "nation": "FRA",
+     "value": "125.8",
+     "detail": "124.5 m"
+    },
+    {
+     "rank": 43,
+     "bib": "34",
+     "name": "ZOGRAFSKI Vladimir",
+     "nation": "BUL",
+     "value": "125.7",
+     "detail": "123.0 m"
+    },
+    {
+     "rank": 44,
+     "bib": "52",
+     "name": "GEIGER Karl",
+     "nation": "GER",
+     "value": "125.5",
+     "detail": "118.5 m"
+    },
+    {
+     "rank": 45,
+     "bib": "30",
+     "name": "ZNISZCZOL Aleksander",
+     "nation": "POL",
+     "value": "122.8",
+     "detail": "123.0 m"
+    },
+    {
+     "rank": 46,
+     "bib": "43",
+     "name": "SATO Yukiya",
+     "nation": "JPN",
+     "value": "122.7",
+     "detail": "120.0 m"
+    },
+    {
+     "rank": 47,
+     "bib": "53",
+     "name": "KESSELI Juri",
+     "nation": "SUI",
+     "value": "120.9",
+     "detail": "122.0 m"
+    },
+    {
+     "rank": 48,
+     "bib": "54",
+     "name": "NAKAMURA Yuto",
+     "nation": "JPN",
+     "value": "120.7",
+     "detail": "121.0 m"
+    },
+    {
+     "rank": 49,
+     "bib": "64",
+     "name": "ZYLA Piotr",
+     "nation": "POL",
+     "value": "119.9",
+     "detail": "119.0 m"
+    },
+    {
+     "rank": 50,
+     "bib": "38",
+     "name": "KOT Maciej",
+     "nation": "POL",
+     "value": "119.6",
+     "detail": "121.5 m"
+    },
+    {
+     "rank": 51,
+     "bib": "63",
+     "name": "SARNIAK Szymon",
+     "nation": "POL",
+     "value": "115.6",
+     "detail": "118.5 m"
+    },
+    {
+     "rank": 52,
+     "bib": "61",
+     "name": "VANWIEREN Tarik",
+     "nation": "CAN",
+     "value": "115.5",
+     "detail": "120.0 m"
+    },
+    {
+     "rank": 53,
+     "bib": "50",
+     "name": "JONIAK Klemens",
+     "nation": "POL",
+     "value": "115.4",
+     "detail": "120.0 m"
+    },
+    {
+     "rank": 54,
+     "bib": "47",
+     "name": "WOLNY Jakub",
+     "nation": "POL",
+     "value": "112.6",
+     "detail": "118.0 m"
+    },
+    {
+     "rank": 55,
+     "bib": "62",
+     "name": "WASZEK Kamil",
+     "nation": "POL",
+     "value": "111.7",
+     "detail": "114.0 m"
+    },
+    {
+     "rank": 56,
+     "bib": "42",
+     "name": "NOUSIAINEN Eetu",
+     "nation": "FIN",
+     "value": "110.5",
+     "detail": "116.5 m"
+    },
+    {
+     "rank": 57,
+     "bib": "57",
+     "name": "KALINICHENKO Vitaliy",
+     "nation": "UKR",
+     "value": "107.4",
+     "detail": "117.5 m"
+    },
+    {
+     "rank": 58,
+     "bib": "55",
+     "name": "BRESADOLA Giovanni",
+     "nation": "ITA",
+     "value": "104.5",
+     "detail": "114.5 m"
+    },
+    {
+     "rank": 59,
+     "bib": "51",
+     "name": "CHERVET Jules",
+     "nation": "FRA",
+     "value": "101.7",
+     "detail": "107.5 m"
+    },
+    {
+     "rank": 60,
+     "bib": "56",
+     "name": "KUBACKI Dawid",
+     "nation": "POL",
+     "value": "98.9",
+     "detail": "107.5 m"
+    },
+    {
+     "rank": 61,
+     "bib": "59",
+     "name": "CACINA Daniel Andrei",
+     "nation": "ROU",
+     "value": "79.9",
+     "detail": "100.5 m"
+    },
+    {
+     "rank": 62,
+     "bib": "58",
+     "name": "TURSUNZHANOV Nurshat",
+     "nation": "KAZ",
+     "value": "67.7",
+     "detail": "94.5 m"
+    },
+    {
+     "rank": 63,
+     "bib": "60",
+     "name": "NAZARENKO Svyatoslav",
+     "nation": "KAZ",
+     "value": "49.3",
+     "detail": "87.5 m"
     }
-   ]
+   ],
+   "startList": []
   },
   {
    "id": "fis-jp-r7806",
@@ -2724,11 +2908,404 @@
    "discipline": "LH",
    "gender": "M",
    "start": "2026-12-06T15:40:00+01:00",
-   "status": "live",
-   "winner": null,
-   "results": [],
+   "status": "finished",
+   "winner": "EMBACHER Stephan (AUT)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "5",
+     "name": "EMBACHER Stephan",
+     "nation": "AUT",
+     "value": "309.4",
+     "detail": "132.0 m / 135.0 m"
+    },
+    {
+     "rank": 2,
+     "bib": "6",
+     "name": "NIKAIDO Ren",
+     "nation": "JPN",
+     "value": "301.2",
+     "detail": "134.5 m / 130.0 m"
+    },
+    {
+     "rank": 3,
+     "bib": "1",
+     "name": "LANISEK Anze",
+     "nation": "SLO",
+     "value": "297.4",
+     "detail": "131.0 m / 132.0 m"
+    },
+    {
+     "rank": 4,
+     "bib": "3",
+     "name": "HOERL Jan",
+     "nation": "AUT",
+     "value": "296.2",
+     "detail": "130.0 m / 134.0 m"
+    },
+    {
+     "rank": 5,
+     "bib": "10",
+     "name": "TOMASIAK Kacper",
+     "nation": "POL",
+     "value": "293.3",
+     "detail": "133.0 m / 129.5 m"
+    },
+    {
+     "rank": 6,
+     "bib": "12",
+     "name": "LANGMO Isak Andreas",
+     "nation": "NOR",
+     "value": "290.4",
+     "detail": "131.0 m / 131.0 m"
+    },
+    {
+     "rank": 7,
+     "bib": "2",
+     "name": "ORTNER Maximilian",
+     "nation": "AUT",
+     "value": "285.6",
+     "detail": "127.0 m / 130.0 m"
+    },
+    {
+     "rank": 8,
+     "bib": "7",
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT",
+     "value": "284.7",
+     "detail": "130.0 m / 131.0 m"
+    },
+    {
+     "rank": 9,
+     "bib": "17",
+     "name": "AIGRO Artti",
+     "nation": "EST",
+     "value": "283.9",
+     "detail": "131.5 m / 131.5 m"
+    },
+    {
+     "rank": 10,
+     "bib": "11",
+     "name": "AIGNER Clemens",
+     "nation": "AUT",
+     "value": "283.0",
+     "detail": "132.0 m / 130.0 m"
+    },
+    {
+     "rank": 11,
+     "bib": "4",
+     "name": "LINDVIK Marius",
+     "nation": "NOR",
+     "value": "280.9",
+     "detail": "125.5 m / 128.5 m"
+    },
+    {
+     "rank": 12,
+     "bib": "13",
+     "name": "HAUSWIRTH Sandro",
+     "nation": "SUI",
+     "value": "277.5",
+     "detail": "125.5 m / 130.5 m"
+    },
+    {
+     "rank": 13,
+     "bib": "24",
+     "name": "KOUDELKA Roman",
+     "nation": "CZE",
+     "value": "276.1",
+     "detail": "129.0 m / 128.5 m"
+    },
+    {
+     "rank": 14,
+     "bib": "14",
+     "name": "TSCHOFENIG Daniel",
+     "nation": "AUT",
+     "value": "275.9",
+     "detail": "130.5 m / 129.0 m"
+    },
+    {
+     "rank": 15,
+     "bib": "15",
+     "name": "IMHOF Remo",
+     "nation": "SUI",
+     "value": "274.3",
+     "detail": "130.0 m / 128.0 m"
+    },
+    {
+     "rank": 16,
+     "bib": "35",
+     "name": "PASCHKE Pius",
+     "nation": "GER",
+     "value": "271.9",
+     "detail": "125.0 m / 128.0 m"
+    },
+    {
+     "rank": 16,
+     "bib": "22",
+     "name": "SUNDAL Kristoffer Eriksen",
+     "nation": "NOR",
+     "value": "271.9",
+     "detail": "129.0 m / 126.5 m"
+    },
+    {
+     "rank": 18,
+     "bib": "16",
+     "name": "GRANERUD Halvor Egner",
+     "nation": "NOR",
+     "value": "271.4",
+     "detail": "127.5 m / 128.0 m"
+    },
+    {
+     "rank": 19,
+     "bib": "20",
+     "name": "DESCHWANDEN Gregor",
+     "nation": "SUI",
+     "value": "270.1",
+     "detail": "126.5 m / 127.5 m"
+    },
+    {
+     "rank": 20,
+     "bib": "18",
+     "name": "KRAFT Stefan",
+     "nation": "AUT",
+     "value": "270.0",
+     "detail": "128.5 m / 125.0 m"
+    },
+    {
+     "rank": 21,
+     "bib": "23",
+     "name": "AALTO Antti",
+     "nation": "FIN",
+     "value": "268.4",
+     "detail": "124.0 m / 129.0 m"
+    },
+    {
+     "rank": 22,
+     "bib": "27",
+     "name": "FRANTZ Tate",
+     "nation": "USA",
+     "value": "266.4",
+     "detail": "127.0 m / 126.5 m"
+    },
+    {
+     "rank": 23,
+     "bib": "46",
+     "name": "WASEK Pawel",
+     "nation": "POL",
+     "value": "265.1",
+     "detail": "122.5 m / 127.5 m"
+    },
+    {
+     "rank": 24,
+     "bib": "34",
+     "name": "ZOGRAFSKI Vladimir",
+     "nation": "BUL",
+     "value": "263.7",
+     "detail": "125.0 m / 129.5 m"
+    },
+    {
+     "rank": 25,
+     "bib": "21",
+     "name": "WELLINGER Andreas",
+     "nation": "GER",
+     "value": "263.6",
+     "detail": "126.5 m / 126.5 m"
+    },
+    {
+     "rank": 26,
+     "bib": "19",
+     "name": "BICKNER Kevin",
+     "nation": "USA",
+     "value": "263.5",
+     "detail": "124.0 m / 129.0 m"
+    },
+    {
+     "rank": 27,
+     "bib": "45",
+     "name": "PEIER Killian",
+     "nation": "SUI",
+     "value": "262.8",
+     "detail": "125.0 m / 124.5 m"
+    },
+    {
+     "rank": 28,
+     "bib": "48",
+     "name": "RAIMUND Philipp",
+     "nation": "GER",
+     "value": "262.6",
+     "detail": "124.5 m / 127.0 m"
+    },
+    {
+     "rank": 29,
+     "bib": "25",
+     "name": "NAKAMURA Naoki",
+     "nation": "JPN",
+     "value": "261.9",
+     "detail": "127.0 m / 124.5 m"
+    },
+    {
+     "rank": 30,
+     "bib": "40",
+     "name": "FOUBERT Valentin",
+     "nation": "FRA",
+     "value": "259.0",
+     "detail": "125.0 m / 124.0 m"
+    },
+    {
+     "rank": 31,
+     "bib": "37",
+     "name": "KYTOSAHO Niko",
+     "nation": "FIN",
+     "value": "127.5",
+     "detail": "122.0 m /  m"
+    },
+    {
+     "rank": 32,
+     "bib": "41",
+     "name": "VALTO Kasperi",
+     "nation": "FIN",
+     "value": "127.2",
+     "detail": "125.0 m /  m"
+    },
+    {
+     "rank": 33,
+     "bib": "26",
+     "name": "COLBY Jason",
+     "nation": "USA",
+     "value": "126.8",
+     "detail": "124.5 m /  m"
+    },
+    {
+     "rank": 34,
+     "bib": "28",
+     "name": "LOHER Henry",
+     "nation": "USA",
+     "value": "126.1",
+     "detail": "123.5 m /  m"
+    },
+    {
+     "rank": 35,
+     "bib": "36",
+     "name": "OBLAK Rok",
+     "nation": "SLO",
+     "value": "125.1",
+     "detail": "120.0 m /  m"
+    },
+    {
+     "rank": 36,
+     "bib": "30",
+     "name": "ZNISZCZOL Aleksander",
+     "nation": "POL",
+     "value": "124.8",
+     "detail": "124.0 m /  m"
+    },
+    {
+     "rank": 37,
+     "bib": "44",
+     "name": "MIZERNYKH Ilya",
+     "nation": "KAZ",
+     "value": "124.3",
+     "detail": "122.5 m /  m"
+    },
+    {
+     "rank": 38,
+     "bib": "38",
+     "name": "KOT Maciej",
+     "nation": "POL",
+     "value": "124.2",
+     "detail": "119.5 m /  m"
+    },
+    {
+     "rank": 39,
+     "bib": "33",
+     "name": "ROTH Luca",
+     "nation": "GER",
+     "value": "124.1",
+     "detail": "120.5 m /  m"
+    },
+    {
+     "rank": 40,
+     "bib": "29",
+     "name": "ZAJC Timi",
+     "nation": "SLO",
+     "value": "123.6",
+     "detail": "122.0 m /  m"
+    },
+    {
+     "rank": 41,
+     "bib": "49",
+     "name": "FORFANG Johann Andre",
+     "nation": "NOR",
+     "value": "123.0",
+     "detail": "124.0 m /  m"
+    },
+    {
+     "rank": 42,
+     "bib": "39",
+     "name": "HOFFMANN Felix",
+     "nation": "GER",
+     "value": "120.6",
+     "detail": "119.0 m /  m"
+    },
+    {
+     "rank": 43,
+     "bib": "32",
+     "name": "VASSILYEV Danil",
+     "nation": "KAZ",
+     "value": "120.0",
+     "detail": "121.0 m /  m"
+    },
+    {
+     "rank": 44,
+     "bib": "31",
+     "name": "VAGUL Kaimar",
+     "nation": "EST",
+     "value": "119.6",
+     "detail": "120.0 m /  m"
+    },
+    {
+     "rank": 45,
+     "bib": "52",
+     "name": "GEIGER Karl",
+     "nation": "GER",
+     "value": "118.7",
+     "detail": "122.0 m /  m"
+    },
+    {
+     "rank": 46,
+     "bib": "64",
+     "name": "ZYLA Piotr",
+     "nation": "POL",
+     "value": "116.7",
+     "detail": "121.5 m /  m"
+    },
+    {
+     "rank": 47,
+     "bib": "43",
+     "name": "SATO Yukiya",
+     "nation": "JPN",
+     "value": "116.2",
+     "detail": "115.5 m /  m"
+    },
+    {
+     "rank": 48,
+     "bib": "53",
+     "name": "KESSELI Juri",
+     "nation": "SUI",
+     "value": "114.7",
+     "detail": "118.0 m /  m"
+    },
+    {
+     "rank": 49,
+     "bib": "54",
+     "name": "NAKAMURA Yuto",
+     "nation": "JPN",
+     "value": "108.8",
+     "detail": "116.0 m /  m"
+    }
+   ],
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-06T03:39:56Z"
+ "fetchedAt": "2026-12-06T20:55:48Z"
 }

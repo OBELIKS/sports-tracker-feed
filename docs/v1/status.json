@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-06T03:39:56Z",
- "requests": 32,
+ "generatedAt": "2026-12-06T20:55:48Z",
+ "requests": 37,
  "requestsBySource": {
-  "fis": 29,
-  "jolpica": 3
+  "fis": 33,
+  "jolpica": 4
  },
- "staleRefreshed": 14,
+ "staleRefreshed": 18,
  "errors": []
 }

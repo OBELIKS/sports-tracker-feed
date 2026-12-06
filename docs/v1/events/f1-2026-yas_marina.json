@@ -7,7 +7,7 @@
  "timeZone": "Asia/Dubai",
  "startDate": "2026-12-04",
  "endDate": "2026-12-06",
- "status": "scheduled",
+ "status": "finished",
  "sourceUrl": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix",
  "races": [
   {
@@ -241,12 +241,189 @@
    "discipline": "R",
    "gender": "X",
    "start": "2026-12-06T17:00:00+04:00",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
+   "status": "finished",
+   "winner": "Max Verstappen (NED)",
+   "results": [
+    {
+     "rank": 1,
+     "bib": "3",
+     "name": "Max Verstappen",
+     "nation": "NED",
+     "value": "1:27:36.635",
+     "detail": "Red Bull"
+    },
+    {
+     "rank": 2,
+     "bib": "81",
+     "name": "Oscar Piastri",
+     "nation": "AUS",
+     "value": "+1.672",
+     "detail": "McLaren"
+    },
+    {
+     "rank": 3,
+     "bib": "12",
+     "name": "Andrea Kimi Antonelli",
+     "nation": "ITA",
+     "value": "+2.315",
+     "detail": "Mercedes"
+    },
+    {
+     "rank": 4,
+     "bib": "1",
+     "name": "Lando Norris",
+     "nation": "GBR",
+     "value": "+8.790",
+     "detail": "McLaren"
+    },
+    {
+     "rank": 5,
+     "bib": "63",
+     "name": "George Russell",
+     "nation": "GBR",
+     "value": "+9.533",
+     "detail": "Mercedes"
+    },
+    {
+     "rank": 6,
+     "bib": "44",
+     "name": "Lewis Hamilton",
+     "nation": "GBR",
+     "value": "+15.802",
+     "detail": "Ferrari"
+    },
+    {
+     "rank": 7,
+     "bib": "16",
+     "name": "Charles Leclerc",
+     "nation": "MON",
+     "value": "+17.050",
+     "detail": "Ferrari"
+    },
+    {
+     "rank": 8,
+     "bib": "6",
+     "name": "Isack Hadjar",
+     "nation": "FRA",
+     "value": "+23.772",
+     "detail": "Red Bull"
+    },
+    {
+     "rank": 9,
+     "bib": "10",
+     "name": "Pierre Gasly",
+     "nation": "FRA",
+     "value": "+1:14.443",
+     "detail": "Alpine F1 Team"
+    },
+    {
+     "rank": 10,
+     "bib": "87",
+     "name": "Oliver Bearman",
+     "nation": "GBR",
+     "value": "+1:23.174",
+     "detail": "Haas F1 Team"
+    },
+    {
+     "rank": 11,
+     "bib": "43",
+     "name": "Franco Colapinto",
+     "nation": "ARG",
+     "value": "+1:25.366",
+     "detail": "Alpine F1 Team"
+    },
+    {
+     "rank": 12,
+     "bib": "27",
+     "name": "Nico Hülkenberg",
+     "nation": "GER",
+     "value": "+1:26.310",
+     "detail": "Audi"
+    },
+    {
+     "rank": 13,
+     "bib": "30",
+     "name": "Liam Lawson",
+     "nation": "NZL",
+     "value": "+1:26.852",
+     "detail": "RB F1 Team"
+    },
+    {
+     "rank": 14,
+     "bib": "55",
+     "name": "Carlos Sainz",
+     "nation": "ESP",
+     "value": "+1 Lap",
+     "detail": "Williams"
+    },
+    {
+     "rank": 15,
+     "bib": "51",
+     "name": "Rafael Camara",
+     "nation": "BRA",
+     "value": "+1 Lap",
+     "detail": "Haas F1 Team"
+    },
+    {
+     "rank": 16,
+     "bib": "14",
+     "name": "Fernando Alonso",
+     "nation": "ESP",
+     "value": "+1 Lap",
+     "detail": "Aston Martin"
+    },
+    {
+     "rank": 17,
+     "bib": "23",
+     "name": "Alexander Albon",
+     "nation": "THA",
+     "value": "+1 Lap",
+     "detail": "Williams"
+    },
+    {
+     "rank": 18,
+     "bib": "18",
+     "name": "Lance Stroll",
+     "nation": "CAN",
+     "value": "+1 Lap",
+     "detail": "Aston Martin"
+    },
+    {
+     "rank": 19,
+     "bib": "11",
+     "name": "Sergio Pérez",
+     "nation": "MEX",
+     "value": "+2 Laps",
+     "detail": "Cadillac F1 Team"
+    },
+    {
+     "rank": 20,
+     "bib": "5",
+     "name": "Gabriel Bortoleto",
+     "nation": "BRA",
+     "value": "Retired",
+     "detail": "Audi"
+    },
+    {
+     "rank": 21,
+     "bib": "77",
+     "name": "Valtteri Bottas",
+     "nation": "FIN",
+     "value": "Retired",
+     "detail": "Cadillac F1 Team"
+    },
+    {
+     "rank": 22,
+     "bib": "41",
+     "name": "Arvid Lindblad",
+     "nation": "GBR",
+     "value": "Retired",
+     "detail": "RB F1 Team"
+    }
+   ],
    "startList": [],
    "end": "2026-12-06T19:00:00+04:00"
   }
  ],
- "fetchedAt": "2026-12-05T22:50:39Z"
+ "fetchedAt": "2026-12-06T20:55:48Z"
 }
