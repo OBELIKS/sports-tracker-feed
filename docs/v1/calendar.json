@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-06T20:55:48Z",
+ "generatedAt": "2026-12-07T02:13:49Z",
  "sports": [
   {
    "id": "alpine",
@@ -1821,7 +1821,7 @@
    "timeZone": "America/Denver",
    "startDate": "2026-12-01",
    "endDate": "2026-12-06",
-   "status": "live",
+   "status": "scheduled",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62939&seasoncode=2027",
    "races": [
     {
@@ -1875,8 +1875,8 @@
      "discipline": "GS",
      "gender": "M",
      "start": "2026-12-06T10:00:00-07:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "ODERMATT Marco (SUI)"
     }
    ]
   },
