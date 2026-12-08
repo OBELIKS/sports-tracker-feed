@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-07T11:37:16Z",
+ "generatedAt": "2026-12-08T00:47:38Z",
  "sports": [
   {
    "id": "alpine",
@@ -2247,7 +2247,7 @@
      "title": "Downhill Training",
      "discipline": "DH",
      "gender": "M",
-     "start": "2026-12-15",
+     "start": "2026-12-15T12:00:00+01:00",
      "status": "scheduled",
      "winner": null
     },
@@ -2256,16 +2256,7 @@
      "title": "Downhill Training",
      "discipline": "DH",
      "gender": "M",
-     "start": "2026-12-16",
-     "status": "scheduled",
-     "winner": null
-    },
-    {
-     "id": "fis-al-r135921",
-     "title": "Downhill",
-     "discipline": "DH",
-     "gender": "M",
-     "start": "2026-12-17T11:45:00+01:00",
+     "start": "2026-12-16T12:00:00+01:00",
      "status": "scheduled",
      "winner": null
     },
@@ -2275,6 +2266,15 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-17T11:45:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
+     "id": "fis-al-r135921",
+     "title": "Downhill",
+     "discipline": "DH",
+     "gender": "M",
+     "start": "2026-12-17T12:00:00+01:00",
      "status": "scheduled",
      "winner": null
     },

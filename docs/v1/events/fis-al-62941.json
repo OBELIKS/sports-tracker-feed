@@ -15,7 +15,7 @@
    "title": "Downhill Training",
    "discipline": "DH",
    "gender": "M",
-   "start": "2026-12-15",
+   "start": "2026-12-15T12:00:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -26,18 +26,7 @@
    "title": "Downhill Training",
    "discipline": "DH",
    "gender": "M",
-   "start": "2026-12-16",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
-   "id": "fis-al-r135921",
-   "title": "Downhill",
-   "discipline": "DH",
-   "gender": "M",
-   "start": "2026-12-17T11:45:00+01:00",
+   "start": "2026-12-16T12:00:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -49,6 +38,17 @@
    "discipline": "DH",
    "gender": "M",
    "start": "2026-12-17T11:45:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-al-r135921",
+   "title": "Downhill",
+   "discipline": "DH",
+   "gender": "M",
+   "start": "2026-12-17T12:00:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -77,5 +77,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-06T20:55:48Z"
+ "fetchedAt": "2026-12-08T00:47:38Z"
 }
