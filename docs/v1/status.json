@@ -1,12 +1,10 @@
 {
- "generatedAt": "2026-12-08T11:33:41Z",
- "requests": 35,
+ "generatedAt": "2026-12-08T22:38:26Z",
+ "requests": 33,
  "requestsBySource": {
-  "fis": 34,
-  "jolpica": 1
+  "fis": 29,
+  "jolpica": 4
  },
- "staleRefreshed": 20,
- "errors": [
-  "jolpica: calendar fetch failed, keeping cached events: HTTP 530 for https://api.jolpi.ca/ergast/f1/2026.json?limit=100"
- ]
+ "staleRefreshed": 14,
+ "errors": []
 }
