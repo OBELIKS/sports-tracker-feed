@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T03:52:00Z",
+ "generatedAt": "2026-12-11T20:23:23Z",
  "sports": [
   {
    "id": "alpine",
@@ -2098,8 +2098,8 @@
      "discipline": "DH",
      "gender": "W",
      "start": "2026-12-11T11:00:00-07:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "HUETTER Cornelia (AUT)"
     },
     {
      "id": "fis-al-r131602",
@@ -2107,7 +2107,7 @@
      "discipline": "DH",
      "gender": "W",
      "start": "2026-12-12T11:00:00-07:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -2139,8 +2139,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-11T11:45:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "KVANDAL Eirin Maria (NOR)"
     },
     {
      "id": "fis-jp-r7808",
@@ -2148,8 +2148,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-11T16:10:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "AUSTRIA (AUT)"
     },
     {
      "id": "fis-jp-r7809",
@@ -2157,7 +2157,7 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-12T10:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -2207,7 +2207,7 @@
    "timeZone": "Europe/Paris",
    "startDate": "2026-12-12",
    "endDate": "2026-12-13",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62940&seasoncode=2027",
    "races": [
     {
@@ -2216,7 +2216,7 @@
      "discipline": "GS",
      "gender": "M",
      "start": "2026-12-12T10:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
