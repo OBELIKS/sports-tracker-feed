@@ -7,26 +7,615 @@
  "timeZone": "Europe/Berlin",
  "startDate": "2026-12-11",
  "endDate": "2026-12-13",
- "status": "scheduled",
+ "status": "live",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027",
  "races": [
-  {
-   "id": "fis-jp-r7808",
-   "title": "Team Large Hill",
-   "discipline": "LH",
-   "gender": "M",
-   "start": "2026-12-11",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
   {
    "id": "fis-jp-r7824",
    "title": "Individual Large Hill Qualification",
    "discipline": "LH",
    "gender": "W",
-   "start": "2026-12-11",
+   "start": "2026-12-11T11:45:00+01:00",
+   "status": "live",
+   "winner": null,
+   "results": [],
+   "startList": [
+    {
+     "bib": "48",
+     "name": "HAECKEL Anne",
+     "nation": "GER"
+    },
+    {
+     "bib": "47",
+     "name": "TORAZZA Emely",
+     "nation": "GER"
+    },
+    {
+     "bib": "46",
+     "name": "INDRACKOVA Anezka",
+     "nation": "CZE"
+    },
+    {
+     "bib": "45",
+     "name": "JOHNSON Josie",
+     "nation": "USA"
+    },
+    {
+     "bib": "44",
+     "name": "BJOERSETH Thea Minyan",
+     "nation": "NOR"
+    },
+    {
+     "bib": "43",
+     "name": "ZANITZER Martina",
+     "nation": "ITA"
+    },
+    {
+     "bib": "42",
+     "name": "PINKELNIG Eva",
+     "nation": "AUT"
+    },
+    {
+     "bib": "41",
+     "name": "KARPIEL Kamila",
+     "nation": "POL"
+    },
+    {
+     "bib": "40",
+     "name": "THOMAS COUTURAUD Marie",
+     "nation": "FRA"
+    },
+    {
+     "bib": "39",
+     "name": "ULRICHOVA Klara",
+     "nation": "CZE"
+    },
+    {
+     "bib": "38",
+     "name": "INGOLIC Mia",
+     "nation": "SLO"
+    },
+    {
+     "bib": "37",
+     "name": "HOLZ Alvine",
+     "nation": "GER"
+    },
+    {
+     "bib": "36",
+     "name": "KAPUSTIKOVA Kira Maria",
+     "nation": "SVK"
+    },
+    {
+     "bib": "35",
+     "name": "ARNET Sina",
+     "nation": "SUI"
+    },
+    {
+     "bib": "34",
+     "name": "THURE Oosa",
+     "nation": "FIN"
+    },
+    {
+     "bib": "33",
+     "name": "SEYFARTH Juliane",
+     "nation": "GER"
+    },
+    {
+     "bib": "32",
+     "name": "SCHARFENBERG Anna-Fay",
+     "nation": "GER"
+    },
+    {
+     "bib": "31",
+     "name": "DONG Bing",
+     "nation": "CHN"
+    },
+    {
+     "bib": "30",
+     "name": "KOMAR Katra",
+     "nation": "SLO"
+    },
+    {
+     "bib": "29",
+     "name": "BODLAJ Taja",
+     "nation": "SLO"
+    },
+    {
+     "bib": "28",
+     "name": "SETO Yuka",
+     "nation": "JPN"
+    },
+    {
+     "bib": "27",
+     "name": "LOUTITT Alexandria",
+     "nation": "CAN"
+    },
+    {
+     "bib": "26",
+     "name": "MUEHLBACHER Julia",
+     "nation": "AUT"
+    },
+    {
+     "bib": "25",
+     "name": "TAKANASHI Sara",
+     "nation": "JPN"
+    },
+    {
+     "bib": "24",
+     "name": "MALSINER Jessica",
+     "nation": "ITA"
+    },
+    {
+     "bib": "23",
+     "name": "KOVACIC Maja",
+     "nation": "SLO"
+    },
+    {
+     "bib": "22",
+     "name": "MATTILA Sofia",
+     "nation": "FIN"
+    },
+    {
+     "bib": "21",
+     "name": "MIYAJIMA Ringo",
+     "nation": "JPN"
+    },
+    {
+     "bib": "20",
+     "name": "WIEGELE Hannah",
+     "nation": "AUT"
+    },
+    {
+     "bib": "19",
+     "name": "RAUTIONAHO Jenny",
+     "nation": "FIN"
+    },
+    {
+     "bib": "18",
+     "name": "GOERLICH Luisa",
+     "nation": "GER"
+    },
+    {
+     "bib": "17",
+     "name": "PAGNIER Josephine",
+     "nation": "FRA"
+    },
+    {
+     "bib": "16",
+     "name": "TWARDOSZ Anna",
+     "nation": "POL"
+    },
+    {
+     "bib": "15",
+     "name": "FREITAG Selina",
+     "nation": "GER"
+    },
+    {
+     "bib": "14",
+     "name": "ZENG Ping",
+     "nation": "CHN"
+    },
+    {
+     "bib": "13",
+     "name": "STRATE Abigail",
+     "nation": "CAN"
+    },
+    {
+     "bib": "12",
+     "name": "ITO Yuki",
+     "nation": "JPN"
+    },
+    {
+     "bib": "11",
+     "name": "MARUYAMA Nozomi",
+     "nation": "JPN"
+    },
+    {
+     "bib": "10",
+     "name": "TRAASERUD Heidi Dyhre",
+     "nation": "NOR"
+    },
+    {
+     "bib": "9",
+     "name": "WESTMAN Frida",
+     "nation": "SWE"
+    },
+    {
+     "bib": "8",
+     "name": "REISCH Agnes",
+     "nation": "GER"
+    },
+    {
+     "bib": "7",
+     "name": "VODAN Nika",
+     "nation": "SLO"
+    },
+    {
+     "bib": "6",
+     "name": "HANSEN Gyda Westvold",
+     "nation": "NOR"
+    },
+    {
+     "bib": "5",
+     "name": "FETTNER Lisa",
+     "nation": "AUT"
+    },
+    {
+     "bib": "4",
+     "name": "KVANDAL Eirin Maria",
+     "nation": "NOR"
+    },
+    {
+     "bib": "3",
+     "name": "STROEM Anna Odine",
+     "nation": "NOR"
+    },
+    {
+     "bib": "2",
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "nation": "NOR"
+    },
+    {
+     "bib": "1",
+     "name": "PREVC Nika",
+     "nation": "SLO"
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-r7808",
+   "title": "Team Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-11T16:10:00+01:00",
+   "status": "live",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7809",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-12T10:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": [
+    {
+     "bib": "65",
+     "name": "CHERVET Jules",
+     "nation": "FRA"
+    },
+    {
+     "bib": "64",
+     "name": "CHOI Heung Chul",
+     "nation": "KOR"
+    },
+    {
+     "bib": "63",
+     "name": "GARTNER Maximilian",
+     "nation": "ITA"
+    },
+    {
+     "bib": "62",
+     "name": "NAZARENKO Svyatoslav",
+     "nation": "KAZ"
+    },
+    {
+     "bib": "61",
+     "name": "SARNIAK Szymon",
+     "nation": "POL"
+    },
+    {
+     "bib": "60",
+     "name": "ROTH Luca",
+     "nation": "GER"
+    },
+    {
+     "bib": "59",
+     "name": "CECON Francesco",
+     "nation": "ITA"
+    },
+    {
+     "bib": "58",
+     "name": "TURSUNZHANOV Nurshat",
+     "nation": "KAZ"
+    },
+    {
+     "bib": "57",
+     "name": "REPELLIN Ari",
+     "nation": "FRA"
+    },
+    {
+     "bib": "56",
+     "name": "INSAM Alex",
+     "nation": "ITA"
+    },
+    {
+     "bib": "55",
+     "name": "JONIAK Klemens",
+     "nation": "POL"
+    },
+    {
+     "bib": "54",
+     "name": "HOFFMANN Felix",
+     "nation": "GER"
+    },
+    {
+     "bib": "53",
+     "name": "MIZERNYKH Ilya",
+     "nation": "KAZ"
+    },
+    {
+     "bib": "52",
+     "name": "WASZEK Kamil",
+     "nation": "POL"
+    },
+    {
+     "bib": "51",
+     "name": "BRESADOLA Giovanni",
+     "nation": "ITA"
+    },
+    {
+     "bib": "50",
+     "name": "VALTO Kasperi",
+     "nation": "FIN"
+    },
+    {
+     "bib": "49",
+     "name": "MILESI Enzo",
+     "nation": "FRA"
+    },
+    {
+     "bib": "48",
+     "name": "MARUSIAK Yevhen",
+     "nation": "UKR"
+    },
+    {
+     "bib": "47",
+     "name": "SIMNIC Urban",
+     "nation": "SLO"
+    },
+    {
+     "bib": "46",
+     "name": "VANWIEREN Tarik",
+     "nation": "CAN"
+    },
+    {
+     "bib": "45",
+     "name": "GEIGER Karl",
+     "nation": "GER"
+    },
+    {
+     "bib": "44",
+     "name": "NOUSIAINEN Eetu",
+     "nation": "FIN"
+    },
+    {
+     "bib": "43",
+     "name": "KESSELI Juri",
+     "nation": "SUI"
+    },
+    {
+     "bib": "42",
+     "name": "NAKAMURA Yuto",
+     "nation": "JPN"
+    },
+    {
+     "bib": "41",
+     "name": "ZNISZCZOL Aleksander",
+     "nation": "POL"
+    },
+    {
+     "bib": "40",
+     "name": "KYTOSAHO Niko",
+     "nation": "FIN"
+    },
+    {
+     "bib": "39",
+     "name": "VAGUL Kaimar",
+     "nation": "EST"
+    },
+    {
+     "bib": "38",
+     "name": "PEIER Killian",
+     "nation": "SUI"
+    },
+    {
+     "bib": "37",
+     "name": "SATO Yukiya",
+     "nation": "JPN"
+    },
+    {
+     "bib": "36",
+     "name": "OBLAK Rok",
+     "nation": "SLO"
+    },
+    {
+     "bib": "35",
+     "name": "FORFANG Johann Andre",
+     "nation": "NOR"
+    },
+    {
+     "bib": "34",
+     "name": "COLBY Jason",
+     "nation": "USA"
+    },
+    {
+     "bib": "33",
+     "name": "BICKNER Kevin",
+     "nation": "USA"
+    },
+    {
+     "bib": "32",
+     "name": "VASSILYEV Danil",
+     "nation": "KAZ"
+    },
+    {
+     "bib": "31",
+     "name": "ZOGRAFSKI Vladimir",
+     "nation": "BUL"
+    },
+    {
+     "bib": "30",
+     "name": "WASEK Pawel",
+     "nation": "POL"
+    },
+    {
+     "bib": "29",
+     "name": "KOUDELKA Roman",
+     "nation": "CZE"
+    },
+    {
+     "bib": "28",
+     "name": "FRANTZ Tate",
+     "nation": "USA"
+    },
+    {
+     "bib": "27",
+     "name": "RAIMUND Philipp",
+     "nation": "GER"
+    },
+    {
+     "bib": "26",
+     "name": "ZAJC Timi",
+     "nation": "SLO"
+    },
+    {
+     "bib": "25",
+     "name": "WELLINGER Andreas",
+     "nation": "GER"
+    },
+    {
+     "bib": "24",
+     "name": "LOHER Henry",
+     "nation": "USA"
+    },
+    {
+     "bib": "23",
+     "name": "KRAFT Stefan",
+     "nation": "AUT"
+    },
+    {
+     "bib": "22",
+     "name": "FOUBERT Valentin",
+     "nation": "FRA"
+    },
+    {
+     "bib": "21",
+     "name": "AALTO Antti",
+     "nation": "FIN"
+    },
+    {
+     "bib": "20",
+     "name": "IMHOF Remo",
+     "nation": "SUI"
+    },
+    {
+     "bib": "19",
+     "name": "PASCHKE Pius",
+     "nation": "GER"
+    },
+    {
+     "bib": "18",
+     "name": "AIGRO Artti",
+     "nation": "EST"
+    },
+    {
+     "bib": "17",
+     "name": "NAKAMURA Naoki",
+     "nation": "JPN"
+    },
+    {
+     "bib": "16",
+     "name": "TOMASIAK Kacper",
+     "nation": "POL"
+    },
+    {
+     "bib": "15",
+     "name": "DESCHWANDEN Gregor",
+     "nation": "SUI"
+    },
+    {
+     "bib": "14",
+     "name": "KOBAYASHI Ryoyu",
+     "nation": "JPN"
+    },
+    {
+     "bib": "13",
+     "name": "AIGNER Clemens",
+     "nation": "AUT"
+    },
+    {
+     "bib": "12",
+     "name": "TSCHOFENIG Daniel",
+     "nation": "AUT"
+    },
+    {
+     "bib": "11",
+     "name": "HAUSWIRTH Sandro",
+     "nation": "SUI"
+    },
+    {
+     "bib": "10",
+     "name": "GRANERUD Halvor Egner",
+     "nation": "NOR"
+    },
+    {
+     "bib": "9",
+     "name": "NIKAIDO Ren",
+     "nation": "JPN"
+    },
+    {
+     "bib": "8",
+     "name": "LINDVIK Marius",
+     "nation": "NOR"
+    },
+    {
+     "bib": "7",
+     "name": "LANGMO Isak Andreas",
+     "nation": "NOR"
+    },
+    {
+     "bib": "6",
+     "name": "LANISEK Anze",
+     "nation": "SLO"
+    },
+    {
+     "bib": "5",
+     "name": "SUNDAL Kristoffer Eriksen",
+     "nation": "NOR"
+    },
+    {
+     "bib": "4",
+     "name": "ZIMMERMANN Raffael",
+     "nation": "AUT"
+    },
+    {
+     "bib": "3",
+     "name": "ORTNER Maximilian",
+     "nation": "AUT"
+    },
+    {
+     "bib": "2",
+     "name": "HOERL Jan",
+     "nation": "AUT"
+    },
+    {
+     "bib": "1",
+     "name": "EMBACHER Stephan",
+     "nation": "AUT"
+    }
+   ]
+  },
+  {
+   "id": "fis-jp-r7825",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-12-12T13:00:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -37,40 +626,7 @@
    "title": "Individual Large Hill",
    "discipline": "LH",
    "gender": "M",
-   "start": "2026-12-12",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
-   "id": "fis-jp-r7825",
-   "title": "Individual Large Hill",
-   "discipline": "LH",
-   "gender": "W",
-   "start": "2026-12-12",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
-   "id": "fis-jp-r7809",
-   "title": "Individual Large Hill Qualification",
-   "discipline": "LH",
-   "gender": "M",
-   "start": "2026-12-12",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
-   "id": "fis-jp-r7811",
-   "title": "Individual Large Hill",
-   "discipline": "LH",
-   "gender": "M",
-   "start": "2026-12-13",
+   "start": "2026-12-12T15:40:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -81,12 +637,23 @@
    "title": "Individual Large Hill",
    "discipline": "LH",
    "gender": "W",
-   "start": "2026-12-13",
+   "start": "2026-12-13T13:00:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
+   "id": "fis-jp-r7811",
+   "title": "Individual Large Hill",
+   "discipline": "LH",
+   "gender": "M",
+   "start": "2026-12-13T15:30:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-09T22:24:56Z"
+ "fetchedAt": "2026-12-11T03:52:00Z"
 }
