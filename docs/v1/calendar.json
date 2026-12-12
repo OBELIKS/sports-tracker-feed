@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-11T20:23:23Z",
+ "generatedAt": "2026-12-12T10:41:03Z",
  "sports": [
   {
    "id": "alpine",
@@ -2157,8 +2157,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-12T10:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "LINDVIK Marius (NOR)"
     },
     {
      "id": "fis-jp-r7825",
@@ -2166,7 +2166,7 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-12T13:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -2175,7 +2175,7 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-12T15:40:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
