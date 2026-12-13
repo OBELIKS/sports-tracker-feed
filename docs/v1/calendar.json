@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T10:41:03Z",
+ "generatedAt": "2026-12-13T02:20:30Z",
  "sports": [
   {
    "id": "alpine",
@@ -2106,9 +2106,9 @@
      "title": "Downhill",
      "discipline": "DH",
      "gender": "W",
-     "start": "2026-12-12T11:00:00-07:00",
-     "status": "live",
-     "winner": null
+     "start": "2026-12-12T11:30:00-07:00",
+     "status": "finished",
+     "winner": "HUETTER Cornelia (AUT)"
     },
     {
      "id": "fis-al-r131603",
@@ -2116,7 +2116,7 @@
      "discipline": "SG",
      "gender": "W",
      "start": "2026-12-13T11:00:00-07:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
@@ -2166,8 +2166,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-12T13:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "PREVC Nika (SLO)"
     },
     {
      "id": "fis-jp-r7810",
@@ -2175,8 +2175,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-12T15:40:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "LINDVIK Marius (NOR)"
     },
     {
      "id": "fis-jp-r7826",
@@ -2184,7 +2184,7 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-13T13:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -2193,7 +2193,7 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-13T15:30:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
@@ -2216,8 +2216,8 @@
      "discipline": "GS",
      "gender": "M",
      "start": "2026-12-12T10:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "PINHEIRO BRAATHEN Lucas (BRA)"
     },
     {
      "id": "fis-al-r131707",
@@ -2225,7 +2225,7 @@
      "discipline": "SL",
      "gender": "M",
      "start": "2026-12-13T10:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
