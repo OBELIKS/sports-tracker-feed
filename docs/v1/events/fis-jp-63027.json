@@ -1788,231 +1788,363 @@
    "discipline": "LH",
    "gender": "W",
    "start": "2026-12-13T13:00:00+01:00",
-   "status": "live",
-   "winner": null,
-   "results": [],
-   "startList": [
+   "status": "finished",
+   "winner": "PREVC Nika (SLO)",
+   "results": [
     {
-     "bib": "44",
-     "name": "HAECKEL Anne",
-     "nation": "GER"
-    },
-    {
-     "bib": "42",
-     "name": "HOLZ Alvine",
-     "nation": "GER"
-    },
-    {
-     "bib": "41",
-     "name": "SEYFARTH Juliane",
-     "nation": "GER"
-    },
-    {
-     "bib": "43",
-     "name": "TORAZZA Emely",
-     "nation": "GER"
-    },
-    {
-     "bib": "40",
-     "name": "BJOERSETH Thea Minyan",
-     "nation": "NOR"
-    },
-    {
-     "bib": "39",
-     "name": "ULRICHOVA Klara",
-     "nation": "CZE"
-    },
-    {
-     "bib": "38",
-     "name": "ARNET Sina",
-     "nation": "SUI"
-    },
-    {
-     "bib": "37",
-     "name": "KOVACIC Maja",
-     "nation": "SLO"
-    },
-    {
-     "bib": "36",
-     "name": "ZANITZER Martina",
-     "nation": "ITA"
-    },
-    {
-     "bib": "35",
-     "name": "DONG Bing",
-     "nation": "CHN"
-    },
-    {
-     "bib": "34",
-     "name": "KOMAR Katra",
-     "nation": "SLO"
-    },
-    {
-     "bib": "33",
-     "name": "KAPUSTIKOVA Kira Maria",
-     "nation": "SVK"
-    },
-    {
-     "bib": "32",
-     "name": "INGOLIC Mia",
-     "nation": "SLO"
-    },
-    {
-     "bib": "31",
-     "name": "MALSINER Jessica",
-     "nation": "ITA"
-    },
-    {
-     "bib": "30",
-     "name": "MUEHLBACHER Julia",
-     "nation": "AUT"
-    },
-    {
-     "bib": "29",
-     "name": "BODLAJ Taja",
-     "nation": "SLO"
-    },
-    {
-     "bib": "28",
-     "name": "JOHNSON Josie",
-     "nation": "USA"
-    },
-    {
-     "bib": "27",
-     "name": "THURE Oosa",
-     "nation": "FIN"
-    },
-    {
-     "bib": "26",
-     "name": "SCHARFENBERG Anna-Fay",
-     "nation": "GER"
-    },
-    {
-     "bib": "25",
-     "name": "MIYAJIMA Ringo",
-     "nation": "JPN"
-    },
-    {
-     "bib": "24",
-     "name": "WIEGELE Hannah",
-     "nation": "AUT"
-    },
-    {
-     "bib": "23",
-     "name": "TAKANASHI Sara",
-     "nation": "JPN"
-    },
-    {
-     "bib": "22",
-     "name": "WESTMAN Frida",
-     "nation": "SWE"
-    },
-    {
-     "bib": "21",
-     "name": "TWARDOSZ Anna",
-     "nation": "POL"
-    },
-    {
-     "bib": "20",
-     "name": "TRAASERUD Heidi Dyhre",
-     "nation": "NOR"
-    },
-    {
-     "bib": "19",
-     "name": "LOUTITT Alexandria",
-     "nation": "CAN"
-    },
-    {
-     "bib": "18",
-     "name": "RAUTIONAHO Jenny",
-     "nation": "FIN"
-    },
-    {
-     "bib": "17",
-     "name": "VODAN Nika",
-     "nation": "SLO"
-    },
-    {
-     "bib": "16",
-     "name": "SETO Yuka",
-     "nation": "JPN"
-    },
-    {
-     "bib": "15",
-     "name": "KVANDAL Eirin Maria",
-     "nation": "NOR"
-    },
-    {
-     "bib": "14",
-     "name": "GOERLICH Luisa",
-     "nation": "GER"
-    },
-    {
-     "bib": "13",
-     "name": "MATTILA Sofia",
-     "nation": "FIN"
-    },
-    {
-     "bib": "12",
-     "name": "FETTNER Lisa",
-     "nation": "AUT"
-    },
-    {
-     "bib": "11",
-     "name": "FREITAG Selina",
-     "nation": "GER"
-    },
-    {
-     "bib": "10",
-     "name": "STROEM Anna Odine",
-     "nation": "NOR"
-    },
-    {
-     "bib": "9",
-     "name": "ZENG Ping",
-     "nation": "CHN"
-    },
-    {
-     "bib": "8",
-     "name": "STRATE Abigail",
-     "nation": "CAN"
-    },
-    {
-     "bib": "7",
-     "name": "HANSEN Gyda Westvold",
-     "nation": "NOR"
-    },
-    {
-     "bib": "6",
-     "name": "REISCH Agnes",
-     "nation": "GER"
-    },
-    {
-     "bib": "5",
-     "name": "MARUYAMA Nozomi",
-     "nation": "JPN"
-    },
-    {
-     "bib": "4",
-     "name": "PAGNIER Josephine",
-     "nation": "FRA"
-    },
-    {
-     "bib": "3",
-     "name": "ITO Yuki",
-     "nation": "JPN"
-    },
-    {
-     "bib": "2",
-     "name": "MIDTSKOGEN Ingvild Synnoeve",
-     "nation": "NOR"
-    },
-    {
+     "rank": 1,
      "bib": "1",
      "name": "PREVC Nika",
-     "nation": "SLO"
+     "nation": "SLO",
+     "value": "262.0",
+     "detail": "135.5 m / 117.0 m"
+    },
+    {
+     "rank": 2,
+     "bib": "3",
+     "name": "ITO Yuki",
+     "nation": "JPN",
+     "value": "250.0",
+     "detail": "118.0 m / 125.5 m"
+    },
+    {
+     "rank": 3,
+     "bib": "8",
+     "name": "STRATE Abigail",
+     "nation": "CAN",
+     "value": "247.1",
+     "detail": "132.0 m / 127.5 m"
+    },
+    {
+     "rank": 4,
+     "bib": "5",
+     "name": "MARUYAMA Nozomi",
+     "nation": "JPN",
+     "value": "240.9",
+     "detail": "126.0 m / 114.0 m"
+    },
+    {
+     "rank": 5,
+     "bib": "15",
+     "name": "KVANDAL Eirin Maria",
+     "nation": "NOR",
+     "value": "231.8",
+     "detail": "124.0 m / 117.0 m"
+    },
+    {
+     "rank": 6,
+     "bib": "22",
+     "name": "WESTMAN Frida",
+     "nation": "SWE",
+     "value": "227.1",
+     "detail": "125.0 m / 119.5 m"
+    },
+    {
+     "rank": 7,
+     "bib": "2",
+     "name": "MIDTSKOGEN Ingvild Synnoeve",
+     "nation": "NOR",
+     "value": "226.4",
+     "detail": "122.5 m / 127.5 m"
+    },
+    {
+     "rank": 8,
+     "bib": "9",
+     "name": "ZENG Ping",
+     "nation": "CHN",
+     "value": "225.2",
+     "detail": "113.0 m / 126.0 m"
+    },
+    {
+     "rank": 9,
+     "bib": "17",
+     "name": "VODAN Nika",
+     "nation": "SLO",
+     "value": "222.3",
+     "detail": "125.5 m / 121.5 m"
+    },
+    {
+     "rank": 10,
+     "bib": "6",
+     "name": "REISCH Agnes",
+     "nation": "GER",
+     "value": "213.0",
+     "detail": "123.5 m / 112.0 m"
+    },
+    {
+     "rank": 11,
+     "bib": "4",
+     "name": "PAGNIER Josephine",
+     "nation": "FRA",
+     "value": "207.6",
+     "detail": "105.0 m / 121.0 m"
+    },
+    {
+     "rank": 12,
+     "bib": "7",
+     "name": "HANSEN Gyda Westvold",
+     "nation": "NOR",
+     "value": "202.1",
+     "detail": "118.0 m / 120.0 m"
+    },
+    {
+     "rank": 13,
+     "bib": "16",
+     "name": "SETO Yuka",
+     "nation": "JPN",
+     "value": "201.9",
+     "detail": "107.5 m / 116.0 m"
+    },
+    {
+     "rank": 14,
+     "bib": "26",
+     "name": "SCHARFENBERG Anna-Fay",
+     "nation": "GER",
+     "value": "201.8",
+     "detail": "128.5 m / 96.0 m"
+    },
+    {
+     "rank": 15,
+     "bib": "10",
+     "name": "STROEM Anna Odine",
+     "nation": "NOR",
+     "value": "201.2",
+     "detail": "125.0 m / 100.5 m"
+    },
+    {
+     "rank": 16,
+     "bib": "12",
+     "name": "FETTNER Lisa",
+     "nation": "AUT",
+     "value": "200.1",
+     "detail": "111.0 m / 123.0 m"
+    },
+    {
+     "rank": 17,
+     "bib": "31",
+     "name": "MALSINER Jessica",
+     "nation": "ITA",
+     "value": "198.9",
+     "detail": "113.5 m / 123.0 m"
+    },
+    {
+     "rank": 18,
+     "bib": "20",
+     "name": "TRAASERUD Heidi Dyhre",
+     "nation": "NOR",
+     "value": "189.9",
+     "detail": "117.5 m / 107.0 m"
+    },
+    {
+     "rank": 19,
+     "bib": "14",
+     "name": "GOERLICH Luisa",
+     "nation": "GER",
+     "value": "189.2",
+     "detail": "113.0 m / 112.0 m"
+    },
+    {
+     "rank": 20,
+     "bib": "38",
+     "name": "ARNET Sina",
+     "nation": "SUI",
+     "value": "187.0",
+     "detail": "121.0 m / 109.5 m"
+    },
+    {
+     "rank": 21,
+     "bib": "13",
+     "name": "MATTILA Sofia",
+     "nation": "FIN",
+     "value": "186.6",
+     "detail": "111.0 m / 119.0 m"
+    },
+    {
+     "rank": 22,
+     "bib": "23",
+     "name": "TAKANASHI Sara",
+     "nation": "JPN",
+     "value": "186.5",
+     "detail": "114.5 m / 108.5 m"
+    },
+    {
+     "rank": 23,
+     "bib": "42",
+     "name": "SEYFARTH Juliane",
+     "nation": "GER",
+     "value": "180.9",
+     "detail": "120.5 m / 112.5 m"
+    },
+    {
+     "rank": 24,
+     "bib": "40",
+     "name": "BJOERSETH Thea Minyan",
+     "nation": "NOR",
+     "value": "180.2",
+     "detail": "116.0 m / 96.5 m"
+    },
+    {
+     "rank": 25,
+     "bib": "34",
+     "name": "KOMAR Katra",
+     "nation": "SLO",
+     "value": "175.3",
+     "detail": "120.0 m / 112.0 m"
+    },
+    {
+     "rank": 26,
+     "bib": "29",
+     "name": "BODLAJ Taja",
+     "nation": "SLO",
+     "value": "175.1",
+     "detail": "121.5 m / 105.0 m"
+    },
+    {
+     "rank": 27,
+     "bib": "43",
+     "name": "HOLZ Alvine",
+     "nation": "GER",
+     "value": "171.6",
+     "detail": "111.5 m / 104.0 m"
+    },
+    {
+     "rank": 28,
+     "bib": "32",
+     "name": "INGOLIC Mia",
+     "nation": "SLO",
+     "value": "169.0",
+     "detail": "126.5 m / 92.5 m"
+    },
+    {
+     "rank": 29,
+     "bib": "39",
+     "name": "ULRICHOVA Klara",
+     "nation": "CZE",
+     "value": "165.7",
+     "detail": "127.0 m / 93.0 m"
+    },
+    {
+     "rank": 30,
+     "bib": "33",
+     "name": "KAPUSTIKOVA Kira Maria",
+     "nation": "SVK",
+     "value": "158.9",
+     "detail": "109.5 m / 103.0 m"
+    },
+    {
+     "rank": 31,
+     "bib": "36",
+     "name": "ZANITZER Martina",
+     "nation": "ITA",
+     "value": "86.8",
+     "detail": "102.0 m /  m"
+    },
+    {
+     "rank": 32,
+     "bib": "18",
+     "name": "RAUTIONAHO Jenny",
+     "nation": "FIN",
+     "value": "85.9",
+     "detail": "112.5 m /  m"
+    },
+    {
+     "rank": 33,
+     "bib": "41",
+     "name": "TORAZZA Emely",
+     "nation": "GER",
+     "value": "84.9",
+     "detail": "109.5 m /  m"
+    },
+    {
+     "rank": 34,
+     "bib": "27",
+     "name": "THURE Oosa",
+     "nation": "FIN",
+     "value": "79.5",
+     "detail": "105.5 m /  m"
+    },
+    {
+     "rank": 35,
+     "bib": "28",
+     "name": "JOHNSON Josie",
+     "nation": "USA",
+     "value": "77.7",
+     "detail": "101.0 m /  m"
+    },
+    {
+     "rank": 36,
+     "bib": "21",
+     "name": "TWARDOSZ Anna",
+     "nation": "POL",
+     "value": "76.4",
+     "detail": "101.5 m /  m"
+    },
+    {
+     "rank": 37,
+     "bib": "44",
+     "name": "HAECKEL Anne",
+     "nation": "GER",
+     "value": "73.5",
+     "detail": "100.0 m /  m"
+    },
+    {
+     "rank": 37,
+     "bib": "37",
+     "name": "KOVACIC Maja",
+     "nation": "SLO",
+     "value": "73.5",
+     "detail": "99.5 m /  m"
+    },
+    {
+     "rank": 39,
+     "bib": "35",
+     "name": "DONG Bing",
+     "nation": "CHN",
+     "value": "66.0",
+     "detail": "105.0 m /  m"
+    },
+    {
+     "rank": 40,
+     "bib": "30",
+     "name": "MUEHLBACHER Julia",
+     "nation": "AUT",
+     "value": "63.9",
+     "detail": "92.0 m /  m"
+    },
+    {
+     "rank": 41,
+     "bib": "11",
+     "name": "FREITAG Selina",
+     "nation": "GER",
+     "value": "63.6",
+     "detail": "93.0 m /  m"
+    },
+    {
+     "rank": 42,
+     "bib": "25",
+     "name": "MIYAJIMA Ringo",
+     "nation": "JPN",
+     "value": "62.4",
+     "detail": "85.0 m /  m"
+    },
+    {
+     "rank": 43,
+     "bib": "24",
+     "name": "WIEGELE Hannah",
+     "nation": "AUT",
+     "value": "60.8",
+     "detail": "98.0 m /  m"
+    },
+    {
+     "rank": 44,
+     "bib": "19",
+     "name": "LOUTITT Alexandria",
+     "nation": "CAN",
+     "value": "41.2",
+     "detail": "74.5 m /  m"
     }
-   ]
+   ],
+   "startList": []
   },
   {
    "id": "fis-jp-r7811",
@@ -2277,5 +2409,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-13T02:20:30Z"
+ "fetchedAt": "2026-12-13T16:23:07Z"
 }
