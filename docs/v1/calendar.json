@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T16:23:07Z",
+ "generatedAt": "2026-12-14T06:37:37Z",
  "sports": [
   {
    "id": "alpine",
@@ -2071,7 +2071,7 @@
    "timeZone": "America/Denver",
    "startDate": "2026-12-09",
    "endDate": "2026-12-13",
-   "status": "live",
+   "status": "finished",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62811&seasoncode=2027",
    "races": [
     {
@@ -2116,8 +2116,8 @@
      "discipline": "SG",
      "gender": "W",
      "start": "2026-12-13T11:00:00-07:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "GOGGIA Sofia (ITA)"
     }
    ]
   },
@@ -2130,7 +2130,7 @@
    "timeZone": "Europe/Berlin",
    "startDate": "2026-12-11",
    "endDate": "2026-12-13",
-   "status": "live",
+   "status": "finished",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63027&seasoncode=2027",
    "races": [
     {
@@ -2193,8 +2193,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-13T15:30:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "KOBAYASHI Ryoyu (JPN)"
     }
    ]
   },
