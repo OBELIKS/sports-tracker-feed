@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-15T02:44:16Z",
- "requests": 38,
+ "generatedAt": "2026-12-15T22:12:38Z",
+ "requests": 34,
  "requestsBySource": {
-  "fis": 36,
+  "fis": 32,
   "jolpica": 2
  },
  "staleRefreshed": 20,

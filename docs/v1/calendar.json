@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-15T02:44:16Z",
+ "generatedAt": "2026-12-15T22:12:38Z",
  "sports": [
   {
    "id": "alpine",
@@ -2248,8 +2248,8 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-15T12:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "GIEZENDANNER Blaise (FRA)"
     },
     {
      "id": "fis-al-r131709",
@@ -2257,7 +2257,7 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-16T12:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
