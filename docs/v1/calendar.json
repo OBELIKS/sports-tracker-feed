@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-17T07:14:38Z",
+ "generatedAt": "2026-12-17T14:25:05Z",
  "sports": [
   {
    "id": "alpine",
@@ -2275,8 +2275,8 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-17T12:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "PARIS Dominik (ITA)"
     },
     {
      "id": "fis-al-r131711",
@@ -2284,7 +2284,7 @@
      "discipline": "SG",
      "gender": "M",
      "start": "2026-12-18T12:00:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
@@ -2307,7 +2307,7 @@
    "timeZone": "Europe/Zurich",
    "startDate": "2026-12-18",
    "endDate": "2026-12-20",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027",
    "races": [
     {
@@ -2316,7 +2316,7 @@
      "discipline": "SG",
      "gender": "W",
      "start": "2026-12-18T10:30:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {

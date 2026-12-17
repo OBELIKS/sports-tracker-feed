@@ -7,7 +7,7 @@
  "timeZone": "Europe/Zurich",
  "startDate": "2026-12-18",
  "endDate": "2026-12-20",
- "status": "scheduled",
+ "status": "live",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62812&seasoncode=2027",
  "races": [
   {
@@ -16,7 +16,7 @@
    "discipline": "SG",
    "gender": "W",
    "start": "2026-12-18T10:30:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": []
@@ -44,5 +44,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-16T09:50:45Z"
+ "fetchedAt": "2026-12-17T14:25:05Z"
 }
