@@ -223,7 +223,313 @@
    "status": "live",
    "winner": null,
    "results": [],
-   "startList": []
+   "startList": [
+    {
+     "bib": "1",
+     "name": "LEDECKA Ester",
+     "nation": "CZE"
+    },
+    {
+     "bib": "2",
+     "name": "GAUCHE Laura",
+     "nation": "FRA"
+    },
+    {
+     "bib": "3",
+     "name": "ZENERE Asja",
+     "nation": "ITA"
+    },
+    {
+     "bib": "4",
+     "name": "WILES Jacqueline",
+     "nation": "USA"
+    },
+    {
+     "bib": "5",
+     "name": "RAEDLER Ariane",
+     "nation": "AUT"
+    },
+    {
+     "bib": "6",
+     "name": "ROBINSON Alice",
+     "nation": "NZL"
+    },
+    {
+     "bib": "7",
+     "name": "CURTONI Elena",
+     "nation": "ITA"
+    },
+    {
+     "bib": "8",
+     "name": "LIE Kajsa Vickhoff",
+     "nation": "NOR"
+    },
+    {
+     "bib": "9",
+     "name": "GOGGIA Sofia",
+     "nation": "ITA"
+    },
+    {
+     "bib": "10",
+     "name": "BASSINO Marta",
+     "nation": "ITA"
+    },
+    {
+     "bib": "11",
+     "name": "AICHER Emma",
+     "nation": "GER"
+    },
+    {
+     "bib": "12",
+     "name": "SUTER Corinne",
+     "nation": "SUI"
+    },
+    {
+     "bib": "13",
+     "name": "MACUGA Lauren",
+     "nation": "USA"
+    },
+    {
+     "bib": "14",
+     "name": "HUETTER Cornelia",
+     "nation": "AUT"
+    },
+    {
+     "bib": "15",
+     "name": "PIROVANO Laura",
+     "nation": "ITA"
+    },
+    {
+     "bib": "16",
+     "name": "MELESI Roberta",
+     "nation": "ITA"
+    },
+    {
+     "bib": "17",
+     "name": "CASHMAN Keely",
+     "nation": "USA"
+    },
+    {
+     "bib": "18",
+     "name": "JOHNSON Breezy",
+     "nation": "USA"
+    },
+    {
+     "bib": "19",
+     "name": "WEIDLE-WINKELMANN Kira",
+     "nation": "GER"
+    },
+    {
+     "bib": "20",
+     "name": "ORTLIEB Nina",
+     "nation": "AUT"
+    },
+    {
+     "bib": "21",
+     "name": "SHIFFRIN Mikaela",
+     "nation": "USA"
+    },
+    {
+     "bib": "22",
+     "name": "SUTER Jasmina",
+     "nation": "SUI"
+    },
+    {
+     "bib": "23",
+     "name": "HURT A J",
+     "nation": "USA"
+    },
+    {
+     "bib": "24",
+     "name": "GROB Stefanie",
+     "nation": "SUI"
+    },
+    {
+     "bib": "25",
+     "name": "DELAGO Nicol",
+     "nation": "ITA"
+    },
+    {
+     "bib": "26",
+     "name": "FEST Nadine",
+     "nation": "AUT"
+    },
+    {
+     "bib": "27",
+     "name": "HAASER Ricarda",
+     "nation": "AUT"
+    },
+    {
+     "bib": "28",
+     "name": "EGGER Magdalena",
+     "nation": "AUT"
+    },
+    {
+     "bib": "29",
+     "name": "ALLEMAND Sara",
+     "nation": "ITA"
+    },
+    {
+     "bib": "30",
+     "name": "BRUNNER Stephanie",
+     "nation": "AUT"
+    },
+    {
+     "bib": "31",
+     "name": "SCHOEPF Emily",
+     "nation": "AUT"
+    },
+    {
+     "bib": "32",
+     "name": "RUNGGALDIER Teresa",
+     "nation": "ITA"
+    },
+    {
+     "bib": "33",
+     "name": "DORIGO Fabiana",
+     "nation": "GER"
+    },
+    {
+     "bib": "34",
+     "name": "SCHMITT Janine",
+     "nation": "SUI"
+    },
+    {
+     "bib": "35",
+     "name": "MONSEN Marte",
+     "nation": "NOR"
+    },
+    {
+     "bib": "36",
+     "name": "GRILL Lisa",
+     "nation": "AUT"
+    },
+    {
+     "bib": "37",
+     "name": "MUZAFERIJA Elvedina",
+     "nation": "BIH"
+    },
+    {
+     "bib": "38",
+     "name": "SCHILCHER Anna",
+     "nation": "AUT"
+    },
+    {
+     "bib": "39",
+     "name": "CLEMENT Karen",
+     "nation": "FRA"
+    },
+    {
+     "bib": "40",
+     "name": "SPIELBERGER Carmen",
+     "nation": "AUT"
+    },
+    {
+     "bib": "41",
+     "name": "FLURY Jasmine",
+     "nation": "SUI"
+    },
+    {
+     "bib": "42",
+     "name": "CAMINAL SANTURE Jordina",
+     "nation": "AND"
+    },
+    {
+     "bib": "43",
+     "name": "CUTLER Haley",
+     "nation": "USA"
+    },
+    {
+     "bib": "44",
+     "name": "MORENO Cande",
+     "nation": "AND"
+    },
+    {
+     "bib": "45",
+     "name": "NOVAKOVA Barbora",
+     "nation": "CZE"
+    },
+    {
+     "bib": "46",
+     "name": "WRIGHT Isabella",
+     "nation": "USA"
+    },
+    {
+     "bib": "47",
+     "name": "THALER Sara",
+     "nation": "ITA"
+    },
+    {
+     "bib": "48",
+     "name": "MOLLIN Allison",
+     "nation": "USA"
+    },
+    {
+     "bib": "49",
+     "name": "CHARBONNIER Emy",
+     "nation": "FRA"
+    },
+    {
+     "bib": "50",
+     "name": "FAUSCH Sina",
+     "nation": "SUI"
+    },
+    {
+     "bib": "51",
+     "name": "MEYER Garance",
+     "nation": "FRA"
+    },
+    {
+     "bib": "52",
+     "name": "CHEVRIER Axelle",
+     "nation": "FRA"
+    },
+    {
+     "bib": "53",
+     "name": "WILLI Alina",
+     "nation": "SUI"
+    },
+    {
+     "bib": "54",
+     "name": "PYKALAINEN Erika",
+     "nation": "FIN"
+    },
+    {
+     "bib": "55",
+     "name": "WENGER Fabienne",
+     "nation": "SUI"
+    },
+    {
+     "bib": "56",
+     "name": "ALLENBACH Dania",
+     "nation": "SUI"
+    },
+    {
+     "bib": "57",
+     "name": "STJERNESUND Thea Louise",
+     "nation": "NOR"
+    },
+    {
+     "bib": "58",
+     "name": "SCHWENCKE Matilde",
+     "nation": "CHI"
+    },
+    {
+     "bib": "59",
+     "name": "LABASTOVA Alena",
+     "nation": "CZE"
+    },
+    {
+     "bib": "60",
+     "name": "KOMOROWSKA Nikola",
+     "nation": "POL"
+    },
+    {
+     "bib": "61",
+     "name": "FLECKENSTEIN Stefanie",
+     "nation": "CAN"
+    }
+   ]
   },
   {
    "id": "fis-al-r131606",
@@ -237,5 +543,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-18T14:25:01Z"
+ "fetchedAt": "2026-12-18T19:08:45Z"
 }
