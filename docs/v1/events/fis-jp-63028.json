@@ -248,64 +248,54 @@
    "results": [],
    "startList": [
     {
-     "bib": "68",
+     "bib": "66",
      "name": "WASSER Yanick",
      "nation": "SUI"
     },
     {
-     "bib": "67",
+     "bib": "65",
      "name": "TRUNZ Felix",
      "nation": "SUI"
     },
     {
-     "bib": "66",
+     "bib": "64",
      "name": "SIEBER Marius",
      "nation": "SUI"
     },
     {
-     "bib": "65",
+     "bib": "63",
      "name": "AMMANN Simon",
      "nation": "SUI"
     },
     {
-     "bib": "64",
-     "name": "MANKOV Ilya",
-     "nation": "AIN"
-    },
-    {
-     "bib": "63",
+     "bib": "62",
      "name": "SARNIAK Szymon",
      "nation": "POL"
     },
     {
-     "bib": "62",
+     "bib": "61",
      "name": "BAZHENOV Aleksandr",
      "nation": "AIN"
     },
     {
-     "bib": "61",
+     "bib": "60",
      "name": "KAPUSTIK Hektor",
      "nation": "SVK"
     },
     {
-     "bib": "60",
+     "bib": "59",
      "name": "SADREEV Danil",
      "nation": "AIN"
     },
     {
-     "bib": "59",
+     "bib": "58",
      "name": "TURSUNZHANOV Nurshat",
      "nation": "KAZ"
     },
     {
-     "bib": "58",
+     "bib": "57",
      "name": "KESSELI Juri",
      "nation": "SUI"
-    },
-    {
-     "bib": "57",
-     "name": "KLIMOV Evgenii",
-     "nation": "AIN"
     },
     {
      "bib": "56",
@@ -645,5 +635,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-17T19:11:33Z"
+ "fetchedAt": "2026-12-18T07:39:56Z"
 }
