@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T13:01:56Z",
+ "generatedAt": "2026-12-19T17:36:10Z",
  "sports": [
   {
    "id": "alpine",
@@ -2375,8 +2375,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-19T13:15:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "MARUYAMA Nozomi (JPN)"
     },
     {
      "id": "fis-jp-r7815",
@@ -2384,7 +2384,16 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-19T16:00:00+01:00",
-     "status": "live",
+     "status": "finished",
+     "winner": "LINDVIK Marius (NOR)"
+    },
+    {
+     "id": "fis-jp-r8047",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-20T12:00:00+01:00",
+     "status": "scheduled",
      "winner": null
     },
     {
@@ -2402,16 +2411,7 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-20T16:00:00+01:00",
-     "status": "scheduled",
-     "winner": null
-    },
-    {
-     "id": "fis-jp-r8047",
-     "title": "Individual Large Hill Qualification",
-     "discipline": "LH",
-     "gender": "W",
-     "start": "2026-12-20",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
@@ -2425,7 +2425,7 @@
    "timeZone": "Europe/Rome",
    "startDate": "2026-12-20",
    "endDate": "2026-12-21",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027",
    "races": [
     {
@@ -2434,7 +2434,7 @@
      "discipline": "GS",
      "gender": "M",
      "start": "2026-12-20T10:30:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {

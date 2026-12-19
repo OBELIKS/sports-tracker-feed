@@ -7,7 +7,7 @@
  "timeZone": "Europe/Rome",
  "startDate": "2026-12-20",
  "endDate": "2026-12-21",
- "status": "scheduled",
+ "status": "live",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62942&seasoncode=2027",
  "races": [
   {
@@ -16,7 +16,7 @@
    "discipline": "GS",
    "gender": "M",
    "start": "2026-12-20T10:30:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": []
@@ -33,5 +33,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-18T19:08:45Z"
+ "fetchedAt": "2026-12-19T17:36:10Z"
 }
