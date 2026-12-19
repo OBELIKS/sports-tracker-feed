@@ -7,7 +7,7 @@
  "timeZone": "Europe/Rome",
  "startDate": "2026-12-15",
  "endDate": "2026-12-19",
- "status": "live",
+ "status": "scheduled",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62941&seasoncode=2027",
  "races": [
   {
@@ -2024,8 +2024,8 @@
    "title": "Downhill",
    "discipline": "DH",
    "gender": "M",
-   "start": "2026-12-19T12:00:00+01:00",
-   "status": "live",
+   "start": "2026-12-19T13:30:00+01:00",
+   "status": "scheduled",
    "winner": null,
    "results": [],
    "startList": [
@@ -2337,5 +2337,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-18T19:08:45Z"
+ "fetchedAt": "2026-12-19T13:01:56Z"
 }
