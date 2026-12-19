@@ -7,7 +7,7 @@
  "timeZone": "Europe/Zurich",
  "startDate": "2026-12-18",
  "endDate": "2026-12-20",
- "status": "scheduled",
+ "status": "live",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027",
  "races": [
   {
@@ -896,7 +896,7 @@
    "discipline": "LH",
    "gender": "W",
    "start": "2026-12-19T13:15:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": [
@@ -1108,7 +1108,7 @@
    "discipline": "LH",
    "gender": "M",
    "start": "2026-12-19T16:00:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": [
@@ -1398,5 +1398,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-18T19:08:45Z"
+ "fetchedAt": "2026-12-19T01:42:55Z"
 }
