@@ -6,7 +6,7 @@
  "country": "ITA",
  "timeZone": "Europe/Rome",
  "startDate": "2027-01-19",
- "endDate": "2027-01-19",
+ "endDate": "2027-01-20",
  "status": "scheduled",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62890&seasoncode=2027",
  "races": [
@@ -20,7 +20,18 @@
    "winner": null,
    "results": [],
    "startList": []
+  },
+  {
+   "id": "fis-al-r135937",
+   "title": "Giant Slalom",
+   "discipline": "GS",
+   "gender": "W",
+   "start": "2027-01-20T10:30:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
   }
  ],
- "fetchedAt": "2026-12-18T01:54:17Z"
+ "fetchedAt": "2026-12-19T06:59:18Z"
 }
