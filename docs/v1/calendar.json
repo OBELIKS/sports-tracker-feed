@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T08:32:14Z",
+ "generatedAt": "2026-12-20T14:50:11Z",
  "sports": [
   {
    "id": "alpine",
@@ -2393,8 +2393,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-20T12:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "MARUYAMA Nozomi (JPN)"
     },
     {
      "id": "fis-jp-r7817",
@@ -2402,8 +2402,8 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2026-12-20T13:30:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "ITO Yuki (JPN)"
     },
     {
      "id": "fis-jp-r7816",
@@ -2434,8 +2434,8 @@
      "discipline": "GS",
      "gender": "M",
      "start": "2026-12-20T10:30:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "PINHEIRO BRAATHEN Lucas (BRA)"
     },
     {
      "id": "fis-al-r131714",
@@ -2443,7 +2443,7 @@
      "discipline": "SL",
      "gender": "M",
      "start": "2026-12-21T17:45:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
