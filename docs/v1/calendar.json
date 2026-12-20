@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T14:50:11Z",
+ "generatedAt": "2026-12-20T18:59:09Z",
  "sports": [
   {
    "id": "alpine",
@@ -2348,7 +2348,7 @@
    "timeZone": "Europe/Zurich",
    "startDate": "2026-12-18",
    "endDate": "2026-12-20",
-   "status": "live",
+   "status": "finished",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63028&seasoncode=2027",
    "races": [
     {
@@ -2411,8 +2411,8 @@
      "discipline": "LH",
      "gender": "M",
      "start": "2026-12-20T16:00:00+01:00",
-     "status": "live",
-     "winner": null
+     "status": "finished",
+     "winner": "LINDVIK Marius (NOR)"
     }
    ]
   },

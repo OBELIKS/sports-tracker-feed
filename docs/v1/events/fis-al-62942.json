@@ -271,8 +271,394 @@
    "status": "live",
    "winner": null,
    "results": [],
-   "startList": []
+   "startList": [
+    {
+     "bib": "1",
+     "name": "MEILLARD Loic",
+     "nation": "SUI"
+    },
+    {
+     "bib": "2",
+     "name": "HALLBERG Eduard",
+     "nation": "FIN"
+    },
+    {
+     "bib": "3",
+     "name": "MCGRATH Atle Lie",
+     "nation": "NOR"
+    },
+    {
+     "bib": "4",
+     "name": "KRISTOFFERSEN Henrik",
+     "nation": "NOR"
+    },
+    {
+     "bib": "5",
+     "name": "RASSAT Paco",
+     "nation": "FRA"
+    },
+    {
+     "bib": "6",
+     "name": "NOEL Clement",
+     "nation": "FRA"
+    },
+    {
+     "bib": "7",
+     "name": "PINHEIRO BRAATHEN Lucas",
+     "nation": "BRA"
+    },
+    {
+     "bib": "8",
+     "name": "MATT Michael",
+     "nation": "AUT"
+    },
+    {
+     "bib": "9",
+     "name": "AX SWARTZ Fabian",
+     "nation": "SWE"
+    },
+    {
+     "bib": "10",
+     "name": "STRASSER Linus",
+     "nation": "GER"
+    },
+    {
+     "bib": "11",
+     "name": "VINATZER Alex",
+     "nation": "ITA"
+    },
+    {
+     "bib": "12",
+     "name": "MUFFAT-JEANDET Victor",
+     "nation": "FRA"
+    },
+    {
+     "bib": "13",
+     "name": "GSTREIN Fabio",
+     "nation": "AUT"
+    },
+    {
+     "bib": "14",
+     "name": "NEF Tanguy",
+     "nation": "SUI"
+    },
+    {
+     "bib": "15",
+     "name": "MARCHANT Armand",
+     "nation": "BEL"
+    },
+    {
+     "bib": "16",
+     "name": "AMIEZ Steven",
+     "nation": "FRA"
+    },
+    {
+     "bib": "17",
+     "name": "YULE Daniel",
+     "nation": "SUI"
+    },
+    {
+     "bib": "18",
+     "name": "TAYLOR Laurie",
+     "nation": "GBR"
+    },
+    {
+     "bib": "19",
+     "name": "KOLEGA Samuel",
+     "nation": "CRO"
+    },
+    {
+     "bib": "20",
+     "name": "SANDVIK Oscar Andreas",
+     "nation": "NOR"
+    },
+    {
+     "bib": "21",
+     "name": "POPOV Albert",
+     "nation": "BUL"
+    },
+    {
+     "bib": "22",
+     "name": "STURM Joshua",
+     "nation": "AUT"
+    },
+    {
+     "bib": "23",
+     "name": "STROLZ Johannes",
+     "nation": "AUT"
+    },
+    {
+     "bib": "24",
+     "name": "RASCHNER Dominik",
+     "nation": "AUT"
+    },
+    {
+     "bib": "25",
+     "name": "AULNETTE Auguste",
+     "nation": "FRA"
+    },
+    {
+     "bib": "26",
+     "name": "GRAHL-MADSEN Hans",
+     "nation": "NOR"
+    },
+    {
+     "bib": "27",
+     "name": "STEEN OLSEN Alexander",
+     "nation": "NOR"
+    },
+    {
+     "bib": "28",
+     "name": "ZUBCIC Filip",
+     "nation": "CRO"
+    },
+    {
+     "bib": "29",
+     "name": "MAJOR Billy",
+     "nation": "GBR"
+    },
+    {
+     "bib": "30",
+     "name": "SEYMOUR Jett",
+     "nation": "USA"
+    },
+    {
+     "bib": "31",
+     "name": "RUELAND Simon",
+     "nation": "AUT"
+    },
+    {
+     "bib": "32",
+     "name": "AZZOLIN Antoine",
+     "nation": "FRA"
+    },
+    {
+     "bib": "33",
+     "name": "ZENHAEUSERN Ramon",
+     "nation": "SUI"
+    },
+    {
+     "bib": "34",
+     "name": "RITCHIE Benjamin",
+     "nation": "USA"
+    },
+    {
+     "bib": "35",
+     "name": "POHJOLAINEN Jesper",
+     "nation": "FIN"
+    },
+    {
+     "bib": "36",
+     "name": "MAES Sam",
+     "nation": "BEL"
+    },
+    {
+     "bib": "37",
+     "name": "SACCARDI Tommaso",
+     "nation": "ITA"
+    },
+    {
+     "bib": "38",
+     "name": "SALARICH BAUCELLS Joaquim",
+     "nation": "ESP"
+    },
+    {
+     "bib": "39",
+     "name": "JAKOBSEN Kristoffer",
+     "nation": "SWE"
+    },
+    {
+     "bib": "40",
+     "name": "SARACCO Edoardo",
+     "nation": "ITA"
+    },
+    {
+     "bib": "41",
+     "name": "DESGRIPPES Hugo",
+     "nation": "FRA"
+    },
+    {
+     "bib": "42",
+     "name": "PUCKETT Cooper",
+     "nation": "USA"
+    },
+    {
+     "bib": "43",
+     "name": "WISSTING Gustav",
+     "nation": "SWE"
+    },
+    {
+     "bib": "44",
+     "name": "AIHARA Shiro",
+     "nation": "JPN"
+    },
+    {
+     "bib": "45",
+     "name": "KOYAMA Yohei",
+     "nation": "JPN"
+    },
+    {
+     "bib": "46",
+     "name": "HANSSON William",
+     "nation": "SWE"
+    },
+    {
+     "bib": "47",
+     "name": "PALMQUIST Jevin",
+     "nation": "USA"
+    },
+    {
+     "bib": "48",
+     "name": "CANINS Matteo",
+     "nation": "ITA"
+    },
+    {
+     "bib": "49",
+     "name": "AERNI Luca",
+     "nation": "SUI"
+    },
+    {
+     "bib": "50",
+     "name": "KASTLUNGER Tobias",
+     "nation": "ITA"
+    },
+    {
+     "bib": "51",
+     "name": "PIZIO Alessandro",
+     "nation": "ITA"
+    },
+    {
+     "bib": "52",
+     "name": "GARAY FERNANDEZ Aingeru",
+     "nation": "ESP"
+    },
+    {
+     "bib": "53",
+     "name": "PALAMARAS Nickco",
+     "nation": "GER"
+    },
+    {
+     "bib": "54",
+     "name": "HIMMELSBACH Fabian",
+     "nation": "GER"
+    },
+    {
+     "bib": "55",
+     "name": "MCADAM Hugh",
+     "nation": "AUS"
+    },
+    {
+     "bib": "56",
+     "name": "KVAEL Elias Hartford",
+     "nation": "NOR"
+    },
+    {
+     "bib": "57",
+     "name": "PERTL Adrian",
+     "nation": "AUT"
+    },
+    {
+     "bib": "58",
+     "name": "WALLACE Liam",
+     "nation": "CAN"
+    },
+    {
+     "bib": "59",
+     "name": "BRAEKKEN Theodor",
+     "nation": "NOR"
+    },
+    {
+     "bib": "60",
+     "name": "RODES Istok",
+     "nation": "CRO"
+    },
+    {
+     "bib": "61",
+     "name": "HEINE Oscar",
+     "nation": "AUT"
+    },
+    {
+     "bib": "62",
+     "name": "CARRICK-SMITH Freddy",
+     "nation": "GBR"
+    },
+    {
+     "bib": "63",
+     "name": "LJUTIC Tvrtko",
+     "nation": "CRO"
+    },
+    {
+     "bib": "64",
+     "name": "MAECHLER Reto",
+     "nation": "SUI"
+    },
+    {
+     "bib": "65",
+     "name": "LUETOLF Joel",
+     "nation": "SUI"
+    },
+    {
+     "bib": "66",
+     "name": "ZLATKOV Kalin",
+     "nation": "BUL"
+    },
+    {
+     "bib": "67",
+     "name": "SOEVIK Christian Oliveira",
+     "nation": "BRA"
+    },
+    {
+     "bib": "68",
+     "name": "LEITGEB Richard",
+     "nation": "HUN"
+    },
+    {
+     "bib": "69",
+     "name": "CARRICK-SMITH Zak",
+     "nation": "GBR"
+    },
+    {
+     "bib": "70",
+     "name": "PIZZATO Stefano",
+     "nation": "ITA"
+    },
+    {
+     "bib": "71",
+     "name": "LUNDER Peder",
+     "nation": "NOR"
+    },
+    {
+     "bib": "72",
+     "name": "CORNELLA GUITART Xavier",
+     "nation": "AND"
+    },
+    {
+     "bib": "73",
+     "name": "ANGUENOT Leo",
+     "nation": "FRA"
+    },
+    {
+     "bib": "74",
+     "name": "MOSESOV Gleb",
+     "nation": "ARM"
+    },
+    {
+     "bib": "75",
+     "name": "VITALE Flavio",
+     "nation": "FRA"
+    },
+    {
+     "bib": "76",
+     "name": "SIRVIO Salomo",
+     "nation": "FIN"
+    },
+    {
+     "bib": "77",
+     "name": "HEAYDON Henry",
+     "nation": "AUS"
+    }
+   ]
   }
  ],
- "fetchedAt": "2026-12-20T14:50:11Z"
+ "fetchedAt": "2026-12-20T18:59:09Z"
 }
