@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-22T11:40:10Z",
+ "generatedAt": "2026-12-22T18:16:24Z",
  "sports": [
   {
    "id": "alpine",
@@ -2467,7 +2467,7 @@
      "gender": "W",
      "start": "2026-12-22T17:45:00+01:00",
      "status": "live",
-     "winner": null
+     "winner": "COLTURI Lara (ALB)"
     }
    ]
   },
@@ -2480,7 +2480,7 @@
    "timeZone": "Europe/Rome",
    "startDate": "2026-12-23",
    "endDate": "2026-12-23",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62943&seasoncode=2027",
    "races": [
     {
@@ -2489,7 +2489,7 @@
      "discipline": "SL",
      "gender": "M",
      "start": "2026-12-23T17:45:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     }
    ]
