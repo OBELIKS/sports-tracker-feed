@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25T08:28:18Z",
+ "generatedAt": "2026-12-25T15:54:57Z",
  "sports": [
   {
    "id": "alpine",
@@ -2503,7 +2503,7 @@
    "timeZone": "Europe/Rome",
    "startDate": "2026-12-26",
    "endDate": "2026-12-29",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027",
    "races": [
     {
@@ -2512,7 +2512,7 @@
      "discipline": "DH",
      "gender": "M",
      "start": "2026-12-26",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
