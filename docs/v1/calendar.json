@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-26T14:13:58Z",
+ "generatedAt": "2026-12-26T18:53:55Z",
  "sports": [
   {
    "id": "alpine",
@@ -2503,7 +2503,7 @@
    "timeZone": "Europe/Rome",
    "startDate": "2026-12-26",
    "endDate": "2026-12-29",
-   "status": "scheduled",
+   "status": "live",
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid=62997&seasoncode=2027",
    "races": [
     {
@@ -2520,8 +2520,8 @@
      "title": "Downhill Training",
      "discipline": "DH",
      "gender": "M",
-     "start": "2026-12-27T11:30:00+01:00",
-     "status": "scheduled",
+     "start": "2026-12-27T10:30:00+01:00",
+     "status": "live",
      "winner": null
     },
     {
