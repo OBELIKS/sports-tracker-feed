@@ -228,7 +228,7 @@
    "discipline": "LH",
    "gender": "W",
    "start": "2026-12-28T15:15:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": []
@@ -552,5 +552,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-27T19:55:15Z"
+ "fetchedAt": "2026-12-27T23:25:48Z"
 }
