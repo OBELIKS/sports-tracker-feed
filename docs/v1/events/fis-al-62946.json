@@ -44,6 +44,17 @@
    "startList": []
   },
   {
+   "id": "fis-al-r135967",
+   "title": "Super G",
+   "discipline": "SG",
+   "gender": "M",
+   "start": "2027-01-14",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
    "id": "fis-al-r131723",
    "title": "Super G",
    "discipline": "SG",
@@ -77,5 +88,5 @@
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-28T11:20:51Z"
+ "fetchedAt": "2026-12-29T12:14:45Z"
 }
