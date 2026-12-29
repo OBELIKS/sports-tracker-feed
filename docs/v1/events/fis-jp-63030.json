@@ -592,7 +592,7 @@
    "discipline": "LH",
    "gender": "M",
    "start": "2026-12-28T17:45:00+01:00",
-   "status": "live",
+   "status": "scheduled",
    "winner": "LINDVIK Marius (NOR)",
    "results": [
     {
@@ -1068,7 +1068,7 @@
    "discipline": "LH",
    "gender": "M",
    "start": "2026-12-29T16:30:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": [
@@ -1325,5 +1325,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-28T21:37:48Z"
+ "fetchedAt": "2026-12-29T03:59:55Z"
 }
