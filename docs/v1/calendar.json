@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T08:12:49Z",
+ "generatedAt": "2026-12-30T16:06:43Z",
  "sports": [
   {
    "id": "alpine",
@@ -2639,11 +2639,20 @@
    "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63031&seasoncode=2027",
    "races": [
     {
+     "id": "fis-jp-r7831",
+     "title": "Individual Large Hill Qualification",
+     "discipline": "LH",
+     "gender": "W",
+     "start": "2026-12-31T12:15:00+01:00",
+     "status": "scheduled",
+     "winner": null
+    },
+    {
      "id": "fis-jp-r7833",
      "title": "Individual Large Hill",
      "discipline": "LH",
      "gender": "W",
-     "start": "2026-12-31",
+     "start": "2026-12-31T14:00:00+01:00",
      "status": "scheduled",
      "winner": null
     },
@@ -2652,16 +2661,7 @@
      "title": "Individual Large Hill Qualification",
      "discipline": "LH",
      "gender": "M",
-     "start": "2026-12-31",
-     "status": "scheduled",
-     "winner": null
-    },
-    {
-     "id": "fis-jp-r7831",
-     "title": "Individual Large Hill Qualification",
-     "discipline": "LH",
-     "gender": "W",
-     "start": "2026-12-31",
+     "start": "2026-12-31T16:30:00+01:00",
      "status": "scheduled",
      "winner": null
     },
@@ -2670,7 +2670,7 @@
      "title": "Individual Large Hill",
      "discipline": "LH",
      "gender": "M",
-     "start": "2027-01-01",
+     "start": "2027-01-01T16:30:00+01:00",
      "status": "scheduled",
      "winner": null
     }
@@ -3016,7 +3016,7 @@
      "title": "Super G",
      "discipline": "SG",
      "gender": "M",
-     "start": "2027-01-14",
+     "start": "2027-01-14T12:30:00+01:00",
      "status": "scheduled",
      "winner": null
     },

@@ -11,11 +11,22 @@
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63031&seasoncode=2027",
  "races": [
   {
+   "id": "fis-jp-r7831",
+   "title": "Individual Large Hill Qualification",
+   "discipline": "LH",
+   "gender": "W",
+   "start": "2026-12-31T12:15:00+01:00",
+   "status": "scheduled",
+   "winner": null,
+   "results": [],
+   "startList": []
+  },
+  {
    "id": "fis-jp-r7833",
    "title": "Individual Large Hill",
    "discipline": "LH",
    "gender": "W",
-   "start": "2026-12-31",
+   "start": "2026-12-31T14:00:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -26,18 +37,7 @@
    "title": "Individual Large Hill Qualification",
    "discipline": "LH",
    "gender": "M",
-   "start": "2026-12-31",
-   "status": "scheduled",
-   "winner": null,
-   "results": [],
-   "startList": []
-  },
-  {
-   "id": "fis-jp-r7831",
-   "title": "Individual Large Hill Qualification",
-   "discipline": "LH",
-   "gender": "W",
-   "start": "2026-12-31",
+   "start": "2026-12-31T16:30:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
@@ -48,12 +48,12 @@
    "title": "Individual Large Hill",
    "discipline": "LH",
    "gender": "M",
-   "start": "2027-01-01",
+   "start": "2027-01-01T16:30:00+01:00",
    "status": "scheduled",
    "winner": null,
    "results": [],
    "startList": []
   }
  ],
- "fetchedAt": "2026-12-30T01:19:40Z"
+ "fetchedAt": "2026-12-30T16:06:43Z"
 }
