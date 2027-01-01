@@ -7,7 +7,7 @@
  "timeZone": "Europe/Berlin",
  "startDate": "2026-12-31",
  "endDate": "2027-01-01",
- "status": "scheduled",
+ "status": "live",
  "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=JP&eventid=63031&seasoncode=2027",
  "races": [
   {
@@ -1092,7 +1092,7 @@
    "discipline": "LH",
    "gender": "M",
    "start": "2027-01-01T16:30:00+01:00",
-   "status": "scheduled",
+   "status": "live",
    "winner": null,
    "results": [],
    "startList": [
@@ -1349,5 +1349,5 @@
    ]
   }
  ],
- "fetchedAt": "2026-12-31T17:39:58Z"
+ "fetchedAt": "2027-01-01T03:28:22Z"
 }
