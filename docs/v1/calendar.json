@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T19:02:44Z",
+ "generatedAt": "2027-01-02T00:41:28Z",
  "sports": [
   {
    "id": "alpine",
@@ -2735,7 +2735,7 @@
      "discipline": "LH",
      "gender": "W",
      "start": "2027-01-02T15:30:00+01:00",
-     "status": "scheduled",
+     "status": "live",
      "winner": null
     },
     {
